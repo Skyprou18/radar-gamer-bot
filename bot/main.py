@@ -828,7 +828,8 @@ if __name__ == "__main__":
         from . import reel_respaldo
         prueba_env = os.environ.get("MODO_PRUEBA", "").lower() in ("1", "true", "si", "sí")
         sys.exit(0 if reel_respaldo.publicar(prueba_env) else 1)
-    try:
+    def _ejecutar() -> int:
+        """Una publicación según QUE_PUBLICAR; si es un reel, con toda la cadena de respaldo."""
         codigo = main()
         while codigo == SIN_REEL and len(_SIN_REEL) < INTENTOS_REEL:
             print(f"\n[info] Reintento de Reel {len(_SIN_REEL) + 1}/{INTENTOS_REEL} con otra noticia.\n")
@@ -837,18 +838,33 @@ if __name__ == "__main__":
         if codigo == SIN_REEL or (_TODO_SIN_REEL and codigo == 0):
             # Los reels son la prioridad nº 1: clip de Twitch → juego del momento en Steam
             from . import reel_respaldo
-            print(f"\n[info] Reel de respaldo (clip de streamer / juego del momento).\n")
+            print("\n[info] Reel de respaldo (clip de streamer / juego del momento).\n")
             if reel_respaldo.publicar(prueba_env):
                 codigo = 0
         if codigo == SIN_REEL:
             # Último recurso: la noticia más relevante aunque no pase el filtro de calidad (2 fotos bastan)
-            print(f"\n[info] Último recurso: reel con la noticia más relevante disponible.\n")
+            print("\n[info] Último recurso: reel con la noticia más relevante disponible.\n")
             os.environ["REEL_ULTIMO_RECURSO"] = "1"
             _SIN_REEL.clear()
             codigo = main()
+            os.environ.pop("REEL_ULTIMO_RECURSO", None)
         if codigo == SIN_REEL:
             print("[aviso] Ni con todos los respaldos salió un Reel: no se publica nada esta vez.")
             codigo = 0
+        return codigo
+
+    try:
+        if os.environ.get("QUE_PUBLICAR", "").lower().startswith("todo"):
+            # Modo Todo: post + historia con la mejor NOTICIA, y aparte el mejor REEL (pueden ser de temas
+            # distintos: así el reel no depende de que esa noticia tenga vídeo)
+            print("[info] Modo TODO: primero post + historia, después un reel (cada uno con su mejor material).")
+            os.environ["QUE_PUBLICAR"] = "Noticia + historia"
+            codigo_post = _ejecutar()
+            os.environ["QUE_PUBLICAR"] = "Solo reel"
+            _SIN_REEL.clear()
+            codigo = _ejecutar() or codigo_post
+        else:
+            codigo = _ejecutar()
     except facebook.FacebookError as exc:
         print(f"[error] {exc}")
         codigo = 1
