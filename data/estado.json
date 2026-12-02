@@ -590,6 +590,91 @@
       "facebook_id": "122097286311573128",
       "fecha": "2026-12-02 22:38 UTC",
       "instagram_id": "18422333764086132"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796252391,
+      "hora_utc": 22,
+      "id": "https://www.gematsu.com/?p=1089685",
+      "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
+      "fuente": "Gematsu",
+      "titulo_original": "Marvel’s Iron Man announced for PS5, Xbox Series, and PC",
+      "titular": "Marvel’s Iron Man anuncia su primer tráiler oficial",
+      "facebook_id": "1469416036253963_122097293469573128",
+      "fecha": "2026-12-02 22:59 UTC",
+      "instagram_id": "18112548746628749",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796252666
+    },
+    {
+      "tema": "streamer",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "ts": 1796252764,
+      "hora_utc": 23,
+      "id": "https://www.dexerto.com/kick/kick-streamer-onlyusemeblade-goes-live-after-having-his-leg-amputated-3433401/",
+      "url": "https://www.dexerto.com/kick/kick-streamer-onlyusemeblade-goes-live-after-having-his-leg-amputated-3433401/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Kick streamer OnlyUseMeBlade goes live after having his leg amputated",
+      "titular": "OnlyUseMeBlade vuelve a transmitir tras amputarse una pierna",
+      "facebook_id": "1469416036253963_122097294825573128",
+      "fecha": "2026-12-02 23:06 UTC",
+      "instagram_id": "17946405495388646",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796252855
+    },
+    {
+      "tema": "ishowspeed",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "ts": 1796252949,
+      "hora_utc": 23,
+      "id": "https://www.dexerto.com/youtube/survey-reveals-where-mrbeast-ishowspeed-nick-fuentes-rank-among-teen-boys-favorite-creators-3433539/",
+      "url": "https://www.dexerto.com/youtube/survey-reveals-where-mrbeast-ishowspeed-nick-fuentes-rank-among-teen-boys-favorite-creators-3433539/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Survey reveals where MrBeast, IShowSpeed & Nick Fuentes rank among teen boys’ favorite creators",
+      "titular": "MrBeast lidera con 36 % entre favoritos de 12‑17 años",
+      "facebook_id": "1469416036253963_122097295899573128",
+      "fecha": "2026-12-02 23:09 UTC",
+      "instagram_id": "18363862477217758",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796254642
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796254715,
+      "hora_utc": 23,
+      "id": "https://news.xbox.com/en-us/?p=228710",
+      "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/",
+      "fuente": "Xbox Wire",
+      "titulo_original": "State of Decay 3 is Coming to XBOX PC Game Preview on March 2, 2027",
+      "titular": "State of Decay 3 llega a Early Access el 2 de marzo",
+      "facebook_id": "122097309507573128",
+      "fecha": "2026-12-02 23:38 UTC",
+      "instagram_id": "18119062010606581"
     }
   ],
   "comentarios_vistos": [
@@ -614,6 +699,27 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796251153
+    },
+    "2026-12-02 23:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796252994
+    },
+    "2026-12-02 23:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796254747
     }
-  }
+  },
+  "memes": [
+    {
+      "ts": 1796252368,
+      "url": "https://www.hobbyconsolas.com/videojuegos/esta-averiando-gta-6-los-modelos-mas-antiguos-ps5-una-cadena-reparacion-avisa-situacion-con-juego-rockstar_7068952_0.html",
+      "titulo": "¿Está averiando GTA 6 los modelos más antiguos de PS5? Una cadena de reparación avisa de la situación con el juego de Rockstar",
+      "texto": "Rockstar: disfruta de GTA 6\nEl metal líquido de mi PS5 en vertical: me voy pa' abajo bro",
+      "nota": 8.0,
+      "facebook_id": "1469416036253963_122097293121573128",
+      "instagram_id": "17952672735350740"
+    }
+  ]
 }

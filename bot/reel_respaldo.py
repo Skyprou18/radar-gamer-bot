@@ -1,0 +1,312 @@
+"""Reels de RESPALDO: los reels son la prioridad nº 1 de la página y tienen que salir SIEMPRE.
+
+Si ninguna noticia da para un reel de calidad (bot/main.py lo intenta primero con varias noticias),
+se sigue esta cadena hasta que uno salga:
+  1. Clip de Twitch (streamers y jugadores): el más visto de las últimas 24 h de los juegos grandes,
+     mejor en español, con su audio original y el crédito del canal. Necesita los secretos
+     TWITCH_CLIENT_ID y TWITCH_CLIENT_SECRET (app gratuita en dev.twitch.tv); sin ellos se salta.
+  2. "Juego del momento" de Steam: un juego de lo más vendido o en gran oferta, con su tráiler
+     oficial, voz y datos reales (precio, descuento, reseñas). Steam siempre tiene material.
+Después, main.py todavía tiene el último recurso: la noticia más relevante aunque no pase el filtro.
+
+Uso interno: reel_respaldo.publicar(prueba) → True si se publicó (o se guardó, en modo prueba).
+"""
+from __future__ import annotations
+
+import json
+import os
+import re
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
+
+from . import ia_gratis, imagen, montaje, pagina, state
+from . import reel as reel_voz
+from .sources import Noticia
+
+H = {"User-Agent": "Mozilla/5.0 (compatible; RadarGamerBot/1.0)"}
+SIN_CONTENIDO_ADULTO = {1, 3, 4}  # descriptores de Steam: desnudos / contenido sexual
+_NO_ES_JUEGO = re.compile(r"\b(soundtrack|expansion|dlc|pack|edition|bundle|demo|season pass)\b", re.I)
+
+
+# ---------------------------------------------------------------- utilidades
+def _ia_json(config: dict, sistema: str, usuario: str, etiqueta: str) -> dict | None:
+    texto = ia_gratis.chat([{"role": "system", "content": sistema}, {"role": "user", "content": usuario}],
+                           config, json_mode=True, max_tokens=1500, temperature=0.6, etiqueta=etiqueta)
+    if not texto:
+        return None
+    try:
+        return json.loads(texto[texto.find("{"):texto.rfind("}") + 1])
+    except ValueError:
+        return None
+
+
+def _usados(estado: dict, clave: str, dias: int = 10) -> set[str]:
+    limite = time.time() - dias * 86400
+    return {str(x["id"]) for x in estado.get("respaldo", []) if x.get("tipo") == clave and x.get("ts", 0) >= limite}
+
+
+def _apuntar(estado: dict, clave: str, ident: str) -> None:
+    estado.setdefault("respaldo", []).append({"tipo": clave, "id": str(ident), "ts": int(time.time())})
+    estado["respaldo"] = estado["respaldo"][-200:]
+
+
+def _mensaje(d: dict, fuente: str, credito: str = "") -> str:
+    partes = [f"{d.get('emoji') or '🎮'} {str(d.get('gancho') or d['titular']).strip()}"]
+    if d.get("cuerpo"):
+        partes.append(str(d["cuerpo"]).strip())
+    if credito:
+        partes.append(credito)
+    if d.get("pregunta"):
+        partes.append(f"👉 {str(d['pregunta']).strip()}")
+    partes.append(f"📰 Fuente: {fuente}")
+    tags = []
+    for h in list(d.get("hashtags") or [])[:4] + ["#gaming", "#videojuegos"]:
+        h = "#" + re.sub(r"\W", "", str(h))
+        if len(h) > 1 and h.lower() not in {t.lower() for t in tags}:
+            tags.append(h)
+    partes.append(" ".join(tags))
+    return "\n\n".join(partes)
+
+
+def _publicar_contenido(config: dict, estado: dict, prueba: bool, noticia: Noticia, d: dict,
+                        reel: Path, archivo: Path, tipo: str) -> bool:
+    from . import borrador
+    from . import main as principal
+    contenido = {
+        "noticia": {"id": noticia.id, "url": noticia.url, "fuente": noticia.fuente, "titulo": noticia.titulo},
+        "titular": d["titular"], "mensaje": d["mensaje"], "categoria": "gaming", "nota_visual": None,
+        "tema": None, "hacer_post": True, "tipo_reel": tipo, "todo": False, "guion": d.get("guion", ""),
+        "archivo": str(archivo), "reel": str(reel), "galeria": [], "historia_img": None, "historia_mp4": None,
+    }
+    if prueba:
+        borrador.guardar(contenido, pagina.datos_dir())
+        print(f"[prueba] Reel de respaldo ({tipo}) creado, sin publicar: {reel}")
+        return True
+    return principal.publicar_contenido(config, estado, contenido) == 0
+
+
+# ---------------------------------------------------------------- 1) clips de Twitch
+# Juegos masivos (ids de Twitch): Fortnite, Minecraft, GTA V, LoL, Valorant, CoD, EA FC, Roblox, Just Chatting no.
+JUEGOS_TWITCH = ["33214", "27471", "32982", "21779", "516575", "512710", "1745202732", "23020"]
+
+
+def _twitch_token() -> str | None:
+    cid, secreto = os.environ.get("TWITCH_CLIENT_ID", ""), os.environ.get("TWITCH_CLIENT_SECRET", "")
+    if not (cid and secreto):
+        return None
+    r = requests.post("https://id.twitch.tv/oauth2/token", timeout=20,
+                      data={"client_id": cid, "client_secret": secreto, "grant_type": "client_credentials"})
+    return r.json().get("access_token") if r.ok else None
+
+
+def _mp4_del_clip(slug: str) -> str | None:
+    """Dirección del vídeo del clip (la misma que usa el reproductor web de Twitch)."""
+    cuerpo = [{"operationName": "VideoAccessToken_Clip", "variables": {"slug": slug},
+               "extensions": {"persistedQuery": {"version": 1, "sha256Hash":
+                              "36b89d2507fce29e5ca551df756d27c1cfe079e2609642b4390aa4c35796eb11"}}}]
+    r = requests.post("https://gql.twitch.tv/gql", json=cuerpo, timeout=20,
+                      headers={"Client-ID": "kimne78kx3ncx6brgo4mv6wki5h1ko"}).json()
+    clip = (r[0].get("data") or {}).get("clip") or {}
+    calidades = sorted(clip.get("videoQualities") or [], key=lambda q: float(q.get("quality") or 0), reverse=True)
+    acceso = clip.get("playbackAccessToken") or {}
+    if not calidades or not acceso:
+        return None
+    from urllib.parse import quote
+    return f"{calidades[0]['sourceURL']}?sig={acceso['signature']}&token={quote(acceso['value'])}"
+
+
+def _reel_de_clip(url_video: str, capa: Path, destino: Path, segundos: float) -> Path:
+    """Clip a pantalla casi completa bajo el titular, con su AUDIO original (la gracia del clip)."""
+    W, H_, Y = reel_voz.W, reel_voz.H, reel_voz.Y_TRAILER
+    alto = H_ - Y
+    filtro = (f"[0:v]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=8:2,"
+              f"scale={W}:{H_},eq=brightness=-0.28[f];"
+              f"[0:v]scale={W}:{alto}:force_original_aspect_ratio=increase,crop={W}:{alto}[v];"
+              f"[f][v]overlay=0:{Y}[b];[b][1:v]overlay=0:0,format=yuv420p[out]")
+    reel_voz._ffmpeg("-i", url_video, "-i", str(capa), "-filter_complex", filtro, "-map", "[out]", "-map", "0:a?",
+                     "-t", f"{segundos:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
+                     "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(destino.resolve()), timeout=600)
+    return destino
+
+
+def clip_de_twitch(config: dict, estado: dict, prueba: bool) -> bool:
+    token = _twitch_token()
+    if not token:
+        print("[info] Respaldo: sin claves de Twitch (TWITCH_CLIENT_ID/SECRET); se salta el clip de streamer.")
+        return False
+    cab = {"Client-Id": os.environ["TWITCH_CLIENT_ID"], "Authorization": f"Bearer {token}"}
+    desde = datetime.fromtimestamp(time.time() - 86400, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    usados = _usados(estado, "twitch", dias=30)
+    clips = []
+    for juego in JUEGOS_TWITCH:
+        try:
+            r = requests.get("https://api.twitch.tv/helix/clips", headers=cab, timeout=20,
+                             params={"game_id": juego, "started_at": desde, "first": 20}).json()
+            clips += r.get("data", [])
+        except Exception:
+            continue
+    clips = [c for c in clips if c["id"] not in usados and 8 <= float(c.get("duration") or 0) <= 60]
+    # En español primero, luego los más vistos
+    clips.sort(key=lambda c: (c.get("language") != "es", -int(c.get("view_count") or 0)))
+    for c in clips[:5]:
+        try:
+            video = _mp4_del_clip(c["id"])
+        except Exception as exc:
+            print(f"[aviso] Respaldo: no se pudo obtener el vídeo del clip ({exc}).")
+            video = None
+        if not video:
+            continue
+        datos = {"titulo_clip": c.get("title"), "canal": c.get("broadcaster_name"), "vistas": c.get("view_count"),
+                 "idioma": c.get("language")}
+        d = _ia_json(config, """Eres el editor de una página gaming latina. Te paso un clip de Twitch (título original
+del clip, canal y vistas). Escribe en español latino SOLO con esos datos (no inventes lo que pasa en el clip):
+"titular" (máx. 60 car., sin emoji, curioso pero fiel al título del clip, con el nombre del streamer),
+"gancho" (1 frase), "pregunta" (corta, que invite a comentar), "hashtags" (2-3, del juego o el streamer),
+"emoji" (uno). Si el título del clip es ofensivo, sexual o no se entiende, responde {"saltar": true}.
+Responde SOLO JSON.""", json.dumps(datos, ensure_ascii=False), "Respaldo (clip)")
+        if not d or d.get("saltar") or not d.get("titular"):
+            continue
+        canal = c.get("broadcaster_name", "")
+        carpeta = pagina.datos_dir()
+        capa = imagen.crear_capa_reel(d["titular"], "CLIP", [canal] if canal else None, carpeta / "capa_clip.png", pie="")
+        destino = carpeta / "ultima_reel.mp4"
+        try:
+            _reel_de_clip(video, capa, destino, min(float(c.get("duration") or 30), 59))
+        except Exception as exc:
+            print(f"[aviso] Respaldo: el clip no se pudo montar ({exc}).")
+            continue
+        noticia = Noticia(id=f"twitch:{c['id']}", titulo=c.get("title") or d["titular"], resumen="",
+                          url=c.get("url", ""), fuente=f"Twitch ({canal})", publicada_ts=time.time(),
+                          imagen=c.get("thumbnail_url"))
+        d["mensaje"] = _mensaje(d, f"Twitch", credito=f"🎥 Clip de {canal}: twitch.tv/{c.get('broadcaster_name', '').lower()}")
+        foto = reel_voz._abrir(c.get("thumbnail_url", "")) if c.get("thumbnail_url") else None
+        archivo = imagen.crear_imagen(d["titular"], noticia.fuente, noticia.url, None, "CLIP",
+                                      destacar=[canal] if canal else None, foto=foto, sin_foto=foto is None)
+        print(f"[info] Respaldo: clip de Twitch de {canal} ({c.get('view_count')} vistas): {c.get('title')}")
+        if _publicar_contenido(config, estado, prueba, noticia, d, destino, archivo, "clip de Twitch"):
+            if not prueba:
+                estado = state.cargar()
+                _apuntar(estado, "twitch", c["id"])
+                state.guardar(estado)
+            return True
+    return False
+
+
+# ---------------------------------------------------------------- 2) juego del momento (Steam)
+def _candidatos_steam() -> list[tuple[int, str]]:
+    """Primero las ofertas GRANDES (30 % o más, de mayor a menor), luego lo más vendido, luego el resto."""
+    r = requests.get("https://store.steampowered.com/api/featuredcategories", headers=H, timeout=20,
+                     params={"cc": "us", "l": "spanish"}).json()
+    grandes, vendidos, resto, vistos = [], [], [], set()
+    for cat in ("specials", "top_sellers"):
+        for it in r.get(cat, {}).get("items", []):
+            if it["id"] in vistos or _NO_ES_JUEGO.search(it.get("name", "")):
+                continue
+            vistos.add(it["id"])
+            dto = int(it.get("discount_percent") or 0)
+            if dto >= 30:
+                grandes.append((dto, it["id"]))
+            elif cat == "top_sellers":
+                vendidos.append(it["id"])
+            else:
+                resto.append(it["id"])
+    return ([(i, "oferta") for _, i in sorted(grandes, reverse=True)] + [(i, "mas_vendido") for i in vendidos]
+            + [(i, "oferta") for i in resto])
+
+
+def juego_del_momento(config: dict, estado: dict, prueba: bool) -> bool:
+    try:
+        candidatos = _candidatos_steam()
+    except Exception as exc:
+        print(f"[aviso] Respaldo: Steam no responde ({exc}).")
+        return False
+    usados = _usados(estado, "steam", dias=10)
+    for appid, motivo in candidatos:
+        if str(appid) in usados:
+            continue
+        try:
+            ficha = requests.get("https://store.steampowered.com/api/appdetails", headers=H, timeout=20,
+                                 params={"appids": appid, "l": "spanish", "cc": "us"}).json()[str(appid)].get("data") or {}
+        except Exception:
+            continue
+        descriptores = set((ficha.get("content_descriptors") or {}).get("ids") or [])
+        if ficha.get("type") != "game" or descriptores & SIN_CONTENIDO_ADULTO:
+            continue
+        peliculas = sorted(ficha.get("movies") or [], key=lambda m: ("trailer" not in m.get("name", "").lower()))
+        trailer = next((m.get("hls_h264") or (m.get("mp4") or {}).get("max") for m in peliculas
+                        if m.get("hls_h264") or (m.get("mp4") or {}).get("max")), None)
+        if not trailer:
+            continue
+        precio = ficha.get("price_overview") or {}
+        datos = {
+            "juego": ficha.get("name"), "motivo": "está en OFERTA en Steam" if motivo == "oferta" and precio.get("discount_percent")
+            else "está entre lo MÁS VENDIDO de Steam ahora mismo",
+            "descripcion": re.sub(r"<[^>]+>", " ", ficha.get("short_description") or "")[:400],
+            "generos": [g.get("description") for g in ficha.get("genres") or []][:3],
+            "precio_final": precio.get("final_formatted"), "precio_antes": precio.get("initial_formatted"),
+            "descuento_pct": precio.get("discount_percent"),
+            "reseñas_steam": (ficha.get("recommendations") or {}).get("total"),
+            "metacritic": (ficha.get("metacritic") or {}).get("score"),
+            "lanzamiento": (ficha.get("release_date") or {}).get("date"),
+        }
+        d = _ia_json(config, """Eres el editor de Radar Gamer, página gaming latina. Escribe un reel corto sobre este
+juego usando SOLO los datos que te paso (no inventes nada: ni ventas, ni fechas, ni opiniones de nadie).
+Claves JSON:
+"titular": máx. 60 car., sin emoji, con el nombre del juego y el dato fuerte (descuento o "lo más vendido").
+"etiqueta": "OFERTA" o "LO MÁS VENDIDO".
+"gancho": 1 frase con chispa. "cuerpo": 2-3 frases con los datos (precio, descuento, de qué va), con
+las cifras EN NÚMERO como se escriben en un post: "-75 %", "14,99 dólares" (nunca en letra en el cuerpo).
+Los precios son en dólares estadounidenses.
+"pregunta": corta, que obligue a elegir. "hashtags": 2-3. "emoji": uno.
+"guion": voz del reel, 40-60 palabras: frase 1 de máx. 8 palabras que se entienda sola sin sonido y nombre
+el juego, terminada en punto; luego los datos; última frase = la pregunta. Números en letra, sin emojis.
+Responde SOLO JSON.""", json.dumps(datos, ensure_ascii=False), "Respaldo (Steam)")
+        if not d or not d.get("titular") or len(str(d.get("guion", "")).split()) < 25:
+            continue
+        url = f"https://store.steampowered.com/app/{appid}/"
+        noticia = Noticia(id=f"steam:{appid}:{datetime.now(timezone.utc):%Y-%m-%d}", titulo=datos["juego"] or "",
+                          resumen=datos["descripcion"], url=url, fuente="Steam", publicada_ts=time.time(),
+                          imagen=ficha.get("header_image"))
+        capturas = [s.get("path_full") for s in ficha.get("screenshots") or [] if s.get("path_full")]
+        post = {"titular": d["titular"], "etiqueta": d.get("etiqueta") or "OFERTA", "destacar": [datos["juego"]],
+                "noticia": noticia, "guion": " ".join(str(d["guion"]).split())}
+        carpeta = pagina.datos_dir()
+        foto = reel_voz._abrir(capturas[0]) if capturas else None
+        musica = montaje.elegir_musica("hype")
+        try:
+            reel = reel_voz.crear(post, foto, carpeta / "ultima_reel.mp4", musica, trailer_url=trailer,
+                                  config=config, capturas=capturas)
+        except Exception as exc:
+            print(f"[aviso] Respaldo: no se pudo montar el reel de {datos['juego']} ({exc}).")
+            reel = None
+        if not reel:
+            continue
+        d["mensaje"] = _mensaje(d, "Steam")
+        archivo = imagen.crear_imagen(d["titular"], "Steam", url, None, post["etiqueta"],
+                                      destacar=[datos["juego"]], foto=foto, sin_foto=foto is None)
+        print(f"[info] Respaldo: reel de '{datos['juego']}' ({datos['motivo']}).")
+        if _publicar_contenido(config, estado, prueba, noticia, {**d, "guion": post["guion"]}, reel, archivo,
+                               "reel con voz + tráiler oficial (juego del momento)"):
+            if not prueba:
+                estado = state.cargar()
+                _apuntar(estado, "steam", appid)
+                state.guardar(estado)
+            return True
+    return False
+
+
+# ---------------------------------------------------------------- cadena
+def publicar(prueba: bool) -> bool:
+    config, estado = pagina.cargar_config(), state.cargar()
+    imagen.aplicar_marca(config)
+    for paso in (clip_de_twitch, juego_del_momento):
+        try:
+            if paso(config, estado, prueba):
+                return True
+        except Exception as exc:
+            print(f"[aviso] Respaldo: {paso.__name__} falló ({exc}); se sigue con el siguiente.")
+        estado = state.cargar()
+    return False

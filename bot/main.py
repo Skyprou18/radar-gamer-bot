@@ -179,7 +179,8 @@ MAX_CANDIDATAS = 25
 
 # "Solo reel": si una noticia no da para un Reel de calidad, se prueba con otra (máx. INTENTOS_REEL)
 SIN_REEL = 3                # código interno de main(): "esta noticia no dio Reel"
-INTENTOS_REEL = 5            # antes 3: más noticias probadas antes de quedarse sin reel
+INTENTOS_REEL = 3            # noticias probadas; si ninguna da reel, entra bot/reel_respaldo.py
+_TODO_SIN_REEL: list = []    # modo Todo: la noticia no dio reel → después sale uno de respaldo
 _SIN_REEL: set[str] = set()  # noticias ya probadas sin éxito en esta ejecución
 _CACHE: dict = {}            # crecimiento/tendencias del primer intento (no se repiten)
 
@@ -637,7 +638,8 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
     galeria = []
     if todo and not reel:
         print("[aviso] Modo TODO: esta noticia no tiene material para un reel de calidad; se publican el post "
-              "y la historia.")
+              "y la historia, y después un reel de respaldo (los reels nunca se quedan sin salir).")
+        _TODO_SIN_REEL.append(True)
     if hacer_post and (not reel or todo):
         try:
             galeria = _galeria(post, foto, config, datos_dir)
@@ -821,20 +823,31 @@ if __name__ == "__main__":
     franja = None
     if os.environ.get("AUTO", "").lower() == "true" and os.environ.get("MODO_PRUEBA", "").lower() != "true":
         franja = _franja_automatica()
+    if os.environ.get("QUE_PUBLICAR", "").lower().startswith("reel de respaldo"):
+        # Botón "Reel de respaldo": directamente un clip de streamer o el juego del momento
+        from . import reel_respaldo
+        prueba_env = os.environ.get("MODO_PRUEBA", "").lower() in ("1", "true", "si", "sí")
+        sys.exit(0 if reel_respaldo.publicar(prueba_env) else 1)
     try:
         codigo = main()
         while codigo == SIN_REEL and len(_SIN_REEL) < INTENTOS_REEL:
             print(f"\n[info] Reintento de Reel {len(_SIN_REEL) + 1}/{INTENTOS_REEL} con otra noticia.\n")
             codigo = main()
+        prueba_env = os.environ.get("MODO_PRUEBA", "").lower() in ("1", "true", "si", "sí") or "--prueba" in sys.argv
+        if codigo == SIN_REEL or (_TODO_SIN_REEL and codigo == 0):
+            # Los reels son la prioridad nº 1: clip de Twitch → juego del momento en Steam
+            from . import reel_respaldo
+            print(f"\n[info] Reel de respaldo (clip de streamer / juego del momento).\n")
+            if reel_respaldo.publicar(prueba_env):
+                codigo = 0
         if codigo == SIN_REEL:
-            # Los reels son lo más importante: último intento con la mejor noticia y requisitos mínimos
-            # (2 fotos distintas, con las fotos genéricas del juego) antes de rendirse
-            print(f"\n[info] Ninguna de {INTENTOS_REEL} noticias daba para un Reel completo: último recurso.\n")
+            # Último recurso: la noticia más relevante aunque no pase el filtro de calidad (2 fotos bastan)
+            print(f"\n[info] Último recurso: reel con la noticia más relevante disponible.\n")
             os.environ["REEL_ULTIMO_RECURSO"] = "1"
             _SIN_REEL.clear()
             codigo = main()
         if codigo == SIN_REEL:
-            print("[aviso] Ni con el último recurso salió un Reel: no se publica nada esta vez.")
+            print("[aviso] Ni con todos los respaldos salió un Reel: no se publica nada esta vez.")
             codigo = 0
     except facebook.FacebookError as exc:
         print(f"[error] {exc}")

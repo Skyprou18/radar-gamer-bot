@@ -8,7 +8,11 @@ servicios gratis (sin tarjeta) si su clave está en los secretos de GitHub:
     GROQ_API_KEY        console.groq.com           (ya la tienes)
     GEMINI_API_KEY      aistudio.google.com        (recomendada: además ve imágenes para el revisor)
     CEREBRAS_API_KEY    cloud.cerebras.ai          (opcional)
+    MISTRAL_API_KEY     console.mistral.ai         (opcional: plan "Experiment", gratis con teléfono)
+    NVIDIA_API_KEY      build.nvidia.com           (opcional: gratis, ~40 peticiones/min)
+    CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID   (opcional: Workers AI, 10.000 neuronas/día gratis)
     OPENROUTER_API_KEY  openrouter.ai              (opcional: sus modelos ":free")
+    XAI_API_KEY         console.x.ai               (opcional: Grok; sus créditos exigen haber pagado 5 USD)
 
 Los modelos agotados se recuerdan durante toda la ejecución, para no volver a gastar intentos en ellos.
 """
@@ -51,6 +55,34 @@ PROVEEDORES = {
         "vision": [],
         "descubrir": True,
     },
+    "mistral": {  # console.mistral.ai, plan gratuito "Experiment" (verificación por teléfono, sin tarjeta)
+        "nombre": "Mistral",
+        "base": "https://api.mistral.ai/v1",
+        "clave": "MISTRAL_API_KEY",
+        "texto": ["mistral-medium-latest", "mistral-small-latest", "open-mistral-nemo"],
+        "ultimos": [],
+        "vision": ["pixtral", "mistral-small", "mistral-medium"],
+        "descubrir": True,
+    },
+    "nvidia": {  # build.nvidia.com: clave gratis (~40 peticiones/min), sin tarjeta
+        "nombre": "NVIDIA",
+        "base": "https://integrate.api.nvidia.com/v1",
+        "clave": "NVIDIA_API_KEY",
+        "texto": ["openai/gpt-oss-120b", "meta/llama-3.3-70b-instruct", "qwen/qwen3-235b-a22b",
+                  "mistralai/mistral-medium-3-instruct"],
+        "ultimos": [],
+        "vision": [],
+        "descubrir": False,  # su lista tiene cientos de modelos: solo los de arriba
+    },
+    "cloudflare": {  # Workers AI: 10.000 "neuronas" gratis al día; necesita también CLOUDFLARE_ACCOUNT_ID
+        "nombre": "Cloudflare",
+        "base": "https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1",
+        "clave": "CLOUDFLARE_API_TOKEN",
+        "texto": ["@cf/openai/gpt-oss-120b", "@cf/meta/llama-3.3-70b-instruct-fp8-fast"],
+        "ultimos": ["@cf/meta/llama-3.1-8b-instruct"],
+        "vision": [],
+        "descubrir": False,
+    },
     "openrouter": {
         "nombre": "OpenRouter",
         "base": "https://openrouter.ai/api/v1",
@@ -60,7 +92,21 @@ PROVEEDORES = {
         "vision": [],
         "descubrir": True,
     },
+    "xai": {  # Grok: sus créditos "gratis" exigen haber gastado 5 USD antes; va al final como último respaldo
+        "nombre": "Grok (xAI)",
+        "base": "https://api.x.ai/v1",
+        "clave": "XAI_API_KEY",
+        "texto": ["grok-4-fast-non-reasoning", "grok-4-fast", "grok-3-mini"],
+        "ultimos": [],
+        "vision": ["grok-4", "vision"],
+        "descubrir": True,
+    },
 }
+
+
+def _base(nombre: str) -> str:
+    """URL base del proveedor (Cloudflare lleva el id de la cuenta dentro)."""
+    return PROVEEDORES[nombre]["base"].format(**{k: os.environ.get(k, "") for k in ("CLOUDFLARE_ACCOUNT_ID",)})
 
 # Modelos que no sirven para escribir (voz, moderación, embeddings…)
 _NO_TEXTO = re.compile(r"whisper|tts|guard|embed|orpheus|playai|compound|prompt-guard|safeguard|transcri|"
@@ -75,6 +121,8 @@ MAX_ESPERA_TOTAL = 150.0                       # segundos máximos de espera por
 
 
 def _clave(nombre: str) -> str | None:
+    if nombre == "cloudflare" and not os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip():
+        return None  # sin el id de la cuenta no hay dirección a la que llamar
     return os.environ.get(PROVEEDORES[nombre]["clave"], "").strip() or None
 
 
@@ -84,7 +132,7 @@ def _modelos_disponibles(nombre: str) -> list[str] | None:
         return _descubiertos[nombre]
     ids = None
     try:
-        r = requests.get(f"{PROVEEDORES[nombre]['base']}/models",
+        r = requests.get(f"{_base(nombre)}/models",
                          headers={"Authorization": f"Bearer {_clave(nombre)}"}, timeout=20)
         if r.ok:  # Gemini devuelve "models/gemini-…": se quita el prefijo
             ids = [m.get("id", "").removeprefix("models/") for m in r.json().get("data", []) if m.get("id")]
@@ -214,7 +262,7 @@ def _una_llamada(nombre: str, modelo: str, mensajes: list[dict], json_mode: bool
     cabeceras = {"Authorization": f"Bearer {_clave(nombre)}", "Content-Type": "application/json"}
     for _ in range(3):
         try:
-            r = requests.post(f"{p['base']}/chat/completions", headers=cabeceras, json=cuerpo,
+            r = requests.post(f"{_base(nombre)}/chat/completions", headers=cabeceras, json=cuerpo,
                               timeout=150 if nombre == "gemini" else 90)
         except requests.RequestException as exc:
             print(f"[aviso] {etiqueta}: sin conexión con {p['nombre']} ({exc.__class__.__name__}).")

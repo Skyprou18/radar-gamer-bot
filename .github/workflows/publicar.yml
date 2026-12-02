@@ -27,6 +27,7 @@ on:
           - "Solo noticia"
           - "Solo reel"
           - "Todo (noticia + reel + historia)"
+          - "Reel de respaldo (clip de streamer o juego del momento)"
         default: "Noticia + historia"
       tema:
         description: "Tema exacto (opcional, ej: GTA 6 tráiler 3). Vacío = el bot elige"
@@ -91,6 +92,13 @@ jobs:
           QUE_PUBLICAR: ${{ inputs.que_publicar }}
           EVITAR: ${{ inputs.evitar }}
           TEMA: ${{ inputs.tema }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}          # opcional: clips de streamers
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}            # opcionales: más IA gratis de respaldo
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          XAI_API_KEY: ${{ secrets.XAI_API_KEY }}                    # Grok (xAI)
           CERCANOS: ${{ secrets.CERCANOS }}   # nombres de personas cercanas (no van en el código público)
         run: python -m bot.main
 
