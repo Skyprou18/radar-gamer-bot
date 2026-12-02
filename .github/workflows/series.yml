@@ -1,0 +1,75 @@
+name: Series fijas (Fortnite y Epic)
+
+on:
+  schedule:
+    - cron: "20 0 * * *"    # Tienda de Fortnite: cada día, justo después del cambio (00:00 UTC = 18:00 México)
+    - cron: "20 16 * * 4"   # Juegos gratis de Epic: cada jueves, después del cambio (16:00 UTC)
+  workflow_dispatch:
+    inputs:
+      serie:
+        description: "¿Qué serie publicar?"
+        type: choice
+        options: ["fortnite", "epic"]
+        default: "fortnite"
+      prueba:
+        description: "Modo prueba (crea las imágenes pero no publica)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar        # la misma cola que las noticias: nunca dos publicaciones a la vez
+  cancel-in-progress: false
+
+jobs:
+  serie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Música de fondo (del repositorio privado)
+        env:
+          MUSICA_TOKEN: ${{ secrets.MUSICA_TOKEN }}
+        run: python -m bot.musica
+
+      - name: Crear y publicar la serie
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          MODO_PRUEBA: ${{ inputs.prueba }}
+        run: |
+          SERIE="${{ inputs.serie }}"
+          if [ -z "$SERIE" ]; then
+            if [ "${{ github.event.schedule }}" = "20 16 * * 4" ]; then SERIE=epic; else SERIE=fortnite; fi
+          fi
+          python -m bot.series "$SERIE"
+
+      - name: Guardar las imágenes para verlas (Artifacts)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: imagenes-serie
+          path: data/serie_*
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Guardar memoria de las series
+        if: success()
+        run: |
+          git config user.name "gaming-news-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/series.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Actualizar series" && git pull --rebase && git push)

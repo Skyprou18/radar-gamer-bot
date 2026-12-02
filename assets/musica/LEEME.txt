@@ -1,0 +1,16 @@
+Música libre para las historias y Reels de Radar Gamer (pixabay.com/music: gratis, sin créditos).
+Pon 2-3 archivos .mp3 en cada carpeta. El bot usa los primeros 10 segundos, así que mejor
+canciones con buen arranque. Si un estilo está vacío, usa uno parecido.
+
+  epica      -> anuncios enormes, tráileres cinematográficos       (buscar: epic cinematic trailer)
+  accion     -> shooters, batallas, lucha, carreras                (buscar: action gaming)
+  hype       -> e-sports, deportes, temporadas nuevas, récords     (buscar: energetic electronic sport)
+  aventura   -> RPG, fantasía, mundo abierto                        (buscar: fantasy adventure orchestral)
+  misterio   -> filtraciones, rumores, secretos                     (buscar: mystery suspense)
+  terror     -> juegos de miedo                                     (buscar: horror dark)
+  emotiva    -> despedidas, homenajes, historias conmovedoras       (buscar: emotional piano)
+  retro      -> clásicos, remakes, nostalgia, pixel art             (buscar: 8 bit chiptune)
+  divertida  -> humor, historias graciosas                          (buscar: funny comedy)
+  tranquila  -> industria, curiosidades suaves, juegos acogedores   (buscar: chill lofi)
+
+Nunca pongas canciones comerciales: Facebook las silencia o bloquea.

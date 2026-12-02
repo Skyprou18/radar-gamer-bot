@@ -1,0 +1,34 @@
+name: Informe semanal
+
+# Cada lunes (15:00 UTC) y con el botón "Run workflow": seguidores, crecimiento, vistas de Reels,
+# alcance de Facebook e Instagram y el Reel que conviene promocionar.
+# El informe se ve en el resumen de la ejecución (Actions → Informe semanal → la última ejecución).
+on:
+  schedule:
+    - cron: "0 15 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write   # para guardar data/historial.json y data/informe_semanal.md
+
+jobs:
+  informe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml
+      - name: Generar informe
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python -m bot.informe_semanal
+      - name: Guardar historial
+        run: |
+          git config user.name "gaming-news-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/historial.json data/informe_semanal.md
+          git diff --cached --quiet || (git commit -m "Informe semanal" && git pull --rebase && git push)

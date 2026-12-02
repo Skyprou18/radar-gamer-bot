@@ -1,0 +1,80 @@
+name: Publicar borrador (lo de una prueba)
+
+# Publica TAL CUAL lo que generó una ejecución en "Modo prueba" (mismo texto, imagen, reel e historia).
+# Vacío = la última prueba. O pon el número de la prueba que te gustó (ej: 45 o #45).
+on:
+  workflow_dispatch:
+    inputs:
+      ejecucion:
+        description: "Número de la prueba a publicar (vacío = la última prueba)"
+        type: string
+        default: ""
+      sustituir:
+        description: "Publicar aunque esa noticia ya se haya publicado (para sustituir una versión con fallos)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # para guardar data/estado.json
+  actions: read     # para descargar lo generado por la prueba
+
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Descargar el borrador de la prueba
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          NUM="${{ inputs.ejecucion }}"
+          NUM="${NUM//[^0-9]/}"
+          if [ -n "$NUM" ]; then
+            ID=$(gh run list -R "$GITHUB_REPOSITORY" -w publicar.yml -L 200 --json number,databaseId \
+                 -q ".[] | select(.number==$NUM) | .databaseId")
+            [ -n "$ID" ] || { echo "No encuentro la ejecución #$NUM"; exit 1; }
+            gh run download "$ID" -R "$GITHUB_REPOSITORY" -n imagen-del-post -D borrador
+          else
+            for ID in $(gh run list -R "$GITHUB_REPOSITORY" -w publicar.yml -s success -L 30 \
+                        --json databaseId -q '.[].databaseId'); do
+              rm -rf borrador
+              gh run download "$ID" -R "$GITHUB_REPOSITORY" -n imagen-del-post -D borrador 2>/dev/null || continue
+              if [ -f borrador/ultima_borrador.json ]; then echo "Borrador de la ejecución $ID"; break; fi
+            done
+          fi
+          if [ ! -f borrador/ultima_borrador.json ]; then
+            echo "No hay ningún borrador: lanza antes 'Publicar noticia gaming' con 'Modo prueba' marcado."
+            exit 1
+          fi
+
+      - name: Publicar el borrador
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          SUSTITUIR: ${{ inputs.sustituir }}
+        run: python -m bot.borrador borrador
+
+      - name: Guardar memoria del bot
+        if: success()
+        run: |
+          git config user.name "gaming-news-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/estado.json
+          git diff --cached --quiet || (git commit -m "Publicar borrador" && git pull --rebase && git push)

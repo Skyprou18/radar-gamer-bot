@@ -1,0 +1,34 @@
+name: Borrar publicación
+
+# Botón manual: borra un post o Reel de la página de Facebook (y de Instagram si pones su id).
+# Los ids salen en el registro de la ejecución que lo publicó: "[ok] Reel publicado (…): 1220…"
+# y "[ok] Reel publicado en Instagram: 1795…".
+on:
+  workflow_dispatch:
+    inputs:
+      facebook_id:
+        description: "Id de Facebook de la publicación (el número de '[ok] … publicado')"
+        type: string
+        required: true
+      instagram_id:
+        description: "Id de Instagram (opcional)"
+        type: string
+        default: ""
+
+jobs:
+  borrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Borrar
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          ID_FACEBOOK: ${{ inputs.facebook_id }}
+          ID_INSTAGRAM: ${{ inputs.instagram_id }}
+        run: python -m bot.borrar "$ID_FACEBOOK" "$ID_INSTAGRAM"

@@ -1,0 +1,849 @@
+"""Punto de entrada: busca noticias, redacta una publicación y la publica.
+
+Uso:
+    python -m bot.main              # ejecución normal (publica 1 noticia)
+    python -m bot.main --prueba     # redacta pero NO publica (para probar)
+    python -m bot.main --comprobar  # solo verifica el token de Facebook
+"""
+from __future__ import annotations
+
+import argparse
+import os
+import random
+import re
+import sys
+import time
+import unicodedata
+from pathlib import Path
+
+import yaml
+
+from . import crecimiento, facebook, imagen, instagram, montaje, sources, state, steam, video, writer, xbox
+from . import reel as reel_voz
+from . import borrador, comunidad, pagina, revisor
+
+
+_CINE_URL = re.compile(r"/(hobbycine|cine|peliculas?|series|tv|television|movies?|film|films|"
+                       r"entertainment|anime)(/|-)", re.I)
+_CINE_TEXTO = re.compile(r"\b(pel[ií]culas?|film|movie|serie de tv|tv series|temporada \d+ de la serie|"
+                         r"live[- ]action|lucasfilm|hbo|disney\+|prime video|taquilla|box office|"
+                         r"estreno en cines)(?!\w)", re.I)
+
+
+def es_cine_o_serie(noticia) -> bool:
+    """True si la noticia trata de una película o serie (aunque comparta nombre con un juego)."""
+    return bool(_CINE_URL.search(noticia.url or "")
+                or _CINE_TEXTO.search(f"{noticia.titulo} {getattr(noticia, 'resumen', '') or ''}"))
+
+
+_NO_SON_JUEGOS = set("""rockstar|rockstar games|nintendo|sony|playstation|ps5|ps4|xbox|microsoft|xbox game pass|
+game pass|steam|valve|epic|epic games|ubisoft|ea|electronic arts|activision|blizzard|bethesda|capcom|sega|
+square enix|bandai namco|konami|riot|riot games|cd projekt|cd projekt red|naughty dog|insomniac|bungie|
+santa monica studio|from software|fromsoftware|nintendo switch|nintendo switch 2|switch 2|switch|pc|
+steam deck|twitch|kick|youtube|tiktok|netflix|disney|marvel|dc|lucasfilm|warner bros|warner bros. games|
+take-two|embracer|tencent|netease|xbox series x|xbox series|ps plus|playstation plus|game awards|
+the game awards|summer game fest|gamescom|e3|state of play|nintendo direct|xbox showcase|arkane|
+absurd ventures|smilegate|undead labs|bioware|respawn|infinity ward|treyarch|mojang|epic games store"""
+                     .replace("\n", "").split("|"))
+
+
+def _ficha_steam(config: dict, juego: str, noticia=None):
+    """Tráiler y capturas oficiales de Steam: solo en páginas de videojuegos (steam: true) y nunca en
+    noticias de cine o series (Star Wars: Starfighter, la película, sacó el tráiler de un juego de 2001)."""
+    if not juego or not config.get("steam", True):
+        return None
+    if noticia is not None and es_cine_o_serie(noticia):
+        print("[info] Noticia de cine/series: no se busca tráiler en Steam (sería de otro producto).")
+        return None
+    if " ".join(juego.lower().replace("’", "'").split()) in _NO_SON_JUEGOS:
+        # "Rockstar" encontró en Steam "Santa Rockstar" (un juego musical de Papá Noel) para una noticia
+        # de Dan Houser: el nombre de una compañía o plataforma nunca da el tráiler correcto
+        print(f"[info] '{juego}' es una compañía o plataforma, no un juego: no se busca tráiler.")
+        return None
+    titulo = noticia.titulo if noticia is not None else None
+    ficha = steam.buscar_juego(juego, titulo)
+    if ficha and ficha.get("url"):
+        return ficha
+    # No está en Steam (o no tiene tráiler): tienda de Xbox (Fortnite, Valorant, Forza, Halo…)
+    try:
+        otra = xbox.buscar_juego(juego, titulo)
+    except Exception as exc:
+        print(f"[aviso] Tienda de Xbox no disponible ({exc.__class__.__name__}).")
+        otra = None
+    if otra and otra.get("url"):
+        print(f"[info] Tráiler oficial de la tienda de Xbox: {otra['juego']} — {otra['trailer']}")
+        if ficha:  # se suman las capturas de las dos tiendas
+            otra["capturas"] = (otra.get("capturas") or []) + (ficha.get("capturas") or [])
+        return otra
+    if ficha or otra:
+        base = dict(ficha or otra)
+        base["capturas"] = ((ficha or {}).get("capturas") or []) + ((otra or {}).get("capturas") or [])
+        return base
+    return None
+
+
+def _fotos_candidatas(post: dict, candidatas: list, config: dict | None = None):
+    """Fotos posibles para el post, por orden: la de la noticia, la de otros medios que cuentan lo mismo
+    y capturas oficiales de Steam del juego."""
+    noticia = post["noticia"]
+    yield imagen.obtener_foto(noticia.imagen, noticia.url)
+    claves = crecimiento._tokens(noticia.titulo)
+    for n in candidatas:
+        if n is not noticia and n.fuente != noticia.fuente and len(claves & crecimiento._tokens(n.titulo)) >= 3:
+            yield imagen.obtener_foto(n.imagen, n.url)
+    juego = (post.get("destacar") or [""])[0]
+    ficha = _ficha_steam(config or {}, juego, noticia)
+    for url in (ficha or {}).get("capturas", [])[:2]:
+        yield reel_voz._abrir(url)
+    # Sin foto propia: una foto GENÉRICA del tema (noticia de Sonic sin imágenes → una imagen de Sonic),
+    # nunca el fondo de la marca si se puede evitar
+    urls, otras = _fotos_genericas(juego or noticia.titulo, config or {}, excluir=noticia)
+    for n in otras[:3]:
+        yield imagen.obtener_foto(n.imagen, n.url)
+    for url in urls[:2]:
+        yield reel_voz._abrir(url)
+
+
+_TODAS: list = []
+
+
+def _fotos_genericas(tema: str, config: dict, excluir=None) -> tuple[list[str], list]:
+    """Fotos del juego/personaje aunque no sean de ESTA noticia: (urls de Wikipedia, otras noticias de las
+    fuentes que hablan de lo mismo). Se usan para posts, historias y reels sin foto propia."""
+    import requests as _rq
+    claves = [p for p in _normalizar(tema).split() if len(p) > 2 and p not in ("the", "los", "las", "del")]
+    if not claves:
+        return [], []
+    if not _TODAS:
+        try:
+            _TODAS.extend(sources.obtener_noticias({**config, "publicacion": {
+                **config.get("publicacion", {}), "max_horas_antiguedad": 72}}))
+        except Exception:
+            pass
+    otras = [n for n in _TODAS if n is not excluir and n.url != getattr(excluir, "url", None)
+             and all(c in _normalizar(n.titulo) for c in claves[:2])]
+    urls = []
+    for lang, extra in (("es", " videojuego"), ("en", " video game"), ("es", "")):
+        try:
+            r = _rq.get(f"https://{lang}.wikipedia.org/w/api.php", timeout=15, headers={"User-Agent": sources.USER_AGENT},
+                        params={"action": "query", "generator": "search", "gsrsearch": tema + extra, "gsrlimit": 3,
+                                "prop": "pageimages", "piprop": "original", "format": "json"}).json()
+            paginas = sorted((r.get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+            for p in paginas:
+                src = (p.get("original") or {}).get("source", "")
+                titulo_pag = _normalizar(p.get("title", ""))
+                if not any(c in titulo_pag for c in claves if len(c) > 3):
+                    continue  # "Iron Man" no puede dar la foto de la página de "War Machine"
+                ruta = src.split("?")[0].lower()
+                if src and not ruta.endswith(".svg") and "logo" not in ruta and src not in urls:
+                    urls.append(src)
+        except Exception:
+            continue
+        if urls:
+            break
+    if urls or otras:
+        print(f"[info] Fotos genéricas de '{tema}': {len(otras)} de otras noticias, {len(urls)} de Wikipedia.")
+    return urls, otras
+
+
+def _siguiente_foto_limpia(fotos, config: dict, max_revisiones: int = 4):
+    """Primera foto válida SIN marcas de agua ni logos de otras páginas (según el revisor visual)."""
+    for foto in fotos:
+        if foto is None:
+            continue
+        res = revisor.revisar_foto(config, foto)
+        if res and res.get("marca_agua"):
+            print(f"[info] Revisor visual: foto descartada por marca de agua ({res.get('detalle') or 'otra página'}).")
+            max_revisiones -= 1
+            if max_revisiones <= 0:
+                return None
+            continue
+        return foto
+    return None
+
+
+def _toca_reel(post: dict, estado: dict, config: dict) -> bool:
+    """Reel con voz: siempre si la noticia es de vídeo; si no, cuando las últimas publicaciones del muro
+    fueron imágenes (con reels.cada = 2, se alterna imagen / reel)."""
+    if post.get("video"):
+        return True
+    cada = int((config.get("reels") or {}).get("cada", 2))
+    if cada <= 1:
+        return True
+    muro = [p for p in estado["publicadas"] if not str(p.get("facebook_id") or "").startswith("historia:")]
+    ultimas = [p.get("formato", "imagen") for p in muro[-(cada - 1):]]
+    return len(ultimas) == cada - 1 and all(f in ("imagen", "galería") for f in ultimas)
+
+RAIZ = Path(__file__).resolve().parent.parent
+MAX_CANDIDATAS = 25
+
+# "Solo reel": si una noticia no da para un Reel de calidad, se prueba con otra (máx. INTENTOS_REEL)
+SIN_REEL = 3                # código interno de main(): "esta noticia no dio Reel"
+INTENTOS_REEL = 5            # antes 3: más noticias probadas antes de quedarse sin reel
+_SIN_REEL: set[str] = set()  # noticias ya probadas sin éxito en esta ejecución
+_CACHE: dict = {}            # crecimiento/tendencias del primer intento (no se repiten)
+
+
+def _normalizar(texto: str) -> str:
+    """Minúsculas y sin tildes, para comparar temas ("Pokémon" = "pokemon")."""
+    return unicodedata.normalize("NFKD", texto.lower()).encode("ascii", "ignore").decode().strip()
+
+
+def _aparece(palabra: str, texto: str) -> bool:
+    import re
+    return re.search(rf"(?<![a-z0-9]){re.escape(palabra)}(?![a-z0-9])", texto) is not None
+
+
+def _tema(texto: str, config: dict) -> str | None:
+    """El streamer o juego masivo protagonista ("gta", "ibai"…), para aprender qué temas funcionan."""
+    norm = _normalizar(texto)
+    nombres = config.get("streamers_masivos", []) + config.get("juegos_masivos", [])
+    return next((_normalizar(x) for x in nombres if _aparece(_normalizar(x), norm)), None)
+
+
+def _ordenar_por_masividad(candidatas: list, config: dict, tendencias: list | None = None,
+                           ganadores: list | None = None) -> list:
+    """Pone primero las noticias más prometedoras:
+    streamer mainstream (+3), juego masivo (+2), consola (+1), en tendencia en Google (+4),
+    cubierta por varios medios (+1 por medio, máx. +3), tema que mejor funciona en la página (+2).
+    El orden es estable: a igual puntuación, se mantiene."""
+    aparece = _aparece
+    streamers = [_normalizar(s) for s in config.get("streamers_masivos", [])]
+    juegos = [_normalizar(j) for j in config.get("juegos_masivos", [])]
+    marcas = [_normalizar(m) for m in config.get("marcas_masivas", [])]
+    geek = [_normalizar(g) for g in config.get("geek_masivo", [])]
+    tendencias, ganadores = tendencias or [], ganadores or []
+    medios = crecimiento.cobertura(candidatas)
+    calientes = []
+
+    def puntos(n) -> int:
+        titulo, resumen = _normalizar(n.titulo), _normalizar(n.resumen)
+        p = 0
+        if any(aparece(s, titulo) for s in streamers):
+            p += 3
+        elif any(aparece(s, resumen) for s in streamers):
+            p += 1
+        if any(aparece(j, titulo) for j in juegos):
+            p += 2
+        elif any(aparece(j, resumen) for j in juegos):
+            p += 1
+        if any(aparece(m, titulo) for m in marcas):
+            p += 1
+        geek_hit = any(aparece(g, titulo) or aparece(g, resumen) for g in geek)
+        if geek_hit and config.get("_geek_permitido") and any(aparece(g, titulo) for g in geek):
+            p += 1
+        gamer = p > 0 or (geek_hit and config.get("_geek_permitido"))
+        p += min(medios.get(id(n), 0), 3)
+        if ganadores and _tema(n.titulo, config) in ganadores:
+            p += 2
+        # La tendencia solo suma si la noticia es claramente gamer (evita colar cine, deportes…)
+        trend = crecimiento.en_tendencia(n.titulo, tendencias) if tendencias and gamer else None
+        if trend:
+            p += 4
+            calientes.append((trend, n.titulo))
+        return p
+
+    tabla = {id(n): puntos(n) for n in candidatas}
+    ordenadas = sorted(candidatas, key=lambda n: tabla[id(n)], reverse=True)
+    for trend, titulo in calientes[:5]:
+        print(f"[info] 🔥 En tendencia en Google ('{trend}'): {titulo}")
+
+    # Variedad: máximo 2 noticias por juego/streamer arriba; las demás pasan al final
+    vistas: dict[str, int] = {}
+    arriba, abajo = [], []
+    for n in ordenadas:
+        titulo = _normalizar(n.titulo)
+        clave = next((x for x in streamers + juegos if aparece(x, titulo)), None)
+        if clave:
+            vistas[clave] = vistas.get(clave, 0) + 1
+            if vistas[clave] > 2:
+                abajo.append(n)
+                continue
+        arriba.append(n)
+    ordenadas = arriba + abajo
+    masivas = sum(1 for n in ordenadas if tabla[id(n)] >= 2)
+    print(f"[info] Noticias con streamers o juegos masivos: {masivas} de {len(ordenadas)}.")
+    return ordenadas
+
+
+def cargar_config() -> dict:
+    """config.yaml (+ paginas/<página>.yaml si se publica en otra página que no es Radar Gamer)."""
+    return pagina.cargar_config()
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--prueba", action="store_true", help="No publica, solo muestra el post")
+    parser.add_argument("--comprobar", action="store_true", help="Verifica la conexión con Facebook")
+    args = parser.parse_args()
+    prueba = args.prueba or os.environ.get("MODO_PRUEBA", "").lower() in ("1", "true", "si", "sí")
+
+    if args.comprobar:
+        facebook.comprobar()
+        return 0
+
+    config = cargar_config()
+    estado = state.cargar()
+    vistos = state.ids_vistos(estado)
+
+    # Cuota geek/otaku: como mucho 1 de cada "geek_cada" publicaciones del muro
+    muro = [p for p in estado["publicadas"] if not str(p.get("facebook_id") or "").startswith("historia:")]
+    cada = int(config.get("geek_cada", 4))
+    config["_geek_permitido"] = not any(p.get("categoria") == "geek" for p in muro[-(cada - 1):])
+    print(f"[info] Noticias geek/otaku {'permitidas' if config['_geek_permitido'] else 'en pausa'} en esta ejecución.")
+
+    # Agente de Crecimiento: mide lo publicado, aprende qué funciona y mira las tendencias de hoy
+    tendencias, ganadores = [], []
+    if _CACHE:  # reintento de "solo reel": lo de crecimiento y comentarios ya se hizo en el primer intento
+        tendencias, ganadores, config["_aprendizaje"] = _CACHE["tendencias"], _CACHE["ganadores"], _CACHE["pista"]
+    else:
+        _preparar(config, estado, prueba, tendencias, ganadores)
+    return _publicar(config, estado, vistos, prueba, tendencias, ganadores)
+
+
+def _preparar(config: dict, estado: dict, prueba: bool, tendencias: list, ganadores: list) -> None:
+    """Agente de Crecimiento + community manager (una sola vez por ejecución)."""
+    try:
+        medidas = crecimiento.medir(estado)
+        aprendido = crecimiento.aprender(estado)
+        ganadores.extend(crecimiento.temas_ganadores(aprendido))
+        config["_aprendizaje"] = crecimiento.pista_para_ia(aprendido)
+        tendencias.extend(crecimiento.tendencias_google())
+        print(f"[info] Crecimiento: {medidas} publicaciones medidas; temas ganadores: "
+              f"{', '.join(ganadores) or 'aún sin datos'}; {len(tendencias)} tendencias de Google.")
+        crecimiento.informe(estado, aprendido, tendencias, pagina.datos_dir() / "ultima_informe.txt",
+                            nombre=config["pagina"]["nombre"])
+        if not prueba:
+            state.guardar(estado)
+    except Exception as exc:
+        print(f"[aviso] El Agente de Crecimiento falló ({exc}); se sigue publicando igual.")
+
+    # Community manager: contesta (o da "me gusta") a los comentarios nuevos de los últimos posts.
+    # En modo prueba solo enseña lo que contestaría, sin publicar nada.
+    try:
+        comunidad.atender(config, estado, prueba=prueba)
+    except Exception as exc:
+        print(f"[aviso] El community manager falló ({exc}); se sigue publicando igual.")
+    _CACHE.update(tendencias=tendencias, ganadores=ganadores, pista=config.get("_aprendizaje", ""))
+
+
+def _por_tema(noticias: list, claves: list[str]) -> list:
+    """Noticias del tema pedido, tolerando faltas ("Fornite" = Fortnite) y palabras que no salen en el
+    titular ("sábado"): basta con que aparezcan al menos 2 de cada 3 palabras. Las mejores primero."""
+    import difflib
+
+    def esta(clave: str, palabras: set[str], texto: str) -> bool:
+        if clave in texto:
+            return True
+        return len(clave) >= 4 and bool(difflib.get_close_matches(clave, palabras, n=1, cutoff=0.8))
+
+    puntuadas = []
+    for n in noticias:
+        texto = _normalizar(f"{n.titulo} {n.resumen}")
+        palabras = set(texto.split())
+        nota = sum(esta(c, palabras, texto) for c in claves) / len(claves)
+        if nota >= (1 if len(claves) == 1 else 0.6):
+            puntuadas.append((nota, n))
+    puntuadas.sort(key=lambda x: x[0], reverse=True)
+    return [n for _, n in puntuadas]
+
+
+def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list, ganadores: list) -> int:
+    """Elige la noticia, crea la imagen / Reel / historia y lo publica."""
+    candidatas = [n for n in sources.obtener_noticias(config)
+                  if n.id not in vistos and n.url not in vistos and n.url not in _SIN_REEL]
+
+    # Botón "Temas a evitar": descarta en esta ejecución las noticias que mencionen esas palabras
+    evitar = [_normalizar(t) for t in os.environ.get("EVITAR", "").split(",") if t.strip()]
+    if evitar:
+        antes = len(candidatas)
+        candidatas = [n for n in candidatas
+                      if not any(t in _normalizar(f"{n.titulo} {n.resumen}") for t in evitar)]
+        print(f"[info] Temas a evitar: {', '.join(evitar)} → descartadas {antes - len(candidatas)} noticias.")
+
+    # Botón "Tema exacto": solo noticias de ese tema (aunque ya se haya hablado de él hace poco)
+    tema = os.environ.get("TEMA", "").strip()
+    if tema:
+        claves = [p for p in _normalizar(tema).split() if len(p) > 2 or p.isdigit()] or [_normalizar(tema)]
+        todas = sources.obtener_noticias(config)
+        del_tema = _por_tema(todas, claves)
+        nuevas = [n for n in del_tema if n.id not in vistos and n.url not in vistos]
+        if not del_tema:
+            # Noticias ya publicadas esta semana (ya no salen en el RSS): se pueden rehacer, p. ej. en
+            # modo Todo para sacar el reel o la historia que faltó
+            hace_7 = time.time() - 7 * 86400
+            pasadas = [sources.Noticia(id=f"{p['url']}#de-nuevo", titulo=p.get("titulo_original") or p["titular"],
+                                       resumen=p.get("titular", ""), url=p["url"], fuente=p.get("fuente", ""),
+                                       publicada_ts=p.get("ts", time.time()), imagen=None)
+                       for p in reversed(estado["publicadas"]) if p.get("url") and p.get("ts", 0) >= hace_7]
+            vistas_url, unicas = set(), []
+            for n in pasadas:
+                if n.url not in vistas_url:
+                    vistas_url.add(n.url)
+                    unicas.append(n)
+            del_tema = _por_tema(unicas, claves)[:3]
+            nuevas = del_tema
+            if del_tema:
+                print(f"[info] Tema exacto '{tema}': encontrado entre lo publicado esta semana; se rehace "
+                      f"({del_tema[0].titulo}).")
+        if not del_tema:  # último recurso: Google Noticias (no siempre deja leer el artículo entero)
+            del_tema = _por_tema(sources.buscar_tema(tema, claves), claves)
+            nuevas = [n for n in del_tema if n.url not in vistos]
+            print(f"[info] Tema exacto '{tema}': ni en las fuentes ni en lo publicado; Google Noticias da "
+                  f"{len(del_tema)} noticia(s).")
+        candidatas = nuevas or del_tema  # si todas ya se publicaron, se permite repetir: lo pidió el usuario
+        print(f"[info] Tema exacto '{tema}': {len(candidatas)} noticia(s) candidatas.")
+        if not candidatas:
+            print(f"[aviso] No hay ninguna noticia reciente sobre '{tema}'. No se publica nada.")
+            return 0
+        config["_tema_manual"] = tema
+        config["_forzar"] = True
+
+    # Botón "¿Qué publicar?": Noticia + historia (por defecto), Solo historia, Solo noticia, Solo reel
+    # o Todo (post con imagen + reel + historia de la MISMA noticia)
+    que = os.environ.get("QUE_PUBLICAR", "").strip().lower()
+    todo = que.startswith("todo")
+    solo_reel = "solo reel" in que
+    hacer_post = "solo historia" not in que
+    hacer_historia = ("solo noticia" not in que and not solo_reel
+                      and config["publicacion"].get("historias", True))
+    if not hacer_post:
+        print("[info] Modo: solo historia (no se publica en el muro).")
+    if solo_reel:
+        print("[info] Modo: solo reel (Reel con voz, sin post con imagen ni historia).")
+        config["_solo_reel"] = True
+    if todo:
+        print("[info] Modo: TODO (post con imagen + reel + historia de la misma noticia).")
+        config["_solo_reel"] = True  # que la IA elija una noticia con material para el reel
+
+    if prueba:
+        # Las pruebas no se guardan en la memoria: para no ver siempre la misma noticia,
+        # se barajan (entre noticias igual de masivas, el orden cambia en cada prueba).
+        random.shuffle(candidatas)
+    # Primero las noticias de streamers y juegos MASIVOS (búsqueda entre TODAS las noticias)
+    candidatas = _ordenar_por_masividad(candidatas, config, tendencias, ganadores)
+    candidatas = candidatas[:MAX_CANDIDATAS]
+    if not candidatas:
+        print("[info] No hay noticias nuevas. Nada que publicar.")
+        return 0
+
+    recientes = state.titulares_recientes(estado, config["publicacion"]["memoria_titulares"])
+    solo_con_foto = config["publicacion"].get("solo_con_foto", True)
+
+    # Palabras clave de lo publicado en las últimas ~12 publicaciones, para no repetir tema
+    temas_recientes = [video._tokens(f"{p.get('titulo_original', '')} {p.get('titular', '')}")
+                       for p in estado["publicadas"][-12:]]
+
+    def repetido(p: dict) -> bool:
+        claves = {t for t in video._tokens(f"{p['noticia'].titulo} {p['titular']}") if not t.isdigit()}
+        return any(len(claves & t) >= 2 for t in temas_recientes)
+
+    # Antes de preguntar a la IA, fuera las noticias de temas ya publicados (para no gastar sus intentos)
+    antes = len(candidatas)
+    frescas = [n for n in candidatas
+               # mismo umbral (2) que repetido(): lo que luego se descartaría, ni se le ofrece a la IA
+               if not any(len({t for t in video._tokens(n.titulo) if not t.isdigit()} & t) >= 2
+                          for t in temas_recientes)]
+    if frescas and not config.get("_tema_manual"):
+        candidatas = frescas
+        if len(frescas) < antes:
+            print(f"[info] {antes - len(frescas)} noticias descartadas por repetir un tema ya publicado.")
+
+    # Si la noticia elegida repite tema o no tiene foto real, la IA elige otra (máx. 6 veces)
+    post, foto, fotos_gen = None, None, iter(())
+    sin_foto, repetidas = [], []  # descartadas: último recurso para no quedarse NUNCA sin publicar
+    for _ in range(6):
+        post = writer.redactar(config, candidatas, recientes)
+        if post is None and not config.get("_forzar"):
+            # La IA quiso saltar: segundo intento obligándola a elegir la mejor disponible
+            print("[info] La IA no quiso publicar; se le pide que elija la mejor noticia disponible.")
+            config["_forzar"] = True
+            post = writer.redactar(config, candidatas, recientes)
+        if post is None:
+            break
+        if post.get("categoria") == "geek" and not config["_geek_permitido"] and not config.get("_tema_manual"):
+            print(f"[info] Noticia geek descartada (ya hubo una hace poco): {post['noticia'].titulo}")
+            candidatas = [n for n in candidatas if n is not post["noticia"]]
+            post = None
+            if not candidatas:
+                break
+            continue
+        if repetido(post) and not config.get("_tema_manual"):
+            print(f"[info] Tema ya publicado hace poco, se descarta: {post['noticia'].titulo}")
+            repetidas.append(post)
+            candidatas = [n for n in candidatas if n is not post["noticia"]]
+            post = None
+            if not candidatas:
+                break
+            continue
+        if not solo_con_foto:
+            break
+        fotos_gen = _fotos_candidatas(post, candidatas, config)
+        foto = _siguiente_foto_limpia(fotos_gen, config)
+        if foto is not None:
+            break
+        print(f"[info] La noticia elegida no tiene foto válida (o solo con marcas de agua), se descarta: "
+              f"{post['noticia'].titulo}")
+        sin_foto.append(post)
+        candidatas = [n for n in candidatas if n is not post["noticia"]]
+        post = None
+        if not candidatas:
+            break
+    sin_foto_limpia = False
+    if post is None and sin_foto:
+        # Último recurso 1: la mejor noticia que solo falló por la foto, con el fondo de Radar Gamer
+        # (nunca con la foto rechazada: podía llevar marca de agua de otra página)
+        post, foto, sin_foto_limpia = sin_foto[0], None, True
+        print(f"[info] Para no quedarse sin publicar: se usa '{post['noticia'].titulo}' con el fondo de la marca.")
+    elif post is None and repetidas:
+        # Último recurso 2: un tema ya tocado, pero con otra noticia (otro ángulo) mejor que nada
+        post = repetidas[0]
+        fotos_gen = _fotos_candidatas(post, candidatas, config)
+        foto = _siguiente_foto_limpia(fotos_gen, config)
+        sin_foto_limpia = foto is None
+        print(f"[info] Para no quedarse sin publicar: se usa '{post['noticia'].titulo}' aunque el tema ya salió.")
+    if post is None:
+        print("[info] La IA decidió no publicar en esta ejecución.")
+        return 0
+
+    # Noticia definitiva: se reescribe con el artículo completo (todos los datos, sin depender del enlace)
+    post = writer.completar(config, post)
+    noticia = post["noticia"]
+    print("\n" + "=" * 60 + f"\n{post['mensaje']}\n🔗 {noticia.url}\n" + "=" * 60 + "\n")
+
+    # Regla de la página: nunca posts con aspecto de enlace (tarjeta con vista previa).
+    # Sin imagen propia no se publica nada en esta ejecución.
+    try:
+        archivo = str(imagen.crear_imagen(post["titular"], noticia.fuente, noticia.url,
+                                          noticia.imagen, post.get("etiqueta", "ÚLTIMA HORA"),
+                                          destacar=post.get("destacar"), foto=foto, sin_foto=sin_foto_limpia))
+        print(f"[info] Imagen creada: {archivo}")
+    except Exception as exc:
+        print(f"[aviso] No se pudo crear la imagen ({exc}); no se publica nada esta vez "
+              "(nunca se publica como enlace).")
+        return 0
+
+    # Agente REVISOR VISUAL: nota del post terminado; si suspende, se prueba otra foto (máx. 2 veces)
+    # (en modo solo reel no se publica la imagen: no se gasta el límite de Groq en puntuarla)
+    nota = None if solo_reel else revisor.puntuar_post(config, archivo, post["titular"])
+    intentos = 0
+    while not revisor.aprobado(config, nota) and intentos < 2:
+        print(f"[info] Revisor visual: {nota['nota']}/10 — {nota.get('fallo') or 'no aprueba'}. Se prueba otra foto.")
+        alternativa = _siguiente_foto_limpia(fotos_gen, config)
+        if alternativa is None:
+            break
+        foto = alternativa
+        archivo = str(imagen.crear_imagen(post["titular"], noticia.fuente, noticia.url, noticia.imagen,
+                                          post.get("etiqueta", "ÚLTIMA HORA"), destacar=post.get("destacar"),
+                                          foto=foto))
+        nota = revisor.puntuar_post(config, archivo, post["titular"])
+        intentos += 1
+    if nota:
+        print(f"[info] Revisor visual: {nota['nota']}/10" + (f" — {nota['fallo']}" if nota.get("fallo") else ""))
+        post["nota_visual"] = nota["nota"]
+        if nota.get("marca_agua"):
+            print("[info] El post sigue mostrando la marca de agua de otra página: no se publica esta vez.")
+            return 0
+
+    datos_dir = pagina.datos_dir()
+    musica = montaje.elegir_musica(post.get("musica"))
+    if musica:
+        print(f"[info] Música ({post.get('musica') or 'cualquiera'}): {musica.name}")
+
+    # 1) Noticias de vídeo (tráiler, evento, pase de batalla…): el post es un REEL nativo.
+    #    Si el juego está en Steam se usa su tráiler OFICIAL; si no, un Reel propio animado.
+    reel, tipo_reel = None, ""
+    juego = (post.get("destacar") or [""])[0]
+    trailer = None
+    # 1a) Reel de CALIDAD con voz, subtítulos animados y fotos/tráiler en movimiento:
+    #     siempre en noticias de vídeo y, en el resto, 1 de cada "reels.cada" publicaciones.
+    if hacer_post and archivo and (solo_reel or todo or (config["publicacion"].get("reels", True)
+                                                 and _toca_reel(post, estado, config))):
+        try:
+            # Ficha de Steam del juego: tráiler oficial (vídeo real) y capturas oficiales
+            ficha = _ficha_steam(config, juego, noticia)
+            trailer = ficha if ficha and ficha.get("url") else None
+            if trailer:
+                print(f"[info] Tráiler oficial: {trailer['juego']} — {trailer['trailer']}")
+            # Otros medios que cuentan la misma noticia: más fotos distintas para el Reel
+            claves = crecimiento._tokens(noticia.titulo)
+            relacionadas = [n for n in candidatas if n is not noticia and n.fuente != noticia.fuente
+                            and len(claves & crecimiento._tokens(n.titulo)) >= 3]
+            capturas = list((ficha or {}).get("capturas") or [])
+            if not trailer:
+                # Sin tráiler: más fotos del juego (otras noticias suyas y Wikipedia) para que el reel salga
+                urls, otras = _fotos_genericas(juego or noticia.titulo, config, excluir=noticia)
+                capturas += urls[:2]
+                relacionadas += [n for n in otras[:4] if n not in relacionadas]
+            if os.environ.get("REEL_ULTIMO_RECURSO") == "1":
+                config.setdefault("reels", {})["min_fotos"] = 2
+                print("[info] Reel de último recurso: basta con 2 imágenes distintas.")
+            reel = reel_voz.crear(post, foto, datos_dir / "ultima_reel.mp4", musica,
+                                  trailer_url=trailer and trailer["url"], config=config,
+                                  capturas=capturas, relacionadas=relacionadas)
+            if reel:
+                tipo_reel = "reel con voz" + (" + tráiler oficial" if trailer else "")
+                print(f"[info] Reel creado ({tipo_reel}): {reel}")
+                print(f"[info] Guion del reel: {post.get('guion', '')}")
+        except Exception as exc:
+            print(f"[aviso] No se pudo crear el Reel con voz ({exc}).")
+            reel = None
+    if not reel and hacer_post and post.get("video") and config["publicacion"].get("reels", True) and archivo:
+        try:
+            if not trailer:  # mismas comprobaciones (cine, entrega correcta, Steam y luego Xbox)
+                ficha = _ficha_steam(config, juego, noticia)
+                trailer = ficha if ficha and ficha.get("url") else None
+            if trailer:
+                print(f"[info] Tráiler oficial: {trailer['juego']} — {trailer['trailer']}")
+                capa = imagen.crear_capa_reel(post["titular"], post.get("etiqueta", "TRÁILER"),
+                                              post.get("destacar"), datos_dir / "capa_reel.png")
+                reel = montaje.reel_desde_trailer(trailer["url"], capa, datos_dir / "ultima_reel.mp4",
+                                                  max_segundos=config["publicacion"].get("segundos_trailer", 45))
+                tipo_reel = "tráiler oficial"
+                print(f"[info] Reel creado ({tipo_reel}): {reel}")
+            else:
+                # Nunca un Reel hecho con la imagen del post (parece una historia y no retiene):
+                # sin vídeo ni fotos suficientes, se publica como post con imagen.
+                print("[info] Sin tráiler ni fotos suficientes para un Reel de calidad: se publica con imagen.")
+        except Exception as exc:
+            print(f"[aviso] No se pudo crear el Reel ({exc}); se publica con imagen.")
+            reel = None
+
+    if solo_reel and not reel:
+        print("[aviso] Modo solo reel: esta noticia no tiene material para un Reel de calidad (sin voz, sin "
+              "tráiler o con menos de 3 imágenes distintas). Se prueba con otra noticia.")
+        _SIN_REEL.add(noticia.url)
+        return SIN_REEL
+
+    # 2) Historia: vídeo vertical con música (si falla el vídeo, historia con foto)
+    historia_img, historia_mp4 = None, None
+    if archivo and hacer_historia:
+        if not hacer_post:
+            aviso = "SÍGUENOS PARA MÁS NOTICIAS"
+        elif reel:
+            aviso = "MIRA EL TRÁILER EN NUESTRA PÁGINA" if "tráiler" in tipo_reel else "MIRA EL VÍDEO EN NUESTRA PÁGINA"
+        else:
+            aviso = "NOTICIA COMPLETA EN NUESTRA PÁGINA"
+        try:
+            historia_img = imagen.crear_historia(Path(archivo), aviso=aviso)
+            print(f"[info] Historia creada: {historia_img}")
+            historia_mp4 = montaje.reel_desde_imagen(historia_img, datos_dir / "ultima_historia.mp4", musica,
+                                                     segundos=10)
+            print(f"[info] Historia en vídeo{' con música' if musica else ''}: {historia_mp4}")
+        except Exception as exc:
+            print(f"[aviso] Problema creando la historia ({exc}).")
+
+    # Estilo Dexerto: si el artículo trae más fotos reales y limpias, post con varias imágenes
+    galeria = []
+    if todo and not reel:
+        print("[aviso] Modo TODO: esta noticia no tiene material para un reel de calidad; se publican el post "
+              "y la historia.")
+    if hacer_post and (not reel or todo):
+        try:
+            galeria = _galeria(post, foto, config, datos_dir)
+        except Exception as exc:
+            print(f"[aviso] No se pudo preparar la galería ({exc}).")
+
+    contenido = {
+        "noticia": {"id": noticia.id, "url": noticia.url, "fuente": noticia.fuente, "titulo": noticia.titulo},
+        "titular": post["titular"], "mensaje": post["mensaje"],
+        "categoria": post.get("categoria", "gaming"), "nota_visual": post.get("nota_visual"),
+        "tema": _tema(f"{noticia.titulo} {post['titular']}", config),
+        "hacer_post": hacer_post, "tipo_reel": tipo_reel, "todo": todo,
+        "guion": post.get("guion", ""),  # para poder rehacer el mismo reel si hiciera falta
+        "archivo": archivo, "reel": str(reel) if reel else None, "galeria": galeria,
+        "historia_img": str(historia_img) if historia_img else None,
+        "historia_mp4": str(historia_mp4) if historia_mp4 else None,
+    }
+    if prueba:
+        borrador.guardar(contenido, datos_dir)
+        print("[prueba] Modo prueba: no se ha publicado nada. Lo generado está en 'Artifacts' (abajo del todo "
+              "en el resumen de la ejecución). Si te gusta, publícalo tal cual con el botón "
+              "'Publicar borrador' (Actions → Publicar borrador → Run workflow).")
+        return 0
+    return publicar_contenido(config, estado, contenido)
+
+
+def publicar_contenido(config: dict, estado: dict, c: dict) -> int:
+    """Publica en Facebook e Instagram lo ya generado (una ejecución normal o un borrador de prueba)."""
+    from types import SimpleNamespace
+
+    noticia = SimpleNamespace(**c["noticia"])
+    post = {"titular": c["titular"], "mensaje": c["mensaje"], "categoria": c.get("categoria", "gaming")}
+    archivo, reel, galeria = c["archivo"], c.get("reel"), list(c.get("galeria") or [])
+    historia_img, historia_mp4 = c.get("historia_img"), c.get("historia_mp4")
+    tipo_reel = c.get("tipo_reel") or ""
+
+    def subir_historia() -> str:
+        if historia_mp4:
+            try:
+                return facebook.publicar_historia_video(str(historia_mp4))
+            except Exception as exc:
+                print(f"[aviso] La historia en vídeo falló ({exc}); se sube con foto.")
+        return facebook.publicar_historia(str(historia_img))
+
+    if not c.get("hacer_post", True):
+        # Solo historia: aquí la historia es lo principal, así que si falla sí es un error
+        if not historia_img:
+            print("[error] No se pudo crear la historia de esta noticia.")
+            return 1
+        story_id = subir_historia()
+        state.registrar(estado, noticia, post["titular"], f"historia:{story_id}")
+        state.guardar(estado)
+        print(f"[ok] Historia publicada (sin post en el muro): {story_id}")
+        publicar_en_instagram(config, post, None, archivo, historia_img, historia_mp4, solo_historia=True)
+        return 0
+
+    fb_id = None
+    if reel:
+        try:
+            fb_id = facebook.publicar_reel(str(reel), post["mensaje"])
+            print(f"[ok] Reel publicado ({tipo_reel}): {fb_id}")
+        except Exception as exc:
+            print(f"[aviso] No se pudo publicar el Reel ({exc}); se publica con imagen.")
+            reel = None
+    if fb_id and c.get("todo"):
+        # Modo TODO: el reel queda registrado aparte (para medirlo y contestar sus comentarios) y
+        # además se publica el post con imagen de la misma noticia
+        state.registrar(estado, noticia, post["titular"], fb_id, tema=c.get("tema"), formato=tipo_reel,
+                        categoria=post["categoria"], nota_visual=c.get("nota_visual"))
+        state.guardar(estado)
+        ig_reel = publicar_en_instagram(config, post, reel, archivo, None, None, solo_historia=False)
+        if ig_reel:
+            estado["publicadas"][-1]["instagram_id"] = ig_reel
+            state.guardar(estado)
+        fb_id, reel = None, None
+    if fb_id is None:
+        if galeria:
+            enlace = "" if "news.google.com" in noticia.url else f"\n\n🔗 Artículo original: {noticia.url}"
+            fb_id = facebook.publicar_carrusel([archivo] + galeria, f"{post['mensaje']}{enlace}")
+            tipo_reel = "galería"
+            print(f"[ok] Publicado en Facebook con {len(galeria) + 1} imágenes: {fb_id}")
+        else:
+            fb_id = facebook.publicar(post["mensaje"], noticia.url, archivo)
+            tipo_reel = ""
+            print(f"[ok] Publicado en Facebook: {fb_id}")
+    state.registrar(estado, noticia, post["titular"], fb_id, tema=c.get("tema"),
+                    formato=tipo_reel or "imagen", categoria=post["categoria"],
+                    nota_visual=c.get("nota_visual"))
+    state.guardar(estado)
+
+    # La historia es un extra: si falla, el post ya está publicado y no se marca error
+    if historia_img:
+        try:
+            print(f"[ok] Historia publicada: {subir_historia()}")
+        except Exception as exc:
+            print(f"[aviso] No se pudo publicar la historia ({exc}). El post sí se publicó.")
+
+    ig_id = publicar_en_instagram(config, post, reel, archivo, historia_img, historia_mp4, solo_historia=False,
+                                  galeria=galeria)
+    if ig_id:  # para poder contestar también los comentarios de Instagram
+        estado["publicadas"][-1]["instagram_id"] = ig_id
+        state.guardar(estado)
+    return 0
+
+
+def _galeria(post: dict, foto, config: dict, carpeta: Path) -> list[str]:
+    """Hasta `galeria_max` fotos REALES extra del artículo (distintas, sin marcas de agua), en 4:5."""
+    maximo = int(config["publicacion"].get("galeria_max", 3))
+    if not config["publicacion"].get("galeria", True) or maximo <= 0 or foto is None:
+        return []
+    fotos = reel_voz.fotos_del_articulo(post["noticia"].url, foto, maximo=1 + maximo + 2)[1:]
+    rutas = []
+    noticia = f"{post.get('titular', '')} ({post['noticia'].titulo})"
+    for img in fotos:
+        if len(rutas) >= maximo:
+            break
+        if not revisor.foto_valida(config, img, noticia):
+            continue
+        ruta = carpeta / f"ultima_galeria_{len(rutas)}.jpg"
+        imagen.lienzo_galeria(img).save(ruta, "JPEG", quality=92)
+        rutas.append(str(ruta))
+    if rutas:
+        print(f"[info] Galería estilo Dexerto: portada + {len(rutas)} foto(s) reales del artículo.")
+    return rutas
+
+
+def publicar_en_instagram(config: dict, post: dict, reel, archivo, historia_img, historia_mp4,
+                          solo_historia: bool, galeria: list[str] | None = None) -> str | None:
+    """Repite en Instagram lo publicado en Facebook. Es un extra: si falla, Facebook ya está hecho.
+    Devuelve el id del post de Instagram (o None)."""
+    if not config["publicacion"].get("instagram", True):
+        return None
+    try:
+        if not instagram.cuenta():
+            print("[info] La página no tiene Instagram vinculado; se omite Instagram.")
+            return None
+    except Exception as exc:
+        print(f"[aviso] No se pudo comprobar la cuenta de Instagram ({exc}).")
+        return None
+    ig_post = None
+    if not solo_historia:
+        try:
+            if reel:
+                ig_post = instagram.publicar_reel(str(reel), post['mensaje'])
+                print(f"[ok] Reel publicado en Instagram: {ig_post}")
+            elif galeria:
+                ig_post = instagram.publicar_carrusel([archivo] + galeria, post['mensaje'])
+                print(f"[ok] Carrusel en Instagram: {ig_post}")
+            else:
+                ig_post = instagram.publicar_foto(archivo, post['mensaje'])
+                print(f"[ok] Post publicado en Instagram: {ig_post}")
+        except Exception as exc:
+            print(f"[aviso] No se pudo publicar en Instagram ({exc}).")
+    if historia_img or historia_mp4:
+        try:
+            ig_id = instagram.publicar_historia(str(historia_mp4) if historia_mp4 else None,
+                                                str(historia_img) if historia_img else None)
+            print(f"[ok] Historia publicada en Instagram: {ig_id}")
+        except Exception as exc:
+            print(f"[aviso] No se pudo publicar la historia en Instagram ({exc}).")
+    return ig_post
+
+
+def _franja_automatica():
+    """Ejecuciones programadas (AUTO=true): qué franja toca. Devuelve (clave, publicadas_antes) o sale
+    sin hacer nada si la franja de ahora ya está hecha (así una ejecución repetida nunca duplica)."""
+    from . import franjas
+    config, estado = pagina.cargar_config(), state.cargar()
+    franja = franjas.pendiente(config, estado)
+    if franja is None:
+        print("[info] Horario: no hay ninguna publicación ni reel pendiente ahora (ya hecho o fuera de "
+              "horario). No se hace nada.")
+        sys.exit(0)
+    k, tipo = franja
+    os.environ["QUE_PUBLICAR"] = "Solo reel" if tipo == "reel" else "Noticia + historia"
+    print(f"[info] Horario: toca la franja {k} → {os.environ['QUE_PUBLICAR']}.")
+    return k, len(estado.get("publicadas", []))
+
+
+if __name__ == "__main__":
+    franja = None
+    if os.environ.get("AUTO", "").lower() == "true" and os.environ.get("MODO_PRUEBA", "").lower() != "true":
+        franja = _franja_automatica()
+    try:
+        codigo = main()
+        while codigo == SIN_REEL and len(_SIN_REEL) < INTENTOS_REEL:
+            print(f"\n[info] Reintento de Reel {len(_SIN_REEL) + 1}/{INTENTOS_REEL} con otra noticia.\n")
+            codigo = main()
+        if codigo == SIN_REEL:
+            # Los reels son lo más importante: último intento con la mejor noticia y requisitos mínimos
+            # (2 fotos distintas, con las fotos genéricas del juego) antes de rendirse
+            print(f"\n[info] Ninguna de {INTENTOS_REEL} noticias daba para un Reel completo: último recurso.\n")
+            os.environ["REEL_ULTIMO_RECURSO"] = "1"
+            _SIN_REEL.clear()
+            codigo = main()
+        if codigo == SIN_REEL:
+            print("[aviso] Ni con el último recurso salió un Reel: no se publica nada esta vez.")
+            codigo = 0
+    except facebook.FacebookError as exc:
+        print(f"[error] {exc}")
+        codigo = 1
+    if franja:
+        from . import franjas
+        estado = state.cargar()
+        ok = len(estado.get("publicadas", [])) > franja[1]
+        franjas.marcar(estado, franja[0], ok, "" if ok else f"sin publicar (código {codigo})")
+        state.guardar(estado)
+        print(f"[info] Horario: franja {franja[0]} {'HECHA' if ok else 'sin publicar (se reintenta si hay tiempo)'}.")
+    sys.exit(codigo)

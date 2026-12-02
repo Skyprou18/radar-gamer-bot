@@ -1,0 +1,207 @@
+# ============================================================
+#  Configuración del bot de noticias gaming para Facebook
+#  Puedes editar este archivo sin tocar el código.
+# ============================================================
+
+pagina:
+  nombre: "Radar Gamer"
+  idioma: "español neutro (válido para España y Latinoamérica)"
+  # Personalidad de la página: cómo "habla" en sus publicaciones
+  tono: >
+    Cercano y gamer, con humor ligero y algo de picardía cuando la noticia lo permite
+    (un comentario irónico, una broma suave), pero siempre fiel a los datos.
+    Nada de insultos, vulgaridades ni mayúsculas en todo el texto. Usa 1-2 emojis.
+
+publicacion:
+  # Los posts SIEMPRE son imagen propia de Radar Gamer o Reel. Nunca se publican como "enlace"
+  # (tarjeta con vista previa del medio o de YouTube). El enlace a la noticia va como texto.
+  modo: "imagen"
+  # Saltar las noticias que no traen una foto real (las de fondo genérico enganchan mucho menos)
+  solo_con_foto: true
+  # Estilo Dexerto: si el artículo trae más fotos reales y limpias, el post lleva la portada + hasta
+  # galeria_max fotos extra (sin texto encima). Las fotos que cuentan la historia son lo que más engancha.
+  galeria: true
+  galeria_max: 3
+  # Publicar también una historia (24 h) con cada noticia
+  historias: true
+  # Noticias de tráiler, evento, pase de batalla…: el post es un REEL nativo.
+  # Usa el tráiler oficial de la tienda de Steam si el juego está allí; si no, un Reel propio animado.
+  reels: true
+  # Repetir cada post, Reel e historia en Instagram (@r4dargamer, vinculado a la página)
+  instagram: true
+  # Duración máxima del tráiler dentro del Reel (segundos)
+  segundos_trailer: 30
+  # Solo se consideran noticias publicadas en las últimas N horas
+  max_horas_antiguedad: 12
+  # Número de titulares ya publicados que se recuerdan para evitar repetir la misma noticia
+  memoria_titulares: 40
+  # Hashtags fijos que se añaden siempre al final (además de los que elija la IA)
+  hashtags_fijos: ["#gaming", "#videojuegos"]
+
+ia:
+  # "auto": usa la IA de la que hayas puesto clave en GitHub: Claude > Groq > Gemini.
+  # "groq" o "gemini": gratis (sin tarjeta).  "claude": de pago.
+  proveedor: "auto"
+  # Modelos gratis (si uno deja de existir, el bot prueba otros automáticamente)
+  modelo_groq: "openai/gpt-oss-120b"
+  modelo_gemini: "gemini-2.5-flash"
+  # Solo se usan si activas Claude (opcional, de pago):
+  modelo: "claude-opus-5-5"
+  esfuerzo: "low"                   # low | medium | high  (low = más barato y suficiente)
+
+# Temas MASIVOS: las noticias que los mencionan pasan primero a la IA (puedes añadir o quitar nombres)
+streamers_masivos: ["ibai", "rubius", "auronplay", "vegetta", "willyrex", "thegrefg", "grefg", "spreen",
+  "juan guarnizo", "westcol", "elmariana", "rivers", "quackity", "fernanfloo", "ishowspeed",
+  "kai cenat", "xqc", "mrbeast", "ninja", "pokimane", "twitch", "streamer", "youtuber", "tiktoker"]
+juegos_masivos: ["gta", "grand theft auto", "fortnite", "minecraft", "roblox", "call of duty", "warzone",
+  "ea sports fc", "fifa", "pokemon", "mario", "zelda", "free fire", "league of legends", "valorant",
+  "counter-strike", "cs2", "clash royale", "brawl stars", "among us", "the last of us", "god of war",
+  "spider-man", "resident evil", "assassin's creed", "elden ring", "hollow knight", "silksong",
+  "rockstar", "red dead", "kirby",
+  "battlefield", "apex legends", "overwatch", "genshin", "sonic", "halo", "the witcher", "cyberpunk",
+  "skyrim", "metal gear", "silent hill", "street fighter", "mortal kombat", "rocket league", "dota"]
+# Consolas y tiendas: suman poco (casi todas las noticias las mencionan, incluso juegos de nicho)
+marcas_masivas: ["playstation", "ps5", "ps6", "xbox", "switch 2", "nintendo", "steam"]
+
+# Community manager: contesta los comentarios nuevos en cada ejecución (antes de publicar).
+# Necesita que el token de la página tenga los permisos pages_read_user_content y pages_manage_engagement.
+# En modo prueba solo enseña lo que contestaría (archivo ultima_comunidad.txt en Artifacts).
+memes:
+  por_dia: 5            # México 10:22, 13:22, 16:22, 19:22, 21:22 (ver .github/workflows/memes.yml)
+  separacion_min: 100   # nunca dos memes con menos de 100 min de diferencia
+
+horario:
+  # Franjas en hora UTC (México = UTC-6). Deben coincidir con los "cron" de .github/workflows/publicar.yml.
+  # 7 publicaciones (México: 7:07, 9:07, 12:07, 14:07, 17:07, 20:07, 22:07): sitio para 5 memes al día
+  publicaciones: ["13:07", "15:07", "18:07", "20:07", "23:07", "02:07", "04:07"]
+  reels: ["13:37", "15:37", "16:37", "17:37", "19:37", "20:37", "22:37", "23:37", "01:37", "03:37"]
+  ventana_min: 100   # una franja que GitHub se salte se recupera en la siguiente ejecución (hasta 100 min)
+  max_intentos: 2
+
+comunidad:
+  activa: true
+  dias: 3                 # comentarios de los posts de los últimos N días
+  posts: 12               # cuántos posts recientes se revisan
+  max_por_ejecucion: 15
+  instagram: true
+  # Para que se vea natural (no un bot): probabilidad de contestar una pregunta / otro comentario,
+  # y de dejar un comentario sin "me gusta"
+  prob_respuesta_pregunta: 0.75
+  prob_respuesta: 0.35
+  prob_sin_like: 0.25
+  # Personas a las que se contesta SIEMPRE, con un poquito más de cariño (sin que se note): sus nombres
+  # van en el secreto CERCANOS de GitHub (separados por comas), nunca aquí, porque el código es público.
+  # Facebook solo da su nombre si tienen un rol en la app de Meta.
+  cercanos: []
+  persona: |
+    Gamer de toda la vida que lleva la página con sus amigos. Habla como en un grupo de WhatsApp de
+    gamers: cercano, con humor y algo de vacile sano, sin pasarse. Sabe de juegos y lo demuestra con
+    datos cortos. Español neutro latino; puede soltar alguna expresión gamer ("GG", "F", "nerfeo").
+  ejemplos:
+    - {comentario: "y el precio?", respuesta: "todavía no lo sueltan, pero barato no va a ser 💀"}
+    - {comentario: "GTA 6 nunca va a salir", respuesta: "a este paso sale antes Half-Life 3"}
+    - {comentario: "esa noticia es falsa", respuesta: "es rumor por ahora, lo dice el post. Si lo confirman te tocará pagar las pizzas"}
+    - {comentario: "qué juego es el de la foto?", respuesta: "Hollow Knight: Silksong, el mismo de la noticia"}
+    - {comentario: "primero", respuesta: "GG, toma tu medalla imaginaria 🏅"}
+    - {comentario: "XboGOD ganando a g4ystation", respuesta: "qué bonito es tener fe 💀"}
+    - {comentario: "eso pesa más que mi pc entera", respuesta: "tu pc pidiendo jubilación anticipada"}
+
+# Reels de calidad: voz neuronal gratis (edge-tts) + subtítulos animados + fotos/tráiler en movimiento.
+# cada: 2 = se alterna post con imagen y Reel (las noticias de vídeo siempre son Reel). 1 = siempre Reel.
+# Voces: es-MX-JorgeNeural, es-MX-DaliaNeural, es-ES-AlvaroNeural, es-CO-GonzaloNeural, es-AR-TomasNeural…
+reels:
+  cada: 2
+  voz: "es-MX-JorgeNeural"
+  velocidad: "+15%"
+  volumen_musica: 0.12
+  # Retención: planos de ~1,9 s, "whoosh" en cada corte y sin tarjeta final (el vídeo se repite solo)
+  segundos_plano: 1.9
+  whoosh: true
+  volumen_whoosh: 0.35
+  cierre: false
+
+# Agente revisor visual (IA con visión gratis de Groq): descarta fotos con marcas de agua de otras páginas
+# y pone nota del 1 al 10 a cada post; por debajo de nota_minima prueba otra foto. modelo: vacío = automático.
+revisor:
+  nota_minima: 6
+  modelo: ""
+
+# Mundo geek/otaku: se permite "una que otra" noticia (máx. 1 de cada N publicaciones)
+geek_cada: 4
+geek_masivo: ["anime", "manga", "otaku", "dragon ball", "goku", "one piece", "naruto", "demon slayer",
+  "kimetsu", "jujutsu kaisen", "attack on titan", "shingeki", "chainsaw man", "my hero academia",
+  "studio ghibli", "ghibli", "miyazaki", "toriyama", "crunchyroll", "cosplay", "marvel", "avengers",
+  "dc comics", "batman", "superman", "joker", "star wars", "harry potter", "el senor de los anillos",
+  "lord of the rings", "stranger things", "doblaje", "actor de doblaje", "seiyuu"]
+
+# Palabras que hacen descartar una noticia (ofertas, guías, etc.)
+excluir_si_contiene:
+  - "deal"
+  - "oferta"
+  - "descuento"
+  - "mejor precio"
+  - "rebaja"
+  - "chollo"
+  - "black friday"
+  - "cyber monday"
+  - "% off"
+  - "buy 2"
+  - "guía"
+  - "guide:"
+  - "how to"
+  - "cómo conseguir"
+  - "safe codes"
+  - "codes"
+  - "códigos"
+  - "review roundup"
+  - "wordle"
+  # Publicidad y apuestas (no aportan nada a la comunidad y Facebook las penaliza)
+  - "sponsored"
+  - "patrocinado"
+  - "casino"
+  - "apuestas"
+  - "betting"
+  - "vavada"
+
+# Fuentes RSS (probadas y funcionando). Las de inglés se traducen y redactan en español.
+fuentes:
+  - { nombre: "Eurogamer España",  url: "https://www.eurogamer.es/feed" }
+  - { nombre: "Vandal",            url: "https://vandal.elespanol.com/xml.cgi" }
+  - { nombre: "3DJuegos",          url: "https://www.3djuegos.com/feedburner.xml" }
+  - { nombre: "Hobby Consolas",    url: "https://www.hobbyconsolas.com/rss" }
+  - { nombre: "IGN",               url: "https://feeds.feedburner.com/ign/games-all" }
+  - { nombre: "GameSpot",          url: "https://www.gamespot.com/feeds/game-news" }
+  - { nombre: "PC Gamer",          url: "https://www.pcgamer.com/rss/" }
+  - { nombre: "Polygon",           url: "https://www.polygon.com/rss/index.xml" }
+  - { nombre: "VGC",               url: "https://www.videogameschronicle.com/feed/" }
+  - { nombre: "Gematsu",           url: "https://www.gematsu.com/feed" }
+  - { nombre: "PlayStation Blog",  url: "https://blog.playstation.com/feed/" }
+  - { nombre: "Xbox Wire",         url: "https://news.xbox.com/en-us/feed/" }
+  - { nombre: "Nintendo Life",     url: "https://www.nintendolife.com/feeds/latest" }
+  - { nombre: "Eurogamer",         url: "https://www.eurogamer.net/feed" }
+  # Más historias curiosas y de comunidad (añadidas tras el análisis de competencia)
+  - { nombre: "Kotaku",            url: "https://kotaku.com/rss" }
+  - { nombre: "Dexerto",           url: "https://www.dexerto.es/feed/" }
+  - { nombre: "Dexerto (EN)",      url: "https://www.dexerto.com/feed/" }   # streamers y noticias virales
+  - { nombre: "VidaExtra",         url: "https://www.vidaextra.com/feedburner.xml" }
+  - { nombre: "TierraGamer",       url: "https://www.tierragamer.com/feed/" }
+
+# Canales oficiales de YouTube donde buscar el vídeo de la noticia (lista pública RSS, sin claves)
+canales_youtube:
+  - { nombre: "PlayStation",          id: "UC-2Y8dQb0S6DtpxNgAKoJKA" }
+  - { nombre: "Xbox",                 id: "UCjBp_7RuDBUYbd1LegWEJ8g" }
+  - { nombre: "Nintendo of America",  id: "UCGIY_O-8vW4rfX98KlMkvRg" }
+  - { nombre: "Nintendo España",      id: "UC7jT5YnTBAOf2JTRrCR0K6g" }
+  - { nombre: "Xbox Latinoamérica",   id: "UCCsJ6ogHmbdhujwyhd70KHg" }
+  - { nombre: "IGN",                  id: "UCKy1dAqELo0zrOtPkf0eTMw" }
+  - { nombre: "GameSpot",             id: "UCbu2SsF-Or3Rsn3NxqODImw" }
+  - { nombre: "Ubisoft",              id: "UC0KU8F9jJqSLS11LRXvFWmg" }
+  - { nombre: "Call of Duty",         id: "UC9YydG57epLqxA9cTzZXSeQ" }
+  - { nombre: "Fortnite",             id: "UClG8odDC8TS6Zpqk9CGVQiQ" }
+  - { nombre: "Riot Games",           id: "UCJEGvSZnQ1pkVfHO8s5G8hA" }
+  - { nombre: "Capcom USA",           id: "UCW7h-1mymnJ96akzjrmiIgA" }
+  - { nombre: "Square Enix",          id: "UC6SmH9mR82nj28_NNg_rZvA" }
+  - { nombre: "Rockstar Games",       id: "UC6VcWc1rAoWdBCM0JxrRQ3A" }
+  - { nombre: "Bethesda",             id: "UCvZHe-SP3xC7DdOk4Ri8QBw" }
+  - { nombre: "SEGA",                 id: "UCVkqs_Q88BDmyaWwjYJ8_Ig" }
+  - { nombre: "KOEI TECMO",           id: "UCvGWdOpqf44AChMzqV9Ja5Q" }

@@ -1,0 +1,63 @@
+name: Meme del dia
+
+# 5 memes ORIGINALES al día sobre noticias gaming de hoy. Hora de México: 10:22, 13:22, 16:22, 19:22,
+# 21:22 (UTC 16, 19, 22, 1, 3). El despertador cron-job.org llama a esas horas; estos cron son el respaldo
+# (el bot nunca publica dos memes con menos de 100 min de diferencia, así que no se duplican).
+# Un "juez de humor" puntúa cada meme: si ninguno llega a 7/10, ese turno no se publica nada.
+# Botón "Run workflow" con "prueba" marcado: lo crea pero no lo publica (se ve en Artifacts).
+on:
+  schedule:
+    - cron: "22 16,19,22,1,3 * * *"
+  workflow_dispatch:
+    inputs:
+      prueba:
+        description: "Modo prueba (crea el meme pero no lo publica)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write   # para guardar data/estado.json (memes ya hechos)
+
+concurrency:
+  group: memes   # turno propio: un meme en cola nunca cancela una publicación o un reel que espera
+  cancel-in-progress: false
+
+jobs:
+  meme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      # Solo lo que usan los memes (sin vídeo ni voz): instala en segundos y gasta menos minutos
+      - run: pip install requests feedparser pyyaml pillow
+      - name: Crear y publicar el meme
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          MODO_PRUEBA: ${{ inputs.prueba }}
+        run: python -m bot.memes
+      - name: Guardar el meme para verlo (Artifacts)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: meme
+          path: data/ultimo_meme.jpg
+          if-no-files-found: ignore
+          retention-days: 7
+      - name: Guardar memoria
+        if: success()
+        run: |
+          git config user.name "gaming-news-bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/estado.json
+          git diff --cached --quiet || (git commit -m "Meme del dia" && git pull --rebase && git push)
