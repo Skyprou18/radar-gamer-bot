@@ -556,21 +556,23 @@ _EJEMPLO_GUION = ("Fortnite multiplica por diez el token. Y espera al último da
                   "Y el token da veintiocho días de tienda gratis. ¿Lo vas a intentar este sábado?")
 
 
-def guion_reel(config: dict, titular: str, hechos: str, borrador: str = "") -> str | None:
+def guion_reel(config: dict, titular: str, hechos: str, borrador: str = "", estilo: str = "B") -> str | None:
     """Guion del reel en un paso DEDICADO (los modelos gratis cumplen mejor la longitud si solo hacen esto):
     40-52 palabras (17-21 s de voz), gancho, bucle abierto, datos y pregunta que conecta con el inicio.
     Se cuentan las palabras y se repite hasta 2 veces. None si no sale ninguno válido."""
     from . import ia_gratis
+    # Estilo B (nuevo): 44-56 palabras (~18 s). Estilo A (clásico): 58-72 palabras (~25 s).
+    lo, hi, tope, centro = (58, 72, 75, 65) if estilo == "A" else (44, 56, 58, 50)
     sistema = f"""Escribes guiones de voz para reels de noticias de videojuegos en español latino neutro.
 Reglas OBLIGATORIAS:
-- ENTRE 44 Y 56 PALABRAS en total (cuenta las palabras). Frases de máximo 8 palabras.
+- ENTRE {lo} Y {hi} PALABRAS en total (cuenta las palabras). Frases de máximo {8 if estilo != "A" else 10} palabras.
 - Frase 1: gancho que se entienda solo y nombre el juego, terminado en punto.
 - Frase 2: promete un dato para el final ("Y espera al último dato."), y ese dato DEBE llegar.
 - Luego 3-4 frases con datos concretos de los HECHOS (nunca inventes nada). El más fuerte, en la penúltima.
 - Última frase: pregunta muy corta a la comunidad que enlace con la primera frase.
 - Números escritos con letras ("diez", "GTA seis"). Ortografía perfecta, con todas las tildes.
 - Sin emojis, hashtags ni comillas.
-Ejemplo de la LONGITUD correcta (46 palabras): "{_EJEMPLO_GUION}"
+Ejemplo de estilo (46 palabras; ajusta la longitud a {lo}-{hi}): "{_EJEMPLO_GUION}"
 Responde SOLO con el guion, sin nada más."""
     usuario = f"TITULAR: {titular}\n\nHECHOS:\n{hechos[:2500]}" + (f"\n\nBorrador (demasiado corto o largo):\n{borrador}" if borrador else "")
     mejor = None
@@ -581,11 +583,11 @@ Responde SOLO con el guion, sin nada más."""
             break
         texto = " ".join(texto.replace("*", "").strip().strip('"“”').split())
         n = len(texto.split())
-        if mejor is None or abs(n - 50) < abs(len(mejor.split()) - 50):
+        if mejor is None or abs(n - centro) < abs(len(mejor.split()) - centro):
             mejor = texto
-        if 44 <= n <= 58:
+        if lo <= n <= tope:
             return texto
-        usuario += f"\n\nTu guion tenía {n} palabras. Tiene que tener ENTRE 44 Y 56. Escríbelo otra vez."
+        usuario += f"\n\nTu guion tenía {n} palabras. Tiene que tener ENTRE {lo} Y {hi}. Escríbelo otra vez."
     return mejor if mejor and len(mejor.split()) >= 30 else None
 
 
