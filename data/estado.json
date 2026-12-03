@@ -891,7 +891,30 @@
       "titulo_original": "GTA RP streamer Ripoozi making “miraculous” recovery after car crash left him in coma",
       "titular": "Ripoozi sale del coma y recupera la vida tras accidente en TwitchCon",
       "facebook_id": "1469416036253963_122097810999573128",
-      "fecha": "2026-12-03 15:08 UTC"
+      "fecha": "2026-12-03 15:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796312252
+    },
+    {
+      "tema": "call of duty",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796312403,
+      "hora_utc": 15,
+      "id": "https://tierragamer.com/?p=765762",
+      "url": "https://tierragamer.com/noticias/videojuegos/call-of-duty-modern-warfare-4-ahora-te-dejara-tener-tu-perro-pero-tiene-su-costo/",
+      "fuente": "TierraGamer",
+      "titulo_original": "Call of Duty: Modern Warfare 4 ahora te dejará tener tu perro, pero tiene su costo",
+      "titular": "Modern Warfare 4 vende perros por $30 con paquete BlackCell",
+      "facebook_id": "122097830061573128",
+      "fecha": "2026-12-03 15:40 UTC",
+      "instagram_id": "18117023399133545"
     }
   ],
   "comentarios_vistos": [
@@ -979,6 +1002,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796310550
+    },
+    "2026-12-03 15:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796312432
     }
   },
   "memes": [
