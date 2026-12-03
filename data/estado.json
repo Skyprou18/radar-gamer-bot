@@ -999,7 +999,30 @@
       "titulo_original": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
       "titular": "GTA 6: 55 segundos para salvar a Nicole o perderla",
       "facebook_id": "1469416036253963_122097990057573128",
-      "fecha": "2026-12-03 20:08 UTC"
+      "fecha": "2026-12-03 20:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796330253
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796330356,
+      "hora_utc": 20,
+      "id": "steam:1174180:2026-12-03",
+      "url": "https://store.steampowered.com/app/1174180/",
+      "fuente": "Steam",
+      "titulo_original": "Red Dead Redemption 2",
+      "titular": "Red Dead Redemption 2 con 75 % de descuento",
+      "facebook_id": "122098033047573128",
+      "fecha": "2026-12-03 20:39 UTC",
+      "instagram_id": "18103966850438749"
     }
   ],
   "comentarios_vistos": [
@@ -1117,6 +1140,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796328571
+    },
+    "2026-12-03 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796330386
     }
   },
   "memes": [
@@ -1182,6 +1210,13 @@
       "nota": 8.0,
       "facebook_id": "1469416036253963_122098024053573128",
       "instagram_id": null
+    }
+  ],
+  "respaldo": [
+    {
+      "tipo": "steam",
+      "id": "1174180",
+      "ts": 1796330386
     }
   ]
 }
