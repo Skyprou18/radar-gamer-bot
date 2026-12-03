@@ -273,8 +273,10 @@ def _tienda_fortnite() -> tuple[list[dict], str | None, datetime]:
             rareza = (int(h[0:2], 16), int(h[2:4], 16), int(h[4:6], 16))
         tipo = (it.get("type") or {}).get("value", "")
         nuevo = (e.get("inDate") or "")[:10] == hoy or "nuevo" in str((e.get("banner") or {}).get("value", "")).lower()
-        objetos.append({"nombre": nombre, "precio": e.get("finalPrice") or 0, "img": img, "rareza": rareza,
-                        "nuevo": nuevo, "lote": bool(e.get("bundle")), "tipo": tipo,
+        antes, ahora = e.get("regularPrice") or 0, e.get("finalPrice") or 0
+        descuento = round(100 * (1 - ahora / antes)) if antes > ahora > 0 else 0
+        objetos.append({"nombre": nombre, "precio": ahora, "antes": antes, "descuento": descuento, "img": img,
+                        "rareza": rareza, "nuevo": nuevo, "lote": bool(e.get("bundle")), "tipo": tipo,
                         "seccion": (e.get("layout") or {}).get("name", "")})
     # Primero lo nuevo, luego lotes y trajes (lo más vistoso), luego lo más caro
     objetos.sort(key=lambda o: (not o["nuevo"], not o["lote"], o["tipo"] != "outfit", -o["precio"]))
@@ -310,7 +312,11 @@ def _casilla(obj: dict, tam: int, icono_pavos: Image.Image | None) -> Image.Imag
         ds.line([(0, y), (tam, y)], fill=(0, 0, 0, int(220 * y / banda)))
     casilla.alpha_composite(sombra, (0, tam - banda))
     nombre = obj["nombre"].upper()
-    f = _f(int(tam * 0.11))
+    t_nombre = int(tam * 0.11)
+    f = _f(t_nombre)
+    while f.getlength(nombre) > tam - 24 and t_nombre > int(tam * 0.075):  # antes de cortar, letra más pequeña
+        t_nombre -= 2
+        f = _f(t_nombre)
     while f.getlength(nombre) > tam - 24 and len(nombre) > 4:
         nombre = nombre[:-2] + "…" if not nombre.endswith("…") else nombre[:-2] + "…"
     d.text((tam // 2, tam - int(tam * 0.13)), nombre, font=f, fill=BLANCO, anchor="ms")
@@ -325,6 +331,10 @@ def _casilla(obj: dict, tam: int, icono_pavos: Image.Image | None) -> Image.Imag
     d.text((x0, tam - 12), precio, font=fp, fill=BLANCO, anchor="ls")
     if obj["nuevo"]:
         _pastilla(d, 14, 14, "NUEVO", VERDE, tam=int(tam * 0.08))
+    if obj.get("descuento"):  # rebaja (lotes): lo que más se comparte
+        texto = f"-{obj['descuento']}%"
+        ancho = _f(int(tam * 0.08)).getlength(texto) + 56
+        _pastilla(d, tam - 14 - ancho, 14, texto, imagen.ROSA, color=BLANCO, tam=int(tam * 0.08))
     return casilla
 
 
@@ -372,9 +382,16 @@ def serie_fortnite(prueba: bool = False, paginas: int = 4) -> None:
         archivos.append(_imagen_tienda(tramo, f"TIENDA DE FORTNITE · {fecha.day} {MESES[fecha.month - 1][:3].upper()}",
                                        sub, icono, DATOS / f"serie_fortnite_{p}.jpg"))
     destacados = [o["nombre"] for o in objetos[:4]]
+    rebajas = sorted((o for o in objetos if o.get("descuento")), key=lambda o: -o["descuento"])[:3]
+    def _pv(n):
+        return f"{n:,}".replace(",", ".")
     lineas = [f"🛒 TIENDA DE FORTNITE de hoy, {_fecha(fecha)}",
               (f"🔥 {nuevos} novedades" if nuevos else "🔥 Lo más destacado") + f": {', '.join(destacados)}… "
-              f"Desliza para verla completa 👉",
+              f"Desliza para verla completa 👉"]
+    if rebajas:
+        lineas.append("💸 Rebajas: " + " · ".join(f"{o['nombre']} a {_pv(o['precio'])} paVos (antes {_pv(o['antes'])})"
+                                               for o in rebajas))
+    lineas += [
               "👉 ¿Qué te vas a comprar hoy? ¿Algo merece la pena?",
               "📌 Cada día a esta hora, la tienda nueva. ¡Activa las notificaciones!",
               "#Fortnite #TiendaFortnite #FortniteShop #gaming #videojuegos"]
