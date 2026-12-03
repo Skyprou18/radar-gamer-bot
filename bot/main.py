@@ -561,7 +561,8 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
     trailer = None
     # 1a) Reel de CALIDAD con voz, subtítulos animados y fotos/tráiler en movimiento:
     #     siempre en noticias de vídeo y, en el resto, 1 de cada "reels.cada" publicaciones.
-    if hacer_post and archivo and (solo_reel or todo or (config["publicacion"].get("reels", True)
+    solo_imagen = os.environ.get("SOLO_IMAGEN") == "1"  # modo Todo: la parte del post es SIEMPRE con imagen
+    if hacer_post and archivo and not solo_imagen and (solo_reel or todo or (config["publicacion"].get("reels", True)
                                                  and _toca_reel(post, estado, config))):
         try:
             # Ficha de Steam del juego: tráiler oficial (vídeo real) y capturas oficiales
@@ -592,7 +593,7 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
         except Exception as exc:
             print(f"[aviso] No se pudo crear el Reel con voz ({exc}).")
             reel = None
-    if not reel and hacer_post and post.get("video") and config["publicacion"].get("reels", True) and archivo:
+    if not reel and not solo_imagen and hacer_post and post.get("video") and config["publicacion"].get("reels", True) and archivo:
         try:
             if not trailer:  # mismas comprobaciones (cine, entrega correcta, Steam y luego Xbox)
                 ficha = _ficha_steam(config, juego, noticia)
@@ -862,7 +863,9 @@ if __name__ == "__main__":
             # distintos: así el reel no depende de que esa noticia tenga vídeo)
             print("[info] Modo TODO: primero post + historia, después un reel (cada uno con su mejor material).")
             os.environ["QUE_PUBLICAR"] = "Noticia + historia"
+            os.environ["SOLO_IMAGEN"] = "1"
             codigo_post = _ejecutar()
+            os.environ.pop("SOLO_IMAGEN", None)
             os.environ["QUE_PUBLICAR"] = "Solo reel"
             _SIN_REEL.clear()
             codigo = _ejecutar() or codigo_post
