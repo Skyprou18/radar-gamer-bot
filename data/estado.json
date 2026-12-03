@@ -137,7 +137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "pokemon",
@@ -178,7 +178,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "red dead",
@@ -220,7 +220,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": null,
@@ -301,7 +301,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "pokemon",
@@ -339,7 +339,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "call of duty",
@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": null,
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "kirby",
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "fortnite",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796328466
+      "medido_ts": 1796339319
     },
     {
       "tema": null,
@@ -1061,6 +1061,21 @@
       "facebook_id": "122098094643573128",
       "fecha": "2026-12-03 23:07 UTC",
       "instagram_id": "18134082103853792"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "ts": 1796339366,
+      "hora_utc": 23,
+      "id": "https://www.hobbyconsolas.com/videojuegos/si-banda-sonora-gta-6-es-espectacular-se-debe-pastizal-que-rockstar-ha-gastado-ella-cercano-los-16-millones-dolares_7069515_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/si-banda-sonora-gta-6-es-espectacular-se-debe-pastizal-que-rockstar-ha-gastado-ella-cercano-los-16-millones-dolares_7069515_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Si la banda sonora de GTA 6 es espectacular, se debe al pastizal que Rockstar ha gastado en ella, cercano a los 16 millones de dólares",
+      "titular": "GTA 6 paga hasta 40.000 dólares por una sola canción",
+      "facebook_id": "1469416036253963_122098095393573128",
+      "fecha": "2026-12-03 23:09 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1188,6 +1203,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796339284
+    },
+    "2026-12-03 23:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796339419
     }
   },
   "memes": [
