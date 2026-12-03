@@ -853,7 +853,30 @@
       "titulo_original": "Microsoft quiere exprimir XBOX Series X y S con nuevas tecnologías para mejorar sus gráficos y su rendimiento",
       "titular": "Nuevo compilador de shaders acelera 4‑5x y mejora rendimiento hasta 16 % en Xbox Series",
       "facebook_id": "1469416036253963_122097736695573128",
-      "fecha": "2026-12-03 13:08 UTC"
+      "fecha": "2026-12-03 13:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796305046
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796305114,
+      "hora_utc": 13,
+      "id": "vandal/noticias/2026337018",
+      "url": "https://vandal.elespanol.com/noticia/2026337018/nintendo-analizaria-caso-por-caso-sus-juegos-para-utilizar-el-formato-de-tarjeta-llave-segun-un-rumor/",
+      "fuente": "Vandal",
+      "titulo_original": "Nintendo analizaría 'caso por caso' sus juegos para utilizar el formato de tarjeta llave, según un rumor",
+      "titular": "Nintendo usará Tarjetas llave en futuros juegos, según rumor",
+      "facebook_id": "122097754947573128",
+      "fecha": "2026-12-03 13:38 UTC",
+      "instagram_id": "18156590680550433"
     }
   ],
   "comentarios_vistos": [
@@ -931,6 +954,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796303347
+    },
+    "2026-12-03 13:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796305146
     }
   },
   "memes": [
