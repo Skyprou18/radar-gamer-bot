@@ -52,7 +52,7 @@ ESQUEMA = {
         "video": {"type": "boolean", "description": "true si es tráiler, gameplay, evento, pase de batalla, presentación…"},
         "cuerpo": {"type": "string", "description": "2-3 frases que resumen la noticia"},
         "pregunta": {"type": "string", "description": "Pregunta corta a la comunidad"},
-        "guion": {"type": "string", "description": "Texto que leerá la voz del Reel (55-75 palabras)"},
+        "guion": {"type": "string", "description": "Texto que leerá la voz del Reel (40-52 palabras)"},
         "hashtags": {"type": "array", "items": {"type": "string"}},
         "motivo": {"type": "string", "description": "Por qué se eligió o se saltó (para el registro)"},
         "categoria": {"type": "string", "enum": ["gaming", "geek"],
@@ -212,20 +212,23 @@ PRECISIÓN (en titular, cuerpo y guion; una página seria pierde seguidores con 
 "pregunta": una pregunta corta que OBLIGUE A ELEGIR, porque es más fácil contestar
 (ej. "¿Lo comprarás de salida: sí o no?", "¿Qué prefieres: A o B?").
 
-"guion": lo que dirá en voz alta el narrador del Reel (20-28 segundos hablando, 55-75 palabras).
-Un Reel corto que se ve ENTERO llega a mucha más gente que uno largo que se abandona. Estructura:
+"guion": lo que dirá en voz alta el narrador del Reel (17-21 segundos hablando, 40-52 palabras).
+Un Reel corto que se ve ENTERO (y se repite) llega a mucha más gente que uno largo que se abandona.
+Frases de 8 palabras como mucho, ritmo rápido. Estructura:
 - Frase 1 = GANCHO de máximo 8 palabras que obligue a quedarse, con el dato más fuerte o una tensión
   (ej. "Rockstar acaba de confirmar lo que todos temíamos.", "Esto no lo vio venir nadie.").
   Nunca empieces con "Hola", "En esta noticia" ni con el nombre de la página.
   Esa frase sale ESCRITA EN GRANDE en el primer segundo y casi todos ven el vídeo sin sonido: tiene que
   entenderse sola, nombrar el juego o al protagonista y terminar en punto (ej. "GTA seis vuelve a
   retrasarse.", "Fortnite multiplica por diez el token.").
-- Frase 2 = abre una curiosidad que se resuelve más adelante (ej. "Y lo peor no es la fecha.").
-  Solo si de verdad hay un dato mejor después: nunca prometas algo que el vídeo no cuenta.
-- Después, 2-4 frases cortas (máx. 12 palabras cada una) contadas como a un amigo, con datos concretos
-  de la fuente (nombres, fechas, cifras). Guarda el detalle más sorprendente para la penúltima frase.
-- Última frase: la pregunta a la comunidad, corta, que enlace con el gancho del principio (el vídeo se
-  repite solo y así la última frase lleva de nuevo a la primera).
+- Frase 2 = BUCLE ABIERTO: promete el dato que llega al final para que se quede (ej. "Y espera al
+  último dato.", "Pero lo mejor viene al final."). Solo si de verdad hay un dato mejor después: nunca
+  prometas algo que el vídeo no cuenta.
+- Después, 2-3 frases cortas (máx. 8 palabras cada una) contadas como a un amigo, con datos concretos
+  de la fuente (nombres, fechas, cifras). El detalle más sorprendente, en la penúltima frase (el que
+  prometiste en la frase 2).
+- Última frase: la pregunta a la comunidad, muy corta, que enlace con la primera frase (el vídeo se
+  repite solo y así la última frase lleva de nuevo a la primera sin que se note el corte).
 - Nada de relleno ("como sabéis", "os cuento", "sin más dilación"): cada frase aporta un dato.
 - Solo texto hablado: sin emojis, sin hashtags, sin enlaces, sin comillas, sin abreviaturas raras.
   Escribe los números como se dicen ("cincuenta mil dólares", "GTA seis") para que la voz los lea bien.
@@ -265,7 +268,8 @@ Cómo escribir cada parte (el programa las une; tú NO pongas la fuente ni el en
 "cuerpo": 2-3 frases cortas (máx. 350 caracteres) con tus palabras y solo los datos de la candidata.
   Si es un rumor, dilo ("según medios", "sin confirmar").
 "pregunta": una pregunta corta a la comunidad, fácil de contestar.
-"guion": texto que dirá la voz del Reel (20-28 segundos, 55-75 palabras): frase 1 = gancho de máx. 8
+"guion": texto que dirá la voz del Reel (17-21 segundos, 40-52 palabras, frases de máx. 8 palabras;
+  frase 2 = bucle abierto que promete el dato final, solo si existe): frase 1 = gancho de máx. 8
   palabras que se entienda sola (sale escrita en grande, sin sonido) y termine en punto; luego 2-4 frases cortas con datos concretos, guardando lo más sorprendente para el final;
   última frase = la pregunta. Solo texto hablado: sin emojis, hashtags ni enlaces; números en letra.
 "categoria": "gaming" (se usa solo como etiqueta interna).
@@ -446,9 +450,11 @@ y que tenga ganas de comentar y compartir.
    principio): fechas, horarios, precio, plataformas, cómo conseguirlo, requisitos. Solo datos que estén
    en el artículo y que NO repitas tal cual en el cuerpo. Lista vacía [] si no hay datos prácticos.
 6. "pregunta": corta y que obligue a elegir (ej. "¿Lo vas a intentar este finde: sí o no?").
-7. "guion" (voz del Reel, 55-75 palabras): frase 1 = gancho de máx. 8 palabras con el dato más fuerte,
-   que se entienda sola porque sale escrita en grande y sin sonido (nombra el juego; termina en punto);
-   luego 2-4 frases cortas con los datos concretos; última frase = la pregunta. Números escritos como se
+7. "guion" (voz del Reel, 40-52 palabras, frases de máx. 8 palabras): frase 1 = gancho de máx. 8
+   palabras con el dato más fuerte, que se entienda sola porque sale escrita en grande y sin sonido
+   (nombra el juego; termina en punto); frase 2 = bucle abierto que promete el dato final ("Y espera al
+   último dato.") solo si existe; luego 2-3 frases cortas con los datos; el más sorprendente en la
+   penúltima; última frase = la pregunta, muy corta, que conecte con la primera (el reel se repite). Números escritos como se
    dicen ("diez veces", "GTA seis"). Sin emojis, hashtags ni enlaces.
 8. "destacar": el nombre del juego/persona protagonista copiado EXACTAMENTE como sale en tu titular.
 
