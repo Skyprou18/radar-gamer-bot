@@ -947,6 +947,21 @@
       "facebook_id": "122097898617573128",
       "fecha": "2026-12-03 17:39 UTC",
       "instagram_id": "17981582982141795"
+    },
+    {
+      "tema": null,
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796321286,
+      "hora_utc": 18,
+      "id": "https://www.polygon.com/xbox-game-pass-adds-arc-raiders/",
+      "url": "https://www.polygon.com/xbox-game-pass-adds-arc-raiders/",
+      "fuente": "Polygon",
+      "titulo_original": "Arc Raiders Gets Surprise Dropped on Xbox Game Pass",
+      "titular": "Arc Raiders llega por sorpresa a Xbox Game Pass",
+      "facebook_id": "1469416036253963_122097916641573128",
+      "fecha": "2026-12-03 18:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1049,6 +1064,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796319574
+    },
+    "2026-12-03 18:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796321345
     }
   },
   "memes": [
