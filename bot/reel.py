@@ -39,7 +39,7 @@ Y_SUBTITULOS = 1690   # tercio inferior: los subtítulos no tapan la acción del
 Y_BARRA = 1910   # barra de progreso pegada al borde de abajo (a media altura cruzaba el vídeo)
 Y_TRAILER = 680                # el tráiler va de aquí hasta abajo (antes: franja de 608 px en el centro)
 VOZ = "es-MX-JorgeNeural"
-VELOCIDAD = "+22%"
+VELOCIDAD = "+18%"
 SEG_CORTE = 1.9                 # segundos por plano en los reels con fotos (cortes rápidos = más retención)
 FUENTES = imagen.FUENTES
 
