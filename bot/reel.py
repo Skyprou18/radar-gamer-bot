@@ -19,6 +19,7 @@ from __future__ import annotations
 import asyncio
 import io
 import math
+import os
 import re
 import shutil
 import subprocess
@@ -570,6 +571,12 @@ def _limpiar(p: str) -> str:
 Y_GANCHO = 1600  # centro del gancho: en la parte baja del vídeo (antes 1180, en medio, tapaba la acción)
 
 
+def estilo_reel(config: dict | None = None) -> str:
+    """'B' (nuevo, más retención) o 'A' (clásico). El botón (ESTILO_REEL) manda sobre config.yaml."""
+    elegido = os.environ.get("ESTILO_REEL", "") or str(((config or {}).get("reels") or {}).get("estilo", "B"))
+    return "A" if elegido.strip().upper().startswith("A") else "B"
+
+
 def _fin_gancho(palabras, guion: str) -> int:
     """Cuántas palabras forman la primera frase del guion (el gancho), como mucho 10. La voz no da los
     signos de puntuación, así que se cuentan las palabras de la primera frase del texto."""
@@ -704,7 +711,14 @@ def crear(post: dict, foto: Image.Image | None, destino: Path, musica: Path | No
           relacionadas: list | None = None) -> Path | None:
     """Monta el Reel completo. Devuelve la ruta del MP4 o None si no se puede hacer con calidad
     (sin guion, sin voz, o sin tráiler y con menos de `min_fotos` imágenes distintas)."""
-    opciones = (config or {}).get("reels", {}) or {}
+    opciones = dict((config or {}).get("reels", {}) or {})
+    # Estilo B (por defecto): ~18 s, cortes cada 2 s, voz +18 %. Estilo A (clásico): ~25 s, cortes cada
+    # 3,2 s, voz +15 %. Se elige en el botón ("Estilo de reel") o en config.yaml → reels.estilo.
+    estilo = estilo_reel(config)
+    seg_trailer = SEG_TRAILER
+    if estilo == "A":
+        opciones["velocidad"], opciones["segundos_plano"], seg_trailer = "+15%", 1.9, 3.2
+    post["estilo_reel"] = estilo
     guion = (post.get("guion") or "").strip()
     if len(guion.split()) < 25:
         print("[info] La IA no dio guion suficiente para el Reel con voz.")
@@ -738,8 +752,8 @@ def crear(post: dict, foto: Image.Image | None, destino: Path, musica: Path | No
 
     if trailer_url:
         try:
-            fondo, cortes = _plano_trailer(trailer_url, duracion, carpeta)
-            print("[info] Reel con el tráiler oficial de fondo.")
+            fondo, cortes = _plano_trailer(trailer_url, duracion, carpeta, seg_trailer)
+            print(f"[info] Reel con el tráiler oficial de fondo (estilo {estilo}).")
         except Exception as exc:
             print(f"[aviso] No se pudo usar el tráiler ({exc}); se usan las fotos.")
             trailer_url = None
