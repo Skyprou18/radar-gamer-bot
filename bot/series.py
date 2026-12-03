@@ -300,9 +300,17 @@ def _casilla(obj: dict, tam: int, icono_pavos: Image.Image | None) -> Image.Imag
     casilla.paste(fondo, (0, 0), mask)
     arte = _bajar(obj["img"])
     if arte:
-        arte.thumbnail((tam, tam), Image.LANCZOS)
+        # La skin ENTERA (cabeza y pies) por encima de la banda del nombre: se quita el borde
+        # transparente y se encaja (sin recortar) en el hueco libre de la casilla
+        arte = arte.convert("RGBA")
+        caja = arte.getchannel("A").getbbox()
+        if caja:
+            arte = arte.crop(caja)
+        alto_libre = tam - int(tam * 0.27) - int(tam * 0.03)
+        escala = min((tam - 20) / arte.width, alto_libre / arte.height)
+        arte = arte.resize((max(1, int(arte.width * escala)), max(1, int(arte.height * escala))), Image.LANCZOS)
         capa = Image.new("RGBA", (tam, tam), (0, 0, 0, 0))
-        capa.paste(arte, ((tam - arte.width) // 2, tam - arte.height - int(tam * 0.18)), arte)
+        capa.paste(arte, ((tam - arte.width) // 2, int(tam * 0.03) + (alto_libre - arte.height)), arte)
         casilla.paste(capa, (0, 0), Image.composite(capa.getchannel("A"), Image.new("L", (tam, tam), 0), mask))
     d = ImageDraw.Draw(casilla)
     banda = int(tam * 0.3)
