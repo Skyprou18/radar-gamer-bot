@@ -137,7 +137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "pokemon",
@@ -178,7 +178,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "red dead",
@@ -220,7 +220,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": null,
@@ -301,7 +301,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "pokemon",
@@ -339,7 +339,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "call of duty",
@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": null,
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "kirby",
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "fortnite",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796303251
+      "medido_ts": 1796315859
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796305046
+      "medido_ts": 1796315859
     },
     {
       "tema": null,
@@ -915,6 +915,22 @@
       "facebook_id": "122097830061573128",
       "fecha": "2026-12-03 15:40 UTC",
       "instagram_id": "18117023399133545"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796316141,
+      "hora_utc": 16,
+      "id": "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/",
+      "url": "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/",
+      "fuente": "Polygon",
+      "titulo_original": "Marvel’s Iron Man Game Looks Spectacular in First Official Trailer",
+      "titular": "Marvel’s Iron Man lanzará su juego en 2027",
+      "facebook_id": "122097866751573128",
+      "fecha": "2026-12-03 16:42 UTC",
+      "instagram_id": "18453616105192332"
     }
   ],
   "comentarios_vistos": [
@@ -1007,6 +1023,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796312432
+    },
+    "2026-12-03 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796316177
     }
   },
   "memes": [
