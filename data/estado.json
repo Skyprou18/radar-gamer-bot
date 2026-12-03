@@ -801,6 +801,21 @@
       "facebook_id": "122097407193573128",
       "fecha": "2026-12-03 03:38 UTC",
       "instagram_id": "17947830828364023"
+    },
+    {
+      "tema": "spider-man",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "ts": 1796270937,
+      "hora_utc": 4,
+      "id": "https://kotaku.com/?p=2001002649",
+      "url": "https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649",
+      "fuente": "Kotaku",
+      "titulo_original": "There’s A New Spider-Man: Brand New Day Post-Credits Scene That Ties Into Avengers: Doomsday",
+      "titular": "Doctor Strange y Wong aparecen en la escena post‑créditos de Spider‑Man: Brand New Day",
+      "facebook_id": "1469416036253963_122097420801573128",
+      "fecha": "2026-12-03 04:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -816,7 +831,16 @@
     "122097294825573128_1762345674830278",
     "122097295899573128_2282710185610476",
     "122097309507573128_1479630507479098",
-    "122097293121573128_1149624204434965"
+    "122097293121573128_1149624204434965",
+    "122097318249573128_975504172080501",
+    "122097353493573128_1682829226632666",
+    "122097354405573128_1200083715674537",
+    "122097356889573128_2976938142678615",
+    "122097366567573128_1665797028540916",
+    "122097407193573128_1955187662129835",
+    "122097403515573128_1511800114146285",
+    "122097387153573128_1767254172067053",
+    "122097350013573128_1796456218102085"
   ],
   "franjas": {
     "2026-12-02 20:37|reel": {
@@ -858,6 +882,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796269154
+    },
+    "2026-12-03 04:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796270987
     }
   },
   "memes": [
