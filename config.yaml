@@ -112,7 +112,7 @@ comunidad:
 reels:
   cada: 2
   voz: "es-MX-JorgeNeural"
-  velocidad: "+22%"       # ritmo rápido: retiene más (antes +15 %)
+  velocidad: "+18%"       # ritmo rápido pero que dé ~18 s de reel (meta de Meta: 15,2 s de media)
   volumen_musica: 0.12
   # Retención: planos de ~1,9 s, "whoosh" en cada corte y sin tarjeta final (el vídeo se repite solo)
   segundos_plano: 1.6     # un cambio de imagen cada 1,6 s (antes 1,9)
