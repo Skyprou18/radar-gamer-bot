@@ -931,6 +931,22 @@
       "facebook_id": "122097866751573128",
       "fecha": "2026-12-03 16:42 UTC",
       "instagram_id": "18453616105192332"
+    },
+    {
+      "tema": "halo",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796319542,
+      "hora_utc": 17,
+      "id": "https://www.videogameschronicle.com/?p=253699",
+      "url": "https://www.videogameschronicle.com/news/activision-reveals-new-studio-to-lead-next-halo-game/",
+      "fuente": "VGC",
+      "titulo_original": "Activision reveals new studio to lead next Halo game",
+      "titular": "Methodical Games liderará el próximo Halo",
+      "facebook_id": "122097898617573128",
+      "fecha": "2026-12-03 17:39 UTC",
+      "instagram_id": "17981582982141795"
     }
   ],
   "comentarios_vistos": [
@@ -1028,6 +1044,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796316177
+    },
+    "2026-12-03 17:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796319574
     }
   },
   "memes": [
