@@ -137,7 +137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796261842
+      "medido_ts": 1796275383
     },
     {
       "tema": "pokemon",
@@ -178,7 +178,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796261842
+      "medido_ts": 1796275383
     },
     {
       "tema": "red dead",
@@ -220,7 +220,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796261842
+      "medido_ts": 1796275383
     },
     {
       "tema": null,
@@ -339,7 +339,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796261842
+      "medido_ts": 1796275383
     },
     {
       "tema": "call of duty",
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796261842
+      "medido_ts": 1796275383
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796261842
+      "medido_ts": 1796275383
     },
     {
       "tema": "kirby",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796261842
+      "medido_ts": 1796275383
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796261842
+      "medido_ts": 1796275383
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796263645
+      "medido_ts": 1796275383
     },
     {
       "tema": "streamer",
@@ -692,12 +692,12 @@
       "fecha": "2026-12-03 00:01 UTC",
       "instagram_id": "18659836987022775",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796261842
+      "puntos": 3,
+      "medido_ts": 1796275383
     },
     {
       "tema": null,
@@ -815,7 +815,30 @@
       "titulo_original": "There’s A New Spider-Man: Brand New Day Post-Credits Scene That Ties Into Avengers: Doomsday",
       "titular": "Doctor Strange y Wong aparecen en la escena post‑créditos de Spider‑Man: Brand New Day",
       "facebook_id": "1469416036253963_122097420801573128",
-      "fecha": "2026-12-03 04:08 UTC"
+      "fecha": "2026-12-03 04:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796275383
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796275453,
+      "hora_utc": 5,
+      "id": "https://www.hobbyconsolas.com/videojuegos/esta-averiando-gta-6-los-modelos-mas-antiguos-ps5-una-cadena-reparacion-avisa-situacion-con-juego-rockstar_7068952_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/esta-averiando-gta-6-los-modelos-mas-antiguos-ps5-una-cadena-reparacion-avisa-situacion-con-juego-rockstar_7068952_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "¿Está averiando GTA 6 los modelos más antiguos de PS5? Una cadena de reparación avisa de la situación con el juego de Rockstar",
+      "titular": "GTA 6 causa aluvión de averías en las PS5 más antiguas según taller",
+      "facebook_id": "122097452817573128",
+      "fecha": "2026-12-03 05:24 UTC",
+      "instagram_id": "18444886276198779"
     }
   ],
   "comentarios_vistos": [
