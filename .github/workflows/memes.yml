@@ -1,13 +1,14 @@
 name: Meme del dia
 
-# 5 memes ORIGINALES al día sobre noticias gaming de hoy. Hora de México: 10:22, 13:22, 16:22, 19:22,
-# 21:22 (UTC 16, 19, 22, 1, 3). El despertador cron-job.org llama a esas horas; estos cron son el respaldo
-# (el bot nunca publica dos memes con menos de 100 min de diferencia, así que no se duplican).
+# 10 memes ORIGINALES al día sobre noticias gaming de hoy: cada hora de 13:22 a 22:22 (hora de México,
+# UTC 19:22 a 04:22). El despertador cron-job.org llama a esas horas; estos cron son el respaldo
+# (el bot nunca publica dos memes con menos de 50 min de diferencia ni más de 10 en 24 h: no se duplican).
 # Un "juez de humor" puntúa cada meme: si ninguno llega a 7/10, ese turno no se publica nada.
 # Botón "Run workflow" con "prueba" marcado: lo crea pero no lo publica (se ve en Artifacts).
 on:
   schedule:
-    - cron: "22 16,19,22,1,3 * * *"
+    - cron: "22 19-23 * * *"
+    - cron: "22 0-4 * * *"
   workflow_dispatch:
     inputs:
       prueba:
