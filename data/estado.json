@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796312252
+      "medido_ts": 1796326652
     },
     {
       "tema": "call of duty",
@@ -961,7 +961,30 @@
       "titulo_original": "Arc Raiders Gets Surprise Dropped on Xbox Game Pass",
       "titular": "Arc Raiders llega por sorpresa a Xbox Game Pass",
       "facebook_id": "1469416036253963_122097916641573128",
-      "fecha": "2026-12-03 18:08 UTC"
+      "fecha": "2026-12-03 18:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796326652
+    },
+    {
+      "tema": "the witcher",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796326926,
+      "hora_utc": 19,
+      "id": "https://www.hobbyconsolas.com/videojuegos/the-witcher-4-estara-the-game-awards-2026-geoff-keighley-cd-projekt-anticipan-novedades-rpg-con-un-misterioso-video-redes_7069375_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/the-witcher-4-estara-the-game-awards-2026-geoff-keighley-cd-projekt-anticipan-novedades-rpg-con-un-misterioso-video-redes_7069375_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "The Witcher 4 estará en The Game Awards 2026: Geoff Keighley y CD Projekt anticipan novedades del RPG con un misterioso vídeo en redes",
+      "titular": "The Witcher 4 aparecerá en The Game Awards 2026",
+      "facebook_id": "122097972627573128",
+      "fecha": "2026-12-03 19:42 UTC",
+      "instagram_id": "18508973776101255"
     }
   ],
   "comentarios_vistos": [
@@ -1069,6 +1092,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796321345
+    },
+    "2026-12-03 19:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796326958
     }
   },
   "memes": [
