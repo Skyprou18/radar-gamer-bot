@@ -583,7 +583,8 @@ def _afinar(config: dict, datos: dict, noticia: Noticia) -> dict:
     ]
     # Datos fuertes de lo principal (título, entradilla y comienzo del artículo, no de la barra lateral)
     principal = f"{noticia.titulo} {noticia.resumen} {texto[:1800]}"
-    for intento in range(2):
+    pedido: set[str] = set()  # cada tipo de corrección se pide como mucho una vez
+    for intento in range(4):
         respuesta = ia_gratis.chat(mensajes, config, json_mode=True, max_tokens=2000, temperature=0.5,
                                    etiqueta="Redactor (artículo completo)")
         if respuesta is None:
@@ -597,8 +598,21 @@ def _afinar(config: dict, datos: dict, noticia: Noticia) -> dict:
         claves = [c for c in (r.get("claves") or []) if isinstance(c, str) and c.strip()][:4]
         todo = " ".join(str(r.get(k) or "") for k in ("titular", "gancho", "cuerpo")) + " " + " ".join(claves)
         faltan = _faltan_datos(principal, todo)
+        n_guion = len(str(r.get("guion") or "").split())
+        if not 38 <= n_guion <= 60 and "guion" not in pedido:
+            pedido.add("guion")
+            # Un reel de 12 s no puede llegar a los 15 s de reproducción media que pide Meta; uno de 30 se abandona
+            print(f"[info] El guion tiene {n_guion} palabras (objetivo 40-52); se pide rehacerlo.")
+            mensajes += [{"role": "assistant", "content": respuesta},
+                         {"role": "user", "content": (
+                             f"El guion tiene {n_guion} palabras y debe tener ENTRE 40 Y 52 (17-21 segundos de voz). "
+                             "Reescríbelo con la misma estructura: gancho, bucle abierto que promete un dato concreto, "
+                             "2-3 frases con datos (el dato prometido DE VERDAD en la penúltima) y la pregunta final. "
+                             "Frases de máx. 8 palabras. Devuelve el JSON completo.")}]
+            continue
         mal_pct = _multiplicador_como_porcentaje(f"{principal} {texto}", f"{todo} {r.get('guion') or ''}")
-        if mal_pct and intento == 0:
+        if mal_pct and "pct" not in pedido:
+            pedido.add("pct")
             print(f"[info] El post convirtió un multiplicador en porcentaje ({', '.join(mal_pct)}); se corrige.")
             mensajes += [{"role": "assistant", "content": respuesta},
                          {"role": "user", "content": (
@@ -607,7 +621,8 @@ def _afinar(config: dict, datos: dict, noticia: Noticia) -> dict:
                              + ". Corrige TODO el texto (titular, gancho, cuerpo, claves y guion) para decir "
                                "'x" + mal_pct[0] + "' o 'diez veces más' según corresponda. Devuelve el JSON completo.")}]
             continue
-        if faltan and intento == 0:
+        if faltan and "faltan" not in pedido:
+            pedido.add("faltan")
             print(f"[info] Al post le faltan datos clave del artículo ({', '.join(faltan)}); se pide incluirlos.")
             mensajes += [{"role": "assistant", "content": respuesta},
                          {"role": "user", "content": (
