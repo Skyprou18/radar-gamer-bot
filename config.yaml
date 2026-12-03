@@ -136,6 +136,11 @@ geek_masivo: ["anime", "manga", "otaku", "dragon ball", "goku", "one piece", "na
 
 # Palabras que hacen descartar una noticia (ofertas, guías, etc.)
 excluir_si_contiene:
+  - "tarjeta regalo"
+  - "tarjetas regalo"
+  - "gift card"
+  - "consigue las nuevas"
+  - "el regalo perfecto"
   - "deal"
   - "oferta"
   - "descuento"

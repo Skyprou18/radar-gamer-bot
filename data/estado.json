@@ -301,7 +301,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796244836
+      "medido_ts": 1796256075
     },
     {
       "tema": "pokemon",
@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796244836
+      "medido_ts": 1796256075
     },
     {
       "tema": null,
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796244836
+      "medido_ts": 1796256075
     },
     {
       "tema": "fortnite",
@@ -675,6 +675,38 @@
       "facebook_id": "122097309507573128",
       "fecha": "2026-12-02 23:38 UTC",
       "instagram_id": "18119062010606581"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796256118,
+      "hora_utc": 0,
+      "id": "https://www.hobbyconsolas.com/videojuegos/dan-houser-se-dispone-dar-replica-gta-6-con-un-aaa-satirico-mundo-abierto-ya-tiene-acuerdo-distribucion_7068905_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/dan-houser-se-dispone-dar-replica-gta-6-con-un-aaa-satirico-mundo-abierto-ya-tiene-acuerdo-distribucion_7068905_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Dan Houser se dispone a dar la réplica a GTA 6 con un AAA satírico de mundo abierto, y ya tiene acuerdo de distribución",
+      "titular": "Houser firma con Smilegate para nuevo AAA satírico de mundo abierto",
+      "facebook_id": "1469416036253963_122097318249573128",
+      "fecha": "2026-12-03 00:01 UTC",
+      "instagram_id": "18659836987022775"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz",
+      "categoria": "geek",
+      "nota_visual": null,
+      "ts": 1796256219,
+      "hora_utc": 0,
+      "id": "https://www.hobbyconsolas.com/hobbycine/the-one-piece-remake-anime-netflix-calienta-motores-con-su-trailer-oficial_7068850_0.html",
+      "url": "https://www.hobbyconsolas.com/hobbycine/the-one-piece-remake-anime-netflix-calienta-motores-con-su-trailer-oficial_7068850_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "The One Piece, el remake del anime en Netflix, calienta motores con su tráiler oficial",
+      "titular": "The One Piece llega a Netflix el 4 de febrero de 2027",
+      "facebook_id": "122097318957573128",
+      "fecha": "2026-12-03 00:03 UTC",
+      "instagram_id": "18129279755474295"
     }
   ],
   "comentarios_vistos": [
@@ -682,7 +714,15 @@
     "122096990985573128_2195604568026142",
     "122096927919573128_1860606681616149",
     "122097106743573128_1487661856800991",
-    "122097187683573128_1693128572446164"
+    "122097187683573128_1693128572446164",
+    "122097260469573128_1033146113167290",
+    "122097273543573128_1197635706273493",
+    "122097281181573128_2469052467236627",
+    "122097286311573128_1886205159240350",
+    "122097294825573128_1762345674830278",
+    "122097295899573128_2282710185610476",
+    "122097309507573128_1479630507479098",
+    "122097293121573128_1149624204434965"
   ],
   "franjas": {
     "2026-12-02 20:37|reel": {

@@ -261,19 +261,28 @@ def _fondo_desenfocado(img: Image.Image) -> Image.Image:
     return ImageEnhance.Brightness(f).enhance(0.38)
 
 
+Y_FOTO_CENTRO = (Y_TRAILER + Y_SUBTITULOS - 90) // 2   # la foto entera queda entre el titular y los subtítulos
+
+
 def _fotograma(img: Image.Image, detalle: bool = False, lado: int = 1) -> Image.Image:
-    """Mismo formato que los Reels con tráiler: la foto LLENA la pantalla desde debajo del titular hasta
-    abajo (recortada, sin franjas ni ventanita), con el fondo desenfocado detrás del titular.
-    `lado` (0 izquierda, 1 centro, 2 derecha) elige qué parte de una foto ancha se ve en este plano, para
-    que entre varios planos se vea la foto entera; `detalle` = plano más cerrado."""
+    """La foto ENTERA (sin recortar ni ampliar de más), a todo lo ancho, con la misma foto difuminada de
+    fondo. Antes se recortaba para llenar la zona vertical y se veía solo un trozo ampliado y borroso.
+    `detalle` y `lado` se ignoran (se mantienen para no romper llamadas antiguas)."""
     lienzo = _fondo_desenfocado(img)
-    alto = H - Y_TRAILER
-    escala = max(W / img.width, alto / img.height) * (1.35 if detalle else 1.0)
-    fw, fh = math.ceil(img.width * escala), math.ceil(img.height * escala)
-    foto = ImageEnhance.Color(img.resize((fw, fh), Image.LANCZOS)).enhance(1.12)
-    x = [0, (fw - W) // 2, fw - W][lado % 3]
-    y = int((fh - alto) * (0.35 if detalle else 0.5))  # en los detalles, un poco hacia arriba (caras)
-    lienzo.paste(foto.crop((x, y, x + W, y + alto)), (0, Y_TRAILER))
+    hueco_alto = H - Y_TRAILER - 40  # espacio bajo el titular
+    escala = min(W / img.width, hueco_alto / img.height)
+    fw, fh = max(1, round(img.width * escala)), max(1, round(img.height * escala))
+    foto = ImageEnhance.Color(img.convert("RGB").resize((fw, fh), Image.LANCZOS)).enhance(1.08)
+    y = Y_FOTO_CENTRO - fh // 2
+    y = max(Y_TRAILER + 10, min(y, H - fh - 20))
+    x = (W - fw) // 2
+    sombra = Image.new("RGBA", (fw + 40, fh + 40), (0, 0, 0, 0))
+    ImageDraw.Draw(sombra).rectangle((20, 20, fw + 20, fh + 20), fill=(0, 0, 0, 150))
+    sombra = sombra.filter(ImageFilter.GaussianBlur(14))
+    lienzo = lienzo.convert("RGBA")
+    lienzo.alpha_composite(sombra, (max(0, x - 20), max(0, y - 14)))
+    lienzo = lienzo.convert("RGB")
+    lienzo.paste(foto, (x, y))
     return lienzo
 
 
@@ -294,21 +303,18 @@ def _plano_fotos(fotos: list[Image.Image], duracion: float, carpeta: Path,
     fundido = 0.18
     seg = (duracion + fundido * (n - 1)) / n
     frames = math.ceil(seg * FPS) + 2
-    golpe = int(FPS * 0.5)  # primer plano: medio segundo de zoom rápido hacia atrás (frena el scroll)
     entradas, filtros = [], []
     for i, ruta in enumerate(planos):
         entradas += ["-loop", "1", "-t", f"{seg:.3f}", "-i", str(ruta)]
-        acercar = i % 2 == 0
-        if i == 0:
-            z = f"if(lte(on,{golpe}),1.22-0.18*on/{golpe},1.04+0.06*(on-{golpe})/{frames})"
-        else:
-            z = f"1+0.12*on/{frames}" if acercar else f"1.12-0.12*on/{frames}"
-        px = ["iw/2-(iw/zoom/2)", f"(iw-iw/zoom)*on/{frames}", f"(iw-iw/zoom)*(1-on/{frames})"][i % 3]
+        # Movimiento SUAVE (máx. 6 %): acercar / alejar alternando, siempre centrado. El "golpe" de zoom
+        # del primer segundo ya lo pone el montaje final (crear), no hace falta repetirlo aquí.
+        z = f"1+0.06*on/{frames}" if i % 2 == 0 else f"1.06-0.06*on/{frames}"
+        px = "iw/2-(iw/zoom/2)"
         filtros.append(f"[{i}:v]scale=1350:2400,zoompan=z='{z}':x='{px}':y='ih/2-(ih/zoom/2)'"
                        f":d={frames}:s={W}x{H}:fps={FPS},trim=duration={seg:.3f},setpts=PTS-STARTPTS[p{i}]")
     actual, t = "[p0]", seg
     cortes = []
-    transiciones = ("smoothleft", "zoomin", "smoothright", "fadeblack", "slideup")
+    transiciones = ("smoothleft", "zoomin", "smoothright", "fade", "slideup")  # sin fundidos a negro
     for i in range(1, n):
         salida = f"[x{i}]"
         filtros.append(f"{actual}[p{i}]xfade=transition={transiciones[i % len(transiciones)]}"
