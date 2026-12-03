@@ -583,6 +583,14 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
             if os.environ.get("REEL_ULTIMO_RECURSO") == "1":
                 config.setdefault("reels", {})["min_fotos"] = 2
                 print("[info] Reel de último recurso: basta con 2 imágenes distintas.")
+            n_palabras = len(str(post.get("guion") or "").split())
+            if not 40 <= n_palabras <= 55:
+                # Retención: el guion tiene que dar 17-21 s de voz (Meta compara con 15,2 s de media)
+                nuevo = writer.guion_reel(config, post["titular"], f"{noticia.titulo}\n{post['mensaje']}",
+                                          post.get("guion", ""))
+                if nuevo:
+                    print(f"[info] Guion rehecho para el reel: {n_palabras} → {len(nuevo.split())} palabras.")
+                    post["guion"] = nuevo
             reel = reel_voz.crear(post, foto, datos_dir / "ultima_reel.mp4", musica,
                                   trailer_url=trailer and trailer["url"], config=config,
                                   capturas=capturas, relacionadas=relacionadas)
