@@ -301,7 +301,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796256075
+      "medido_ts": 1796269057
     },
     {
       "tema": "pokemon",
@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796256075
+      "medido_ts": 1796269057
     },
     {
       "tema": null,
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796256075
+      "medido_ts": 1796269057
     },
     {
       "tema": "fortnite",
@@ -630,12 +630,12 @@
       "fecha": "2026-12-02 23:06 UTC",
       "instagram_id": "17946405495388646",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796252855
+      "puntos": 3,
+      "medido_ts": 1796269057
     },
     {
       "tema": "ishowspeed",
@@ -653,12 +653,12 @@
       "fecha": "2026-12-02 23:09 UTC",
       "instagram_id": "18363862477217758",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796254642
+      "puntos": 3,
+      "medido_ts": 1796269057
     },
     {
       "tema": null,
@@ -777,7 +777,30 @@
       "titular": "Pekora y Fubuki llegan a Fortnite, 4.º y 5.º VTubers",
       "facebook_id": "1469416036253963_122097366567573128",
       "fecha": "2026-12-03 02:07 UTC",
-      "instagram_id": "18042689087892435"
+      "instagram_id": "18042689087892435",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796269057
+    },
+    {
+      "tema": "twitch",
+      "formato": "reel con voz",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796269125,
+      "hora_utc": 3,
+      "id": "https://www.3djuegos.com/streamers/noticias/twitch-vive-fin-era-dan-clancy-ceo-plataforma-streaming-ha-anunciado-que-abandonara-puesto",
+      "url": "https://www.3djuegos.com/streamers/noticias/twitch-vive-fin-era-dan-clancy-ceo-plataforma-streaming-ha-anunciado-que-abandonara-puesto",
+      "fuente": "3DJuegos",
+      "titulo_original": "Twitch vive el fin de una era. Dan Clancy, CEO de la plataforma de streaming, ha anunciado que abandonará el puesto",
+      "titular": "Dan Clancy deja su cargo como CEO de Twitch tras cuatro años",
+      "facebook_id": "122097407193573128",
+      "fecha": "2026-12-03 03:38 UTC",
+      "instagram_id": "17947830828364023"
     }
   ],
   "comentarios_vistos": [
@@ -830,6 +853,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796263729
+    },
+    "2026-12-03 03:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796269154
     }
   },
   "memes": [
