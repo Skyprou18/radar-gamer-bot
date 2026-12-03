@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796326652
+      "medido_ts": 1796338877
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796326652
+      "medido_ts": 1796338877
     },
     {
       "tema": "the witcher",
@@ -1037,7 +1037,30 @@
       "titulo_original": "Damn, It’s Nice To Be Getting Proper Overwatch Cinematics Again",
       "titular": "Overwatch lanza a Hudson, su 55.º héroe, el 8 de diciembre",
       "facebook_id": "1469416036253963_122098064121573128",
-      "fecha": "2026-12-03 21:55 UTC"
+      "fecha": "2026-12-03 21:55 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796338877
+    },
+    {
+      "tema": "spider-man",
+      "formato": "reel con voz · estilo B",
+      "categoria": "geek",
+      "nota_visual": null,
+      "ts": 1796339253,
+      "hora_utc": 23,
+      "id": "https://www.vidaextra.com/cine/escena-poscreditos-version-extendida-spider-man-brand-new-day-confirma-nuevo-villano-para-x-men",
+      "url": "https://www.vidaextra.com/cine/escena-poscreditos-version-extendida-spider-man-brand-new-day-confirma-nuevo-villano-para-x-men",
+      "fuente": "VidaExtra",
+      "titulo_original": "Una escena poscréditos de la versión extendida de Spider-Man: Brand New Day confirma un nuevo villano para X-Men",
+      "titular": "Spider-Man Brand New Day filtra escena con villano de X-Men",
+      "facebook_id": "122098094643573128",
+      "fecha": "2026-12-03 23:07 UTC",
+      "instagram_id": "18134082103853792"
     }
   ],
   "comentarios_vistos": [
@@ -1160,6 +1183,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796330386
+    },
+    "2026-12-03 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796339284
     }
   },
   "memes": [
