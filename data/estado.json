@@ -877,6 +877,21 @@
       "facebook_id": "122097754947573128",
       "fecha": "2026-12-03 13:38 UTC",
       "instagram_id": "18156590680550433"
+    },
+    {
+      "tema": "streamer",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796310481,
+      "hora_utc": 15,
+      "id": "https://www.dexerto.com/twitch/gta-rp-streamer-ripoozi-making-miraculous-recovery-after-car-crash-left-him-in-coma-3433640/",
+      "url": "https://www.dexerto.com/twitch/gta-rp-streamer-ripoozi-making-miraculous-recovery-after-car-crash-left-him-in-coma-3433640/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "GTA RP streamer Ripoozi making “miraculous” recovery after car crash left him in coma",
+      "titular": "Ripoozi sale del coma y recupera la vida tras accidente en TwitchCon",
+      "facebook_id": "1469416036253963_122097810999573128",
+      "fecha": "2026-12-03 15:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -959,6 +974,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796305146
+    },
+    "2026-12-03 15:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796310550
     }
   },
   "memes": [
