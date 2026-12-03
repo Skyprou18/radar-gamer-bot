@@ -137,7 +137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "pokemon",
@@ -178,7 +178,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "red dead",
@@ -220,7 +220,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": null,
@@ -301,7 +301,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "pokemon",
@@ -339,7 +339,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "call of duty",
@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": null,
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "kirby",
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "fortnite",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796315859
+      "medido_ts": 1796328466
     },
     {
       "tema": null,
@@ -985,6 +985,21 @@
       "facebook_id": "122097972627573128",
       "fecha": "2026-12-03 19:42 UTC",
       "instagram_id": "18508973776101255"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796328523,
+      "hora_utc": 20,
+      "id": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+      "fuente": "Eurogamer",
+      "titulo_original": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
+      "titular": "GTA 6: 55 segundos para salvar a Nicole o perderla",
+      "facebook_id": "1469416036253963_122097990057573128",
+      "fecha": "2026-12-03 20:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1097,6 +1112,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796326958
+    },
+    "2026-12-03 20:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796328571
     }
   },
   "memes": [
