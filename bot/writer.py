@@ -52,7 +52,7 @@ ESQUEMA = {
         "video": {"type": "boolean", "description": "true si es tráiler, gameplay, evento, pase de batalla, presentación…"},
         "cuerpo": {"type": "string", "description": "2-3 frases que resumen la noticia"},
         "pregunta": {"type": "string", "description": "Pregunta corta a la comunidad"},
-        "guion": {"type": "string", "description": "Texto que leerá la voz del Reel (40-52 palabras)"},
+        "guion": {"type": "string", "description": "Texto que leerá la voz del Reel (44-56 palabras)"},
         "hashtags": {"type": "array", "items": {"type": "string"}},
         "motivo": {"type": "string", "description": "Por qué se eligió o se saltó (para el registro)"},
         "categoria": {"type": "string", "enum": ["gaming", "geek"],
@@ -212,7 +212,7 @@ PRECISIÓN (en titular, cuerpo y guion; una página seria pierde seguidores con 
 "pregunta": una pregunta corta que OBLIGUE A ELEGIR, porque es más fácil contestar
 (ej. "¿Lo comprarás de salida: sí o no?", "¿Qué prefieres: A o B?").
 
-"guion": lo que dirá en voz alta el narrador del Reel (17-21 segundos hablando, 40-52 palabras).
+"guion": lo que dirá en voz alta el narrador del Reel (17-21 segundos hablando, 44-56 palabras).
 Un Reel corto que se ve ENTERO (y se repite) llega a mucha más gente que uno largo que se abandona.
 Frases de 8 palabras como mucho, ritmo rápido. Estructura:
 - Frase 1 = GANCHO de máximo 8 palabras que obligue a quedarse, con el dato más fuerte o una tensión
@@ -268,7 +268,7 @@ Cómo escribir cada parte (el programa las une; tú NO pongas la fuente ni el en
 "cuerpo": 2-3 frases cortas (máx. 350 caracteres) con tus palabras y solo los datos de la candidata.
   Si es un rumor, dilo ("según medios", "sin confirmar").
 "pregunta": una pregunta corta a la comunidad, fácil de contestar.
-"guion": texto que dirá la voz del Reel (17-21 segundos, 40-52 palabras, frases de máx. 8 palabras;
+"guion": texto que dirá la voz del Reel (17-21 segundos, 44-56 palabras, frases de máx. 8 palabras;
   frase 2 = bucle abierto que promete el dato final, solo si existe): frase 1 = gancho de máx. 8
   palabras que se entienda sola (sale escrita en grande, sin sonido) y termine en punto; luego 2-4 frases cortas con datos concretos, guardando lo más sorprendente para el final;
   última frase = la pregunta. Solo texto hablado: sin emojis, hashtags ni enlaces; números en letra.
@@ -450,7 +450,7 @@ y que tenga ganas de comentar y compartir.
    principio): fechas, horarios, precio, plataformas, cómo conseguirlo, requisitos. Solo datos que estén
    en el artículo y que NO repitas tal cual en el cuerpo. Lista vacía [] si no hay datos prácticos.
 6. "pregunta": corta y que obligue a elegir (ej. "¿Lo vas a intentar este finde: sí o no?").
-7. "guion" (voz del Reel, 40-52 palabras, frases de máx. 8 palabras): frase 1 = gancho de máx. 8
+7. "guion" (voz del Reel, 44-56 palabras, frases de máx. 8 palabras): frase 1 = gancho de máx. 8
    palabras con el dato más fuerte, que se entienda sola porque sale escrita en grande y sin sonido
    (nombra el juego; termina en punto); frase 2 = bucle abierto que promete el dato final ("Y espera al
    último dato.") solo si existe; luego 2-3 frases cortas con los datos; el más sorprendente en la
@@ -563,7 +563,7 @@ def guion_reel(config: dict, titular: str, hechos: str, borrador: str = "") -> s
     from . import ia_gratis
     sistema = f"""Escribes guiones de voz para reels de noticias de videojuegos en español latino neutro.
 Reglas OBLIGATORIAS:
-- ENTRE 40 Y 52 PALABRAS en total (cuenta las palabras). Frases de máximo 8 palabras.
+- ENTRE 44 Y 56 PALABRAS en total (cuenta las palabras). Frases de máximo 8 palabras.
 - Frase 1: gancho que se entienda solo y nombre el juego, terminado en punto.
 - Frase 2: promete un dato para el final ("Y espera al último dato."), y ese dato DEBE llegar.
 - Luego 3-4 frases con datos concretos de los HECHOS (nunca inventes nada). El más fuerte, en la penúltima.
@@ -581,11 +581,11 @@ Responde SOLO con el guion, sin nada más."""
             break
         texto = " ".join(texto.replace("*", "").strip().strip('"“”').split())
         n = len(texto.split())
-        if mejor is None or abs(n - 46) < abs(len(mejor.split()) - 46):
+        if mejor is None or abs(n - 50) < abs(len(mejor.split()) - 50):
             mejor = texto
-        if 40 <= n <= 55:
+        if 44 <= n <= 58:
             return texto
-        usuario += f"\n\nTu guion tenía {n} palabras. Tiene que tener ENTRE 40 Y 52. Escríbelo otra vez."
+        usuario += f"\n\nTu guion tenía {n} palabras. Tiene que tener ENTRE 44 Y 56. Escríbelo otra vez."
     return mejor if mejor and len(mejor.split()) >= 30 else None
 
 
