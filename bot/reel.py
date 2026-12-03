@@ -39,7 +39,7 @@ Y_SUBTITULOS = 1690   # tercio inferior: los subtítulos no tapan la acción del
 Y_BARRA = 1910   # barra de progreso pegada al borde de abajo (a media altura cruzaba el vídeo)
 Y_TRAILER = 680                # el tráiler va de aquí hasta abajo (antes: franja de 608 px en el centro)
 VOZ = "es-MX-JorgeNeural"
-VELOCIDAD = "+15%"
+VELOCIDAD = "+22%"
 SEG_CORTE = 1.9                 # segundos por plano en los reels con fotos (cortes rápidos = más retención)
 FUENTES = imagen.FUENTES
 
@@ -458,14 +458,16 @@ def inicio_trailer(url: str, necesita: float) -> float:
 
 
 BLANCO = 205       # brillo medio por encima del cual es un destello / pantalla en blanco
-SEG_TRAILER = 3.2  # segundos de cada momento del tráiler en el Reel (cortes rápidos, como las grandes páginas)
+SEG_TRAILER = 2.0  # segundos de cada momento del tráiler (antes 3,2): un cambio de plano cada 2 s retiene más
 
 
-def _tramos_cortos(muestras: list[tuple[float, float]], dur: float, necesita: float) -> list[float]:
+def _tramos_cortos(muestras: list[tuple[float, float]], dur: float, necesita: float,
+                   seg: float = SEG_TRAILER) -> list[float]:
     """Inicios de varios MOMENTOS distintos del tráiler (todos con imagen, sin negro), para montar el Reel
     con cortes rápidos en vez de un solo trozo seguido. El más luminoso va primero (gancho del segundo 1);
-    el resto, en el orden del tráiler. Lista vacía si no hay suficientes momentos buenos."""
-    n = max(3, min(8, round(necesita / SEG_TRAILER)))
+    el resto, en el orden del tráiler. Lista vacía si no hay suficientes momentos buenos.
+    `seg`: segundos por momento (estilo A 3,2 s; estilo B 2 s, más ritmo)."""
+    n = max(3, min(12, round(necesita / seg)))
     largo = necesita / n
     desde = max(6.0, dur * 0.10)
     hasta = dur - largo - min(8.0, dur * 0.06)
@@ -510,7 +512,7 @@ def _franjas(url: str, desde: float) -> str | None:
     return None
 
 
-def _plano_trailer(url: str, duracion: float, carpeta: Path) -> tuple[Path, list[float]]:
+def _plano_trailer(url: str, duracion: float, carpeta: Path, seg: float = SEG_TRAILER) -> tuple[Path, list[float]]:
     """Tráiler oficial a casi PANTALLA COMPLETA (desde debajo del titular hasta abajo, recortando los
     lados), sin franjas negras de cine y montado con CORTES RÁPIDOS entre varios momentos del tráiler.
     Devuelve el vídeo y los segundos de cada corte (para el "whoosh")."""
@@ -521,7 +523,7 @@ def _plano_trailer(url: str, duracion: float, carpeta: Path) -> tuple[Path, list
         muestras = _brillo_trailer(url) if dur else []
     except Exception:
         dur, muestras = None, []
-    inicios = _tramos_cortos(muestras, dur, duracion) if dur and len(muestras) >= 6 else []
+    inicios = _tramos_cortos(muestras, dur, duracion, seg) if dur and len(muestras) >= 6 else []
     if inicios:
         largo = duracion / len(inicios)
         print(f"[info] Tráiler: {len(inicios)} momentos de {largo:.1f} s con cortes rápidos "
@@ -633,6 +635,13 @@ def _subtitulos(palabras, destino: Path, gancho=None, destacar: list[str] | None
         return f"{int(s // 3600)}:{int(s % 3600 // 60):02d}:{s % 60:05.2f}"
 
     verde, blanco = _ass_color(imagen.VERDE), _ass_color(imagen.BLANCO)
+    amarillo = _ass_color((255, 214, 64))
+    # Las palabras CLAVE (cifras y el nombre del juego/protagonista) en amarillo todo el bloque: el ojo
+    # las capta aunque el vídeo se vea sin sonido
+    claves = {_limpiar(p) for d in (destacar or []) for p in str(d).split()}
+
+    def es_clave(palabra: str) -> bool:
+        return palabra in claves or any(ch.isdigit() for ch in palabra) or palabra in _CIFRAS
     lineas = []
     for k, bloque in enumerate(bloques):
         fin_bloque = bloque[-1][1] + 0.25
@@ -642,7 +651,9 @@ def _subtitulos(palabras, destino: Path, gancho=None, destacar: list[str] | None
             hasta = bloque[i + 1][0] if i + 1 < len(bloque) else fin_bloque
             partes = []
             for j, (_a, _b, palabra) in enumerate(bloque):
-                if j == i:
+                if es_clave(palabra):
+                    partes.append(f"{{\\c{amarillo}}}{palabra}{{\\c{blanco}}}")
+                elif j == i:
                     # Solo color (sin agrandar): así la caja de fondo queda del mismo alto en toda la línea
                     partes.append(f"{{\\c{verde}}}{palabra}{{\\c{blanco}}}")
                 else:
