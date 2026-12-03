@@ -584,10 +584,13 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
                 config.setdefault("reels", {})["min_fotos"] = 2
                 print("[info] Reel de último recurso: basta con 2 imágenes distintas.")
             n_palabras = len(str(post.get("guion") or "").split())
-            if not 44 <= n_palabras <= 58:
-                # Retención: el guion tiene que dar 17-21 s de voz (Meta compara con 15,2 s de media)
+            estilo = reel_voz.estilo_reel(config)
+            rango = (58, 75) if estilo == "A" else (44, 58)
+            print(f"[info] Estilo de reel: {estilo} ({'clásico, ~25 s' if estilo == 'A' else 'nuevo, ~18 s'}).")
+            if not rango[0] <= n_palabras <= rango[1]:
+                # Retención: B = 17-21 s de voz (Meta compara con 15,2 s de media); A = ~25 s como antes
                 nuevo = writer.guion_reel(config, post["titular"], f"{noticia.titulo}\n{post['mensaje']}",
-                                          post.get("guion", ""))
+                                          post.get("guion", ""), estilo=estilo)
                 if nuevo:
                     print(f"[info] Guion rehecho para el reel: {n_palabras} → {len(nuevo.split())} palabras.")
                     post["guion"] = nuevo
@@ -595,7 +598,7 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
                                   trailer_url=trailer and trailer["url"], config=config,
                                   capturas=capturas, relacionadas=relacionadas)
             if reel:
-                tipo_reel = "reel con voz" + (" + tráiler oficial" if trailer else "")
+                tipo_reel = "reel con voz" + (" + tráiler oficial" if trailer else "") + f" · estilo {estilo}"
                 print(f"[info] Reel creado ({tipo_reel}): {reel}")
                 print(f"[info] Guion del reel: {post.get('guion', '')}")
         except Exception as exc:
