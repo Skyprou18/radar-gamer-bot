@@ -399,6 +399,7 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
             return 0
         config["_tema_manual"] = tema
         config["_forzar"] = True
+        config["_geek_permitido"] = True  # el tema lo eligió el usuario: anime/series también valen
 
     # Botón "¿Qué publicar?": Noticia + historia (por defecto), Solo historia, Solo noticia, Solo reel
     # o Todo (post con imagen + reel + historia de la MISMA noticia)
@@ -429,6 +430,8 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
         return 0
 
     recientes = state.titulares_recientes(estado, config["publicacion"]["memoria_titulares"])
+    if config.get("_tema_manual"):
+        recientes = []  # tema elegido por el usuario: puede repetir algo ya publicado (p. ej. para sustituirlo)
     solo_con_foto = config["publicacion"].get("solo_con_foto", True)
 
     # Palabras clave de lo publicado en las últimas ~12 publicaciones, para no repetir tema

@@ -137,7 +137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796250038
+      "medido_ts": 1796261842
     },
     {
       "tema": "pokemon",
@@ -178,7 +178,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796250038
+      "medido_ts": 1796261842
     },
     {
       "tema": "red dead",
@@ -220,7 +220,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796250038
+      "medido_ts": 1796261842
     },
     {
       "tema": null,
@@ -339,7 +339,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796250038
+      "medido_ts": 1796261842
     },
     {
       "tema": "call of duty",
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796250038
+      "medido_ts": 1796261842
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796248240
+      "medido_ts": 1796261842
     },
     {
       "tema": "kirby",
@@ -513,12 +513,12 @@
       "fecha": "2026-12-02 21:14 UTC",
       "instagram_id": "18121202773803808",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796248240
+      "puntos": 3,
+      "medido_ts": 1796261842
     },
     {
       "tema": "fortnite",
@@ -568,12 +568,12 @@
       "fecha": "2026-12-02 22:22 UTC",
       "instagram_id": "17967261828256226",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796251042
+      "puntos": 3,
+      "medido_ts": 1796261842
     },
     {
       "tema": "pokemon",
@@ -607,12 +607,12 @@
       "fecha": "2026-12-02 22:59 UTC",
       "instagram_id": "18112548746628749",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796252666
+      "puntos": 3,
+      "medido_ts": 1796263645
     },
     {
       "tema": "streamer",
@@ -690,7 +690,14 @@
       "titular": "Houser firma con Smilegate para nuevo AAA satírico de mundo abierto",
       "facebook_id": "1469416036253963_122097318249573128",
       "fecha": "2026-12-03 00:01 UTC",
-      "instagram_id": "18659836987022775"
+      "instagram_id": "18659836987022775",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796261842
     },
     {
       "tema": null,
@@ -707,6 +714,70 @@
       "facebook_id": "122097318957573128",
       "fecha": "2026-12-03 00:03 UTC",
       "instagram_id": "18129279755474295"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz",
+      "categoria": "geek",
+      "nota_visual": null,
+      "ts": 1796261369,
+      "hora_utc": 1,
+      "id": "https://tierragamer.com/?p=765725",
+      "url": "https://tierragamer.com/noticias/anime/anime/the-one-piece-confirma-su-estreno-para-febrero-de-2027-con-nuevo-trailer-de-wit-studio-y-anuncios-del-30-aniversario/",
+      "fuente": "TierraGamer",
+      "titulo_original": "The One Piece confirma su estreno para febrero de 2027 con nuevo tráiler de Wit Studio y anuncios del 30 aniversario",
+      "titular": "One Piece confirma estreno en febrero 2027 con nuevo tráiler",
+      "facebook_id": "122097353493573128",
+      "fecha": "2026-12-03 01:29 UTC",
+      "instagram_id": "18110633333634778"
+    },
+    {
+      "tema": "pokemon",
+      "formato": "reel con voz",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796261430,
+      "hora_utc": 1,
+      "id": "https://www.nintendolife.com/#article-209926",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-introduces-galcremie",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Pokémon Pokopia 'Dazzling Decoration' DLC Introduces 'Galcremie'",
+      "titular": "Galcremie llega a Pokopia el 9 de diciembre",
+      "facebook_id": "122097354405573128",
+      "fecha": "2026-12-03 01:30 UTC",
+      "instagram_id": "18084499400757802"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796261974,
+      "hora_utc": 1,
+      "id": "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/",
+      "url": "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/",
+      "fuente": "Polygon",
+      "titulo_original": "All map fragment locations in the Fortnite Chapter 7 mini season",
+      "titular": "FORTNITE: 6 fragmentos del mapa en la mini‑temporada 7",
+      "facebook_id": "122097356889573128",
+      "fecha": "2026-12-03 01:39 UTC",
+      "instagram_id": "18652681369054898"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796263677,
+      "hora_utc": 2,
+      "id": "https://www.dexerto.com/fortnite/hololive-vtubers-pekora-fubuki-are-coming-to-fortnite-3433396/",
+      "url": "https://www.dexerto.com/fortnite/hololive-vtubers-pekora-fubuki-are-coming-to-fortnite-3433396/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Hololive VTubers Pekora & Fubuki are coming to Fortnite",
+      "titular": "Pekora y Fubuki llegan a Fortnite, 4.º y 5.º VTubers",
+      "facebook_id": "1469416036253963_122097366567573128",
+      "fecha": "2026-12-03 02:07 UTC",
+      "instagram_id": "18042689087892435"
     }
   ],
   "comentarios_vistos": [
@@ -749,6 +820,16 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796254747
+    },
+    "2026-12-03 01:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796262005
+    },
+    "2026-12-03 02:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796263729
     }
   },
   "memes": [
@@ -760,6 +841,15 @@
       "nota": 8.0,
       "facebook_id": "1469416036253963_122097293121573128",
       "instagram_id": "17952672735350740"
+    },
+    {
+      "ts": 1796260987,
+      "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+      "titulo": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+      "texto": "Odiar que los juegos ya no traigan disco pero correr a comprar la cajita vacía de GTA 6 el primer día porque 'queda bien en la estantería'.",
+      "nota": 7.0,
+      "facebook_id": "1469416036253963_122097350013573128",
+      "instagram_id": "18075942590781051"
     }
   ]
 }
