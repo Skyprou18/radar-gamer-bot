@@ -221,9 +221,19 @@ def generar() -> str:
          f"- Compartidos de Reels: **{_n(compartidos)}** (la señal que más valora Facebook)"]
     segs = [r["segundos_medios"] for r in reels if r.get("segundos_medios")]
     if segs:
-        L.append(f"- Segundos que se ve cada Reel de media: **{sum(segs) / len(segs):.1f} s** de unos 25 s "
+        L.append(f"- Segundos que se ve cada Reel de media: **{sum(segs) / len(segs):.1f} s** de unos 20 s "
                  "(retención: cuanto más cerca del final, más lo reparte Facebook)")
     L.append("")
+    # Las dos cifras con las que Meta compara la página (Panel → Monetización → lista de espera, dic. 2026):
+    # creadores parecidos que ya monetizan = 15,2 s de reproducción media y 2.900 visualizaciones en 28 días
+    media_seg = sum(segs) / len(segs) if segs else None
+    vistas_sem = fb.get("vistas") or vistas_reels
+    L += ["## 🎯 Metas de Meta para monetizar (creadores parecidos que ya cobran)",
+          f"- Reproducción media de los reels: **{media_seg:.1f} s** de **15,2 s** "
+          f"{'✅' if media_seg >= 15.2 else '⏳'}" if media_seg is not None else
+          "- Reproducción media de los reels: sin datos esta semana (meta: **15,2 s**)",
+          f"- Visualizaciones: **{_n(vistas_sem)}** esta semana → unas **{_n((vistas_sem or 0) * 4)}** al mes "
+          f"de **2.900** {'✅' if (vistas_sem or 0) * 4 >= 2900 else '⏳'}", ""]
     if ig:
         L += ["## 📸 Instagram esta semana",
               f"- Cuentas alcanzadas: **{_n(ig.get('alcance'))}** · visualizaciones: **{_n(ig.get('vistas'))}**",
