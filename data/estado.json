@@ -137,7 +137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": "pokemon",
@@ -178,7 +178,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": "red dead",
@@ -220,7 +220,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": null,
@@ -301,7 +301,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796269057
+      "medido_ts": 1796303251
     },
     {
       "tema": "pokemon",
@@ -339,7 +339,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": "call of duty",
@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796269057
+      "medido_ts": 1796303251
     },
     {
       "tema": null,
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": "kirby",
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796269057
+      "medido_ts": 1796303251
     },
     {
       "tema": "fortnite",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796269057
+      "medido_ts": 1796303251
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796269057
+      "medido_ts": 1796303251
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796275383
+      "medido_ts": 1796303251
     },
     {
       "tema": null,
@@ -779,12 +779,12 @@
       "fecha": "2026-12-03 02:07 UTC",
       "instagram_id": "18042689087892435",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796269057
+      "puntos": 3,
+      "medido_ts": 1796303251
     },
     {
       "tema": "twitch",
@@ -817,12 +817,12 @@
       "facebook_id": "1469416036253963_122097420801573128",
       "fecha": "2026-12-03 04:08 UTC",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796275383
+      "puntos": 3,
+      "medido_ts": 1796303251
     },
     {
       "tema": "gta",
@@ -839,6 +839,21 @@
       "facebook_id": "122097452817573128",
       "fecha": "2026-12-03 05:24 UTC",
       "instagram_id": "18444886276198779"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "ts": 1796303302,
+      "hora_utc": 13,
+      "id": "vandal/noticias/2026337004",
+      "url": "https://vandal.elespanol.com/noticia/2026337004/microsoft-quiere-exprimir-xbox-series-x-y-s-con-nuevas-tecnologias-para-mejorar-sus-graficos-y-su-rendimiento/",
+      "fuente": "Vandal",
+      "titulo_original": "Microsoft quiere exprimir XBOX Series X y S con nuevas tecnologías para mejorar sus gráficos y su rendimiento",
+      "titular": "Nuevo compilador de shaders acelera 4‑5x y mejora rendimiento hasta 16 % en Xbox Series",
+      "facebook_id": "1469416036253963_122097736695573128",
+      "fecha": "2026-12-03 13:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -863,7 +878,8 @@
     "122097407193573128_1955187662129835",
     "122097403515573128_1511800114146285",
     "122097387153573128_1767254172067053",
-    "122097350013573128_1796456218102085"
+    "122097350013573128_1796456218102085",
+    "122097452817573128_1556169490903839"
   ],
   "franjas": {
     "2026-12-02 20:37|reel": {
@@ -910,6 +926,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796270987
+    },
+    "2026-12-03 13:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796303347
     }
   },
   "memes": [
