@@ -3,6 +3,8 @@ name: Series fijas (Fortnite y Epic)
 on:
   schedule:
     - cron: "20 0 * * *"    # Tienda de Fortnite: cada día, justo después del cambio (00:00 UTC = 18:00 México)
+    - cron: "50 0 * * *"    # respaldos por si GitHub se salta la de arriba (data/series.json evita duplicar)
+    - cron: "35 1 * * *"
     - cron: "20 16 * * 4"   # Juegos gratis de Epic: cada jueves, después del cambio (16:00 UTC)
   workflow_dispatch:
     inputs:
