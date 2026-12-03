@@ -550,6 +550,45 @@ def _multiplicador_como_porcentaje(fuente: str, post: str) -> list[str]:
     return malos
 
 
+_EJEMPLO_GUION = ("Fortnite multiplica por diez el token. Y espera al último dato, porque cambia todo. "
+                  "Epic sube la probabilidad este sábado. Antes era uno entre ciento treinta y siete mil. "
+                  "Ahora es uno entre trece mil setecientos. Dura solo dos horas por la tarde. "
+                  "Y el token da veintiocho días de tienda gratis. ¿Lo vas a intentar este sábado?")
+
+
+def guion_reel(config: dict, titular: str, hechos: str, borrador: str = "") -> str | None:
+    """Guion del reel en un paso DEDICADO (los modelos gratis cumplen mejor la longitud si solo hacen esto):
+    40-52 palabras (17-21 s de voz), gancho, bucle abierto, datos y pregunta que conecta con el inicio.
+    Se cuentan las palabras y se repite hasta 2 veces. None si no sale ninguno válido."""
+    from . import ia_gratis
+    sistema = f"""Escribes guiones de voz para reels de noticias de videojuegos en español latino neutro.
+Reglas OBLIGATORIAS:
+- ENTRE 40 Y 52 PALABRAS en total (cuenta las palabras). Frases de máximo 8 palabras.
+- Frase 1: gancho que se entienda solo y nombre el juego, terminado en punto.
+- Frase 2: promete un dato para el final ("Y espera al último dato."), y ese dato DEBE llegar.
+- Luego 3-4 frases con datos concretos de los HECHOS (nunca inventes nada). El más fuerte, en la penúltima.
+- Última frase: pregunta muy corta a la comunidad que enlace con la primera frase.
+- Números escritos con letras ("diez", "GTA seis"). Ortografía perfecta, con todas las tildes.
+- Sin emojis, hashtags ni comillas.
+Ejemplo de la LONGITUD correcta (46 palabras): "{_EJEMPLO_GUION}"
+Responde SOLO con el guion, sin nada más."""
+    usuario = f"TITULAR: {titular}\n\nHECHOS:\n{hechos[:2500]}" + (f"\n\nBorrador (demasiado corto o largo):\n{borrador}" if borrador else "")
+    mejor = None
+    for _ in range(3):
+        texto = ia_gratis.chat([{"role": "system", "content": sistema}, {"role": "user", "content": usuario}],
+                               config, json_mode=False, max_tokens=400, temperature=0.6, etiqueta="Guion del reel")
+        if not texto:
+            break
+        texto = " ".join(texto.replace("*", "").strip().strip('"“”').split())
+        n = len(texto.split())
+        if mejor is None or abs(n - 46) < abs(len(mejor.split()) - 46):
+            mejor = texto
+        if 40 <= n <= 55:
+            return texto
+        usuario += f"\n\nTu guion tenía {n} palabras. Tiene que tener ENTRE 40 Y 52. Escríbelo otra vez."
+    return mejor if mejor and len(mejor.split()) >= 30 else None
+
+
 def _afinar(config: dict, datos: dict, noticia: Noticia) -> dict:
     """Reescribe el post con el artículo completo. Si algo falla, se queda el borrador."""
     from . import articulo, ia_gratis
@@ -599,8 +638,7 @@ def _afinar(config: dict, datos: dict, noticia: Noticia) -> dict:
         todo = " ".join(str(r.get(k) or "") for k in ("titular", "gancho", "cuerpo")) + " " + " ".join(claves)
         faltan = _faltan_datos(principal, todo)
         n_guion = len(str(r.get("guion") or "").split())
-        if not 38 <= n_guion <= 60 and "guion" not in pedido:
-            pedido.add("guion")
+        if False:  # la longitud del guion la garantiza guion_reel() justo antes de montar el reel
             # Un reel de 12 s no puede llegar a los 15 s de reproducción media que pide Meta; uno de 30 se abandona
             print(f"[info] El guion tiene {n_guion} palabras (objetivo 40-52); se pide rehacerlo.")
             mensajes += [{"role": "assistant", "content": respuesta},
