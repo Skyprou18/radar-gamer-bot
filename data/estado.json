@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796330253
+      "medido_ts": 1796341053
     },
     {
       "tema": null,
@@ -1075,7 +1075,30 @@
       "titulo_original": "Si la banda sonora de GTA 6 es espectacular, se debe al pastizal que Rockstar ha gastado en ella, cercano a los 16 millones de dólares",
       "titular": "GTA 6 paga hasta 40.000 dólares por una sola canción",
       "facebook_id": "1469416036253963_122098095393573128",
-      "fecha": "2026-12-03 23:09 UTC"
+      "fecha": "2026-12-03 23:09 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796341053
+    },
+    {
+      "tema": "ninja",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796341116,
+      "hora_utc": 23,
+      "id": "btQaJbSQcFEQUDLrgabSJ8",
+      "url": "https://www.pcgamer.com/games/action/thanks-to-this-new-gameplay-trailer-we-now-know-that-upcoming-warhammer-skaven-stealth-game-deathmaster-is-basically-like-if-mark-of-the-ninja-let-you-control-ravenous-swarms-of-rats/",
+      "fuente": "PC Gamer",
+      "titulo_original": "Thanks to this new gameplay trailer we now know that upcoming Warhammer Skaven stealth game Deathmaster is basically like if Mark of the Ninja let you control ravenous swarms of rats",
+      "titular": "Deathmaster: el juego de sigilo de Skaven llega a Steam 2027",
+      "facebook_id": "122098113159573128",
+      "fecha": "2026-12-03 23:38 UTC",
+      "instagram_id": "17958253785036144"
     }
   ],
   "comentarios_vistos": [
@@ -1208,6 +1231,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796339419
+    },
+    "2026-12-03 23:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796341147
     }
   },
   "memes": [
