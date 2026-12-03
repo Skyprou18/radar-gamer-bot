@@ -67,8 +67,8 @@ marcas_masivas: ["playstation", "ps5", "ps6", "xbox", "switch 2", "nintendo", "s
 # Necesita que el token de la página tenga los permisos pages_read_user_content y pages_manage_engagement.
 # En modo prueba solo enseña lo que contestaría (archivo ultima_comunidad.txt en Artifacts).
 memes:
-  por_dia: 5            # México 10:22, 13:22, 16:22, 19:22, 21:22 (ver .github/workflows/memes.yml)
-  separacion_min: 100   # nunca dos memes con menos de 100 min de diferencia
+  por_dia: 10           # México: cada hora de 13:22 a 22:22 (ver .github/workflows/memes.yml)
+  separacion_min: 50    # nunca dos memes con menos de 50 min de diferencia (no se duplican)
 
 horario:
   # Franjas en hora UTC (México = UTC-6). Deben coincidir con los "cron" de .github/workflows/publicar.yml.
