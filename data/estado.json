@@ -178,7 +178,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "red dead",
@@ -220,7 +220,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": null,
@@ -301,7 +301,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "pokemon",
@@ -339,7 +339,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "call of duty",
@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": null,
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "kirby",
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "fortnite",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": null,
@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796389654
+      "medido_ts": 1796402252
     },
     {
       "tema": "pokemon",
@@ -1267,6 +1267,22 @@
       "facebook_id": "122098711713573128",
       "fecha": "2026-12-04 15:38 UTC",
       "instagram_id": "18128332801909027"
+    },
+    {
+      "tema": "streamer",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796402383,
+      "hora_utc": 16,
+      "id": "https://www.dexerto.com/gta/cod-streamer-refunds-gta-6-over-her-morals-as-clips-struggling-with-controls-go-viral-3434012/",
+      "url": "https://www.dexerto.com/gta/cod-streamer-refunds-gta-6-over-her-morals-as-clips-struggling-with-controls-go-viral-3434012/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "CoD streamer refunds GTA 6 over her “morals” as clips struggling with controls go viral",
+      "titular": "PrincessUnicorn devuelve GTA 6 tras cinco horas de juego",
+      "facebook_id": "122098748271573128",
+      "fecha": "2026-12-04 16:39 UTC",
+      "instagram_id": "18108730622629749"
     }
   ],
   "comentarios_vistos": [
@@ -1293,7 +1309,8 @@
     "122097387153573128_1767254172067053",
     "122097350013573128_1796456218102085",
     "122097452817573128_1556169490903839",
-    "18035239025919464"
+    "18035239025919464",
+    "122098693725573128_1880473549757198"
   ],
   "franjas": {
     "2026-12-02 20:37|reel": {
@@ -1445,6 +1462,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796398744
+    },
+    "2026-12-04 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796402416
     }
   },
   "memes": [
