@@ -1444,6 +1444,22 @@
       "facebook_id": "122098903071573128",
       "fecha": "2026-12-04 22:20 UTC",
       "instagram_id": "18398611243200891"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796423917,
+      "hora_utc": 22,
+      "id": "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
+      "url": "https://www.polygon.com/fortnite-new-treasure-hours-boosted-pirate-shop-token-dec-4/",
+      "fuente": "Polygon",
+      "titulo_original": "Fortnite Officially Announces New Boosted Treasure Hours Ahead of Season Finale",
+      "titular": "Fortnite aumenta 300 % las probabilidades de encontrar el token de la Tienda Pirata",
+      "facebook_id": "122098920231573128",
+      "fecha": "2026-12-04 22:38 UTC",
+      "instagram_id": "17878151100639172"
     }
   ],
   "comentarios_vistos": [
@@ -1653,6 +1669,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796416910
+    },
+    "2026-12-04 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796423951
     }
   },
   "memes": [
