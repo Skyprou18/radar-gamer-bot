@@ -220,7 +220,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": null,
@@ -301,7 +301,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "pokemon",
@@ -339,7 +339,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "call of duty",
@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": null,
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "kirby",
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "fortnite",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": null,
@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796402252
+      "medido_ts": 1796413058
     },
     {
       "tema": "pokemon",
@@ -1245,12 +1245,12 @@
       "facebook_id": "1469416036253963_122098693725573128",
       "fecha": "2026-12-04 15:10 UTC",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 2,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796398648
+      "puntos": 4,
+      "medido_ts": 1796413058
     },
     {
       "tema": null,
@@ -1313,7 +1313,30 @@
       "titulo_original": "Marvel's Wolverine no ha dicho su última palabra. El exclusivo de PS5 da la sorpresa con nuevos modos de juego, opciones de combate y más novedades",
       "titular": "Marvel's Wolverine añade modo muerte permanente y nuevas pruebas",
       "facebook_id": "1469416036253963_122098795953573128",
-      "fecha": "2026-12-04 18:11 UTC"
+      "fecha": "2026-12-04 18:11 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1796413058
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796413403,
+      "hora_utc": 19,
+      "id": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "fuente": "Eurogamer",
+      "titulo_original": "GTA 6 players manage to boundary break into the zombie minigame, and some fans reckon it looks a lot like Liberty City",
+      "titular": "GTA 6: zona del minijuego de zombies parece Liberty City",
+      "facebook_id": "122098838547573128",
+      "fecha": "2026-12-04 19:43 UTC",
+      "instagram_id": "18137841445787504"
     }
   ],
   "comentarios_vistos": [
@@ -1508,6 +1531,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796407921
+    },
+    "2026-12-04 19:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796413437
     }
   },
   "memes": [
