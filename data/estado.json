@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": null,
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "kirby",
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "fortnite",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": null,
@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "pokemon",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796413058
+      "medido_ts": 1796425651
     },
     {
       "tema": "gta",
@@ -1460,6 +1460,21 @@
       "facebook_id": "122098920231573128",
       "fecha": "2026-12-04 22:38 UTC",
       "instagram_id": "17878151100639172"
+    },
+    {
+      "tema": "pokemon",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "ts": 1796425705,
+      "hora_utc": 23,
+      "id": "3f6ce211-1590-4341-bf9a-bfeccc5508d7",
+      "url": "https://www.ign.com/articles/pokemon-gets-runway-ready-with-30th-anniversary-gcds-luxury-fashion-collab",
+      "fuente": "IGN",
+      "titulo_original": "Pokémon Gets Runway Ready With 30th Anniversary GCDS Luxury Fashion Collab",
+      "titular": "Pokémon x GCDS: mini vestidos de Pikachu y Mew a $490",
+      "facebook_id": "1469416036253963_122098957773573128",
+      "fecha": "2026-12-04 23:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1674,6 +1689,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796423951
+    },
+    "2026-12-04 23:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796425752
     }
   },
   "memes": [
