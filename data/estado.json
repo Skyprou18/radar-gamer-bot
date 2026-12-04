@@ -1243,7 +1243,30 @@
       "titulo_original": "GTA 6 y su música serán protagonistas en The Game Awards 2026: anunciada una actuación especial en directo",
       "titular": "GTA 6 lleva su música en vivo a The Game Awards 2026",
       "facebook_id": "1469416036253963_122098693725573128",
-      "fecha": "2026-12-04 15:10 UTC"
+      "fecha": "2026-12-04 15:10 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796398648
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796398712,
+      "hora_utc": 15,
+      "id": "https://www.polygon.com/dispatch-season-2-finally-confirmed/",
+      "url": "https://www.polygon.com/dispatch-season-2-finally-confirmed/",
+      "fuente": "Polygon",
+      "titulo_original": "Dispatch Season 2 Has Finally Been Officially Announced",
+      "titular": "Dispatch Season 2 confirmada por AdHoc Studio",
+      "facebook_id": "122098711713573128",
+      "fecha": "2026-12-04 15:38 UTC",
+      "instagram_id": "18128332801909027"
     }
   ],
   "comentarios_vistos": [
@@ -1417,6 +1440,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796397077
+    },
+    "2026-12-04 15:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796398744
     }
   },
   "memes": [
