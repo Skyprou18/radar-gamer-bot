@@ -1299,6 +1299,21 @@
       "facebook_id": "122098778445573128",
       "fecha": "2026-12-04 17:38 UTC",
       "instagram_id": "18454313575134435"
+    },
+    {
+      "tema": null,
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796407860,
+      "hora_utc": 18,
+      "id": "https://www.3djuegos.com/juegos/marvels-wolverine/noticias/marvel-s-wolverine-no-ha-dicho-su-ultima-palabra-exclusivo-ps5-da-sorpresa-nuevos-modos-juego-opciones-combate-novedades",
+      "url": "https://www.3djuegos.com/juegos/marvels-wolverine/noticias/marvel-s-wolverine-no-ha-dicho-su-ultima-palabra-exclusivo-ps5-da-sorpresa-nuevos-modos-juego-opciones-combate-novedades",
+      "fuente": "3DJuegos",
+      "titulo_original": "Marvel's Wolverine no ha dicho su última palabra. El exclusivo de PS5 da la sorpresa con nuevos modos de juego, opciones de combate y más novedades",
+      "titular": "Marvel's Wolverine añade modo muerte permanente y nuevas pruebas",
+      "facebook_id": "1469416036253963_122098795953573128",
+      "fecha": "2026-12-04 18:11 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1488,6 +1503,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796405950
+    },
+    "2026-12-04 18:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796407921
     }
   },
   "memes": [
