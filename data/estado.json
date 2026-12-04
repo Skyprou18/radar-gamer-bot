@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796391460
+      "medido_ts": 1796405846
     },
     {
       "tema": "street fighter",
@@ -1283,6 +1283,22 @@
       "facebook_id": "122098748271573128",
       "fecha": "2026-12-04 16:39 UTC",
       "instagram_id": "18108730622629749"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796405918,
+      "hora_utc": 17,
+      "id": "https://www.polygon.com/fortnite-drake-captain-x-reveal/",
+      "url": "https://www.polygon.com/fortnite-drake-captain-x-reveal/",
+      "fuente": "Polygon",
+      "titulo_original": "Fortnite's Captain X Has Been Unmasked",
+      "titular": "Fortnite revela a Drake como Captain X",
+      "facebook_id": "122098778445573128",
+      "fecha": "2026-12-04 17:38 UTC",
+      "instagram_id": "18454313575134435"
     }
   ],
   "comentarios_vistos": [
@@ -1467,6 +1483,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796402416
+    },
+    "2026-12-04 17:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796405950
     }
   },
   "memes": [
