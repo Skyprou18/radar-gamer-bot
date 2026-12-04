@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796416646
+      "medido_ts": 1796427460
     },
     {
       "tema": "street fighter",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796416646
+      "medido_ts": 1796427460
     },
     {
       "tema": "pokemon",
@@ -1474,7 +1474,30 @@
       "titulo_original": "Pokémon Gets Runway Ready With 30th Anniversary GCDS Luxury Fashion Collab",
       "titular": "Pokémon x GCDS: mini vestidos de Pikachu y Mew a $490",
       "facebook_id": "1469416036253963_122098957773573128",
-      "fecha": "2026-12-04 23:08 UTC"
+      "fecha": "2026-12-04 23:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796427460
+    },
+    {
+      "tema": "ea sports fc",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796427579,
+      "hora_utc": 23,
+      "id": "https://tierragamer.com/?p=766190",
+      "url": "https://tierragamer.com/noticias/videojuegos/ea-sports-fc-barclays-premier-league-fut-27/",
+      "fuente": "TierraGamer",
+      "titulo_original": "EA Sports FC revive la era de la Barclays Premier League con estrellas históricas",
+      "titular": "EA Sports FC 27 regala un Héroe Barclaysmen con GLB 86",
+      "facebook_id": "122098969413573128",
+      "fecha": "2026-12-04 23:39 UTC",
+      "instagram_id": "18065729801800189"
     }
   ],
   "comentarios_vistos": [
@@ -1694,6 +1717,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796425752
+    },
+    "2026-12-04 23:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796427612
     }
   },
   "memes": [
