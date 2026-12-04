@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796405846
+      "medido_ts": 1796416646
     },
     {
       "tema": "street fighter",
@@ -1351,7 +1351,30 @@
       "titulo_original": "GTA 6 y Zelda Ocarina of Time Remake no dan lugar a sorpresas y lideran los juegos más vendidos de noviembre de 2026 en GAME",
       "titular": "GTA VI y Zelda Ocarina de Time Remake lideran ventas de noviembre 2026",
       "facebook_id": "1469416036253963_122098853229573128",
-      "fecha": "2026-12-04 20:10 UTC"
+      "fecha": "2026-12-04 20:10 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796416646
+    },
+    {
+      "tema": "pokemon",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796416878,
+      "hora_utc": 20,
+      "id": "vandal/noticias/2026338041",
+      "url": "https://vandal.elespanol.com/noticia/2026338041/el-sucesor-de-cassette-beasts-uno-de-los-mejores-rpg-al-estilo-pokemon-de-los-ultimos-anos-ya-tiene-fecha/",
+      "fuente": "Vandal",
+      "titulo_original": "El sucesor de Cassette Beasts, uno de los mejores RPG al estilo Pokémon de los últimos años, ya tiene fecha",
+      "titular": "Cassette Beasts 2002: 250 criaturas y 50.000 fusiones posibles",
+      "facebook_id": "122098866453573128",
+      "fecha": "2026-12-04 20:41 UTC",
+      "instagram_id": "18113433982936166"
     }
   ],
   "comentarios_vistos": [
@@ -1556,6 +1579,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796415098
+    },
+    "2026-12-04 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796416910
     }
   },
   "memes": [
