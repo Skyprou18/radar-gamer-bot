@@ -1389,7 +1389,14 @@
       "titulo_original": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
       "titular": "Nintendo gasta hasta 20 $ por cada cartucho Switch 2",
       "facebook_id": "1469416036253963_122098897065573128",
-      "fecha": "2026-12-04 22:04 UTC"
+      "fecha": "2026-12-04 22:04 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796422493
     },
     {
       "tema": null,
@@ -1406,6 +1413,37 @@
       "facebook_id": "122098898427573128",
       "fecha": "2026-12-04 22:09 UTC",
       "instagram_id": "18148383745581203"
+    },
+    {
+      "tema": "kirby",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 1,
+      "ts": 1796422557,
+      "hora_utc": 22,
+      "id": "https://www.nintendolife.com/#article-210066",
+      "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+      "titular": "Kirby y el Mundo Más Allá se lanzarán como Game‑Key Card y cuesta 10 USD producirlos",
+      "facebook_id": "1469416036253963_122098901193573128",
+      "fecha": "2026-12-04 22:15 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796422813,
+      "hora_utc": 22,
+      "id": "https://www.nintendolife.com/#article-210066",
+      "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+      "titular": "Cartuchos de Switch 2 cuestan hasta 20 dólares en fabricarse",
+      "facebook_id": "122098903071573128",
+      "fecha": "2026-12-04 22:20 UTC",
+      "instagram_id": "18398611243200891"
     }
   ],
   "comentarios_vistos": [
