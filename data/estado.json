@@ -1169,6 +1169,21 @@
       "facebook_id": "122098227585573128",
       "fecha": "2026-12-04 03:38 UTC",
       "instagram_id": "18149832796598372"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "ts": 1796357286,
+      "hora_utc": 4,
+      "id": "vandal/noticias/2026337038",
+      "url": "https://vandal.elespanol.com/noticia/2026337038/activision-compra-un-estudio-para-crear-el-halo-con-veteranos-de-call-of-duty-titanfall-y-fortnite/",
+      "fuente": "Vandal",
+      "titulo_original": "El nuevo Halo ya tiene estudio y está formado por veteranos de Call of Duty, Titanfall y Fortnite",
+      "titular": "Activision asigna a Methodical Games el nuevo Halo con veteranos de COD y Fortnite",
+      "facebook_id": "1469416036253963_122098243443573128",
+      "fecha": "2026-12-04 04:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1321,6 +1336,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796355546
+    },
+    "2026-12-04 04:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796357332
     }
   },
   "memes": [
