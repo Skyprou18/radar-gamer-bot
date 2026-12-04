@@ -1375,6 +1375,37 @@
       "facebook_id": "122098866453573128",
       "fecha": "2026-12-04 20:41 UTC",
       "instagram_id": "18113433982936166"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796421890,
+      "hora_utc": 22,
+      "id": "https://www.nintendolife.com/#article-210066",
+      "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+      "titular": "Nintendo gasta hasta 20 $ por cada cartucho Switch 2",
+      "facebook_id": "1469416036253963_122098897065573128",
+      "fecha": "2026-12-04 22:04 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796422162,
+      "hora_utc": 22,
+      "id": "https://www.nintendolife.com/#article-210066",
+      "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Report Indicates That Physical Switch 2 Games Are Very Expensive To Produce",
+      "titular": "Switch 2: fabricar cartuchos de 64 GB cuesta hasta 20 dólares",
+      "facebook_id": "122098898427573128",
+      "fecha": "2026-12-04 22:09 UTC",
+      "instagram_id": "18148383745581203"
     }
   ],
   "comentarios_vistos": [
