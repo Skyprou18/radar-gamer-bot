@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796338877
+      "medido_ts": 1796350053
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796338877
+      "medido_ts": 1796350053
     },
     {
       "tema": "the witcher",
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796338877
+      "medido_ts": 1796350053
     },
     {
       "tema": "spider-man",
@@ -1131,6 +1131,21 @@
       "facebook_id": "122098159227573128",
       "fecha": "2026-12-04 01:38 UTC",
       "instagram_id": "18109002782633855"
+    },
+    {
+      "tema": "pokemon",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796350083,
+      "hora_utc": 2,
+      "id": "https://www.dexerto.com/pokemon/grown-men-brawl-over-pokemon-cards-at-costco-while-customer-sings-anime-theme-song-3433827/",
+      "url": "https://www.dexerto.com/pokemon/grown-men-brawl-over-pokemon-cards-at-costco-while-customer-sings-anime-theme-song-3433827/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Grown men brawl over Pokemon cards at Costco while customer sings anime theme song",
+      "titular": "Pelea por Ascended Heroes Mini Tins en Costco de Londres",
+      "facebook_id": "1469416036253963_122098173669573128",
+      "fecha": "2026-12-04 02:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1273,6 +1288,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796348341
+    },
+    "2026-12-04 02:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796350135
     }
   },
   "memes": [
