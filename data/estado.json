@@ -1115,6 +1115,22 @@
       "facebook_id": "122098124967573128",
       "fecha": "2026-12-04 00:08 UTC",
       "instagram_id": "18224746312356136"
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796348308,
+      "hora_utc": 1,
+      "id": "eXYiFrFJau6idUCCmtnH8Q",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "fuente": "PC Gamer",
+      "titulo_original": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+      "titular": "Take‑Two confirma la salida comercial de GTA 6 para PC",
+      "facebook_id": "122098159227573128",
+      "fecha": "2026-12-04 01:38 UTC",
+      "instagram_id": "18109002782633855"
     }
   ],
   "comentarios_vistos": [
@@ -1252,6 +1268,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796341147
+    },
+    "2026-12-04 01:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796348341
     }
   },
   "memes": [
