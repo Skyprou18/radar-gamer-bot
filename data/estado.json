@@ -137,7 +137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "pokemon",
@@ -178,7 +178,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "red dead",
@@ -220,7 +220,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": null,
@@ -301,7 +301,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "pokemon",
@@ -339,7 +339,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "call of duty",
@@ -378,7 +378,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": null,
@@ -417,7 +417,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "rockstar",
@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "kirby",
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "fortnite",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796339319
+      "medido_ts": 1796355450
     },
     {
       "tema": null,
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796341053
+      "medido_ts": 1796355450
     },
     {
       "tema": null,
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796341053
+      "medido_ts": 1796355450
     },
     {
       "tema": "ninja",
@@ -1145,7 +1145,30 @@
       "titulo_original": "Grown men brawl over Pokemon cards at Costco while customer sings anime theme song",
       "titular": "Pelea por Ascended Heroes Mini Tins en Costco de Londres",
       "facebook_id": "1469416036253963_122098173669573128",
-      "fecha": "2026-12-04 02:08 UTC"
+      "fecha": "2026-12-04 02:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796355450
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "geek",
+      "nota_visual": null,
+      "ts": 1796355519,
+      "hora_utc": 3,
+      "id": "https://www.eurogamer.es/ea-publica-el-primer-trailer-de-marvels-iron-man-con-fecha-de-lanzamiento-prevista-para-2027",
+      "url": "https://www.eurogamer.es/ea-publica-el-primer-trailer-de-marvels-iron-man-con-fecha-de-lanzamiento-prevista-para-2027",
+      "fuente": "Eurogamer España",
+      "titulo_original": "EA publica el primer tráiler de Marvel's Iron Man, con fecha de lanzamiento prevista para 2027",
+      "titular": "Marvels Iron Man llegará en 2027 para PC y consolas de nueva generación",
+      "facebook_id": "122098227585573128",
+      "fecha": "2026-12-04 03:38 UTC",
+      "instagram_id": "18149832796598372"
     }
   ],
   "comentarios_vistos": [
@@ -1293,6 +1316,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796350135
+    },
+    "2026-12-04 03:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796355546
     }
   },
   "memes": [
