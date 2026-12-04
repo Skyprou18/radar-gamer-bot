@@ -1229,6 +1229,21 @@
       "facebook_id": "122098637547573128",
       "fecha": "2026-12-04 13:41 UTC",
       "instagram_id": "18158095582543767"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796397032,
+      "hora_utc": 15,
+      "id": "vandal/noticias/2026338031",
+      "url": "https://vandal.elespanol.com/noticia/2026338031/gta-6-y-su-musica-seran-protagonistas-en-the-game-awards-2026-anunciada-una-actuacion-especial-en-directo/",
+      "fuente": "Vandal",
+      "titulo_original": "GTA 6 y su música serán protagonistas en The Game Awards 2026: anunciada una actuación especial en directo",
+      "titular": "GTA 6 lleva su música en vivo a The Game Awards 2026",
+      "facebook_id": "1469416036253963_122098693725573128",
+      "fecha": "2026-12-04 15:10 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1397,6 +1412,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796391746
+    },
+    "2026-12-04 15:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796397077
     }
   },
   "memes": [
