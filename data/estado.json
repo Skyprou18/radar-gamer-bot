@@ -1606,6 +1606,22 @@
       "facebook_id": "122099374209573128",
       "fecha": "2026-12-05 13:09 UTC",
       "instagram_id": "18457926694121074"
+    },
+    {
+      "tema": "zelda",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796478010,
+      "hora_utc": 13,
+      "id": "https://www.hobbyconsolas.com/recomendados/celebra-40-aniversario-zelda-mejor-forma-disfruta-regreso-mas-esperado-tu-nintendo-switch-2_7069305_0.html",
+      "url": "https://www.hobbyconsolas.com/recomendados/celebra-40-aniversario-zelda-mejor-forma-disfruta-regreso-mas-esperado-tu-nintendo-switch-2_7069305_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Celebra el 40 aniversario del Zelda de la mejor forma: disfruta del regreso más esperado en tu Nintendo Switch 2",
+      "titular": "Ocarina of Time cuesta poco más de 60 € en Switch 2",
+      "facebook_id": "122099389875573128",
+      "fecha": "2026-12-05 13:40 UTC",
+      "instagram_id": "18011667696006089"
     }
   ],
   "comentarios_vistos": [
@@ -1868,6 +1884,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796476231
+    },
+    "2026-12-05 13:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796478042
     }
   },
   "memes": [
