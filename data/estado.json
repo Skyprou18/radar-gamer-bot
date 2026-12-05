@@ -1692,6 +1692,21 @@
       "facebook_id": "122099529369573128",
       "fecha": "2026-12-05 17:38 UTC",
       "instagram_id": "18080313377772837"
+    },
+    {
+      "tema": "pokemon",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796494085,
+      "hora_utc": 18,
+      "id": "https://www.dexerto.com/pokemon/pokemon-gets-luxury-fashion-collection-featuring-500-pikachu-heels-3434155/",
+      "url": "https://www.dexerto.com/pokemon/pokemon-gets-luxury-fashion-collection-featuring-500-pikachu-heels-3434155/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Pokemon gets luxury fashion collection featuring $500 Pikachu heels",
+      "titular": "Pokémon lanza tacones de lujo de $495 y ropa de hasta $375 por su 30.º aniversario",
+      "facebook_id": "1469416036253963_122099545101573128",
+      "fecha": "2026-12-05 18:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1979,6 +1994,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796492369
+    },
+    "2026-12-05 18:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796494136
     }
   },
   "memes": [
