@@ -1676,6 +1676,22 @@
       "facebook_id": "122099500875573128",
       "fecha": "2026-12-05 16:39 UTC",
       "instagram_id": "18149974831588615"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796492336,
+      "hora_utc": 17,
+      "id": "3JsmoiMWb7mhUXbAe7oEsg",
+      "url": "https://www.pcgamer.com/games/life-sim/tiny-glade-inspired-cozy-building-games-are-on-the-rise-judging-by-this-years-wholesome-snack/",
+      "fuente": "PC Gamer",
+      "titulo_original": "Tiny Glade-inspired cozy building games are on the rise, judging by this year's Wholesome Snack",
+      "titular": "Tiny Glade lanza 3 clones que llegan en 2026 y 2027",
+      "facebook_id": "122099529369573128",
+      "fecha": "2026-12-05 17:38 UTC",
+      "instagram_id": "18080313377772837"
     }
   ],
   "comentarios_vistos": [
@@ -1958,6 +1974,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796488777
+    },
+    "2026-12-05 17:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796492369
     }
   },
   "memes": [
