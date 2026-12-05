@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796434649
+      "medido_ts": 1796446702
     },
     {
       "tema": null,
@@ -1566,7 +1566,30 @@
       "titulo_original": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
       "titular": "Pokémon Winds & Waves anuncia peluches de sus starters",
       "facebook_id": "1469416036253963_122099079237573128",
-      "fecha": "2026-12-05 04:08 UTC"
+      "fecha": "2026-12-05 04:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796446702
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "geek",
+      "nota_visual": null,
+      "ts": 1796446783,
+      "hora_utc": 4,
+      "id": "https://news.xbox.com/en-us/?p=228682",
+      "url": "https://news.xbox.com/en-us/2026/12/04/invincible-vs-agent-spider/",
+      "fuente": "Xbox Wire",
+      "titulo_original": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
+      "titular": "Agent Spider llega a Invincible VS el 8 de diciembre",
+      "facebook_id": "122099110227573128",
+      "fecha": "2026-12-05 04:59 UTC",
+      "instagram_id": "18124245763962258"
     }
   ],
   "comentarios_vistos": [
