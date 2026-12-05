@@ -1552,6 +1552,21 @@
       "facebook_id": "122099064621573128",
       "fecha": "2026-12-05 03:40 UTC",
       "instagram_id": "18116017496625416"
+    },
+    {
+      "tema": "pokemon",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796443684,
+      "hora_utc": 4,
+      "id": "https://www.nintendolife.com/#article-209748",
+      "url": "https://www.nintendolife.com/news/2026/12/pokemon-winds-and-waves-starter-pokemon-plush-revealed-worldwide-release-confirmed",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Pokémon Winds & Waves Starter Pokémon Plush Revealed, Worldwide Release Confirmed",
+      "titular": "Pokémon Winds & Waves anuncia peluches de sus starters",
+      "facebook_id": "1469416036253963_122099079237573128",
+      "fecha": "2026-12-05 04:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1804,6 +1819,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796442085
+    },
+    "2026-12-05 04:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796443733
     }
   },
   "memes": [
