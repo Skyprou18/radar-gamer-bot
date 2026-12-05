@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796488648
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796485047
+      "medido_ts": 1796499459
     },
     {
       "tema": null,
@@ -1706,7 +1706,29 @@
       "titulo_original": "Pokemon gets luxury fashion collection featuring $500 Pikachu heels",
       "titular": "Pokémon lanza tacones de lujo de $495 y ropa de hasta $375 por su 30.º aniversario",
       "facebook_id": "1469416036253963_122099545101573128",
-      "fecha": "2026-12-05 18:08 UTC"
+      "fecha": "2026-12-05 18:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796499459
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796499532,
+      "hora_utc": 19,
+      "id": "https://tierragamer.com/?p=766236",
+      "url": "https://tierragamer.com/noticias/videojuegos/fortnite-colaboracion-avengers-doomsday/",
+      "fuente": "TierraGamer",
+      "titulo_original": "Fortnite tendrá su colaboración con Avengers: Doomsday",
+      "titular": "Fortnite celebra Avengers: Doomsday tras Out of Time",
+      "facebook_id": "122099599599573128",
+      "fecha": "2026-12-05 19:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1999,6 +2021,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796494136
+    },
+    "2026-12-05 19:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796499565
     }
   },
   "memes": [
