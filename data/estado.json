@@ -1636,7 +1636,30 @@
       "titulo_original": "El nivel enfermizo de detalle de GTA 6: Rockstar ha hecho 3 animaciones distintas para interactuar con cada objeto",
       "titular": "GTA 6 multiplica por tres las animaciones de cada objeto",
       "facebook_id": "1469416036253963_122099440215573128",
-      "fecha": "2026-12-05 15:07 UTC"
+      "fecha": "2026-12-05 15:07 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796485047
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796485218,
+      "hora_utc": 15,
+      "id": "vandal/noticias/2026339006",
+      "url": "https://vandal.elespanol.com/noticia/2026339006/el-creador-de-playstation-avisa-del-fin-de-las-consolas-por-los-precios-altos-y-la-ia-no-es-una-situacion-sana/",
+      "fuente": "Vandal",
+      "titulo_original": "El creador de PlayStation avisa del fin de las consolas por los precios altos y la IA: 'No es una situación sana'",
+      "titular": "Ken Kutaragi advierte que el alto coste amenaza a las consolas",
+      "facebook_id": "122099462607573128",
+      "fecha": "2026-12-05 15:40 UTC",
+      "instagram_id": "18135242563762695"
     }
   ],
   "comentarios_vistos": [
@@ -1909,6 +1932,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796483321
+    },
+    "2026-12-05 15:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796485249
     }
   },
   "memes": [
