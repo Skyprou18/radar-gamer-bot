@@ -1743,7 +1743,30 @@
       "titulo_original": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
       "titular": "Fortnite Infinite multiplica la victoria en 1º lugar",
       "facebook_id": "1469416036253963_122099619561573128",
-      "fecha": "2026-12-05 20:08 UTC"
+      "fecha": "2026-12-05 20:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796503056
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796503171,
+      "hora_utc": 20,
+      "id": "https://tierragamer.com/?p=765929",
+      "url": "https://tierragamer.com/noticias/videojuegos/warhammer-40000-dawn-of-war-iv-ya-disponible-steam/",
+      "fuente": "TierraGamer",
+      "titulo_original": "Warhammer 40,000: Dawn of War IV ya está disponible en Steam",
+      "titular": "Warhammer 40,000: Dawn of War IV llega a Steam el 3 de diciembre",
+      "facebook_id": "122099640315573128",
+      "fecha": "2026-12-05 20:39 UTC",
+      "instagram_id": "18136520314748618"
     }
   ],
   "comentarios_vistos": [
@@ -2046,6 +2069,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796501371
+    },
+    "2026-12-05 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796503203
     }
   },
   "memes": [
