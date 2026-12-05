@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": null,
@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796476047
+      "medido_ts": 1796488648
     },
     {
       "tema": null,
@@ -1660,6 +1660,22 @@
       "facebook_id": "122099462607573128",
       "fecha": "2026-12-05 15:40 UTC",
       "instagram_id": "18135242563762695"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796488746,
+      "hora_utc": 16,
+      "id": "https://www.eurogamer.es/el-directors-cut-de-sea-of-solitude-llegara-a-ps5-xbox-y-pc-en-primavera-de-2027",
+      "url": "https://www.eurogamer.es/el-directors-cut-de-sea-of-solitude-llegara-a-ps5-xbox-y-pc-en-primavera-de-2027",
+      "fuente": "Eurogamer España",
+      "titulo_original": "El Director's Cut de Sea of Solitude llegará a PS5, Xbox y PC en primavera de 2027",
+      "titular": "Sea of Solitude Director's Cut llega a PS5, Xbox y PC en primavera 2027",
+      "facebook_id": "122099500875573128",
+      "fecha": "2026-12-05 16:39 UTC",
+      "instagram_id": "18149974831588615"
     }
   ],
   "comentarios_vistos": [
@@ -1937,6 +1953,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796485249
+    },
+    "2026-12-05 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796488777
     }
   },
   "memes": [
