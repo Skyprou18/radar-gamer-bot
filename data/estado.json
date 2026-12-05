@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": null,
@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796499459
+      "medido_ts": 1796512049
     },
     {
       "tema": "fortnite",
@@ -1783,6 +1783,21 @@
       "facebook_id": "122099737983573128",
       "fecha": "2026-12-05 22:38 UTC",
       "instagram_id": "18371816638247572"
+    },
+    {
+      "tema": "spider-man",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796512072,
+      "hora_utc": 23,
+      "id": "https://www.hobbyconsolas.com/hobbycine/spider-man-brand-new-day-ha-regresado-los-cines-con-nuevas-escenas-que-debes-ver-antes-vengadores-doomsday_7070198_0.html",
+      "url": "https://www.hobbyconsolas.com/hobbycine/spider-man-brand-new-day-ha-regresado-los-cines-con-nuevas-escenas-que-debes-ver-antes-vengadores-doomsday_7070198_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Spider-Man: Brand New Day ha regresado a los cines con nuevas escenas que debes ver antes de Vengadores: Doomsday",
+      "titular": "Spider-Man: Brand New Day añade escena post‑créditos con Doctor Strange",
+      "facebook_id": "1469416036253963_122099753853573128",
+      "fecha": "2026-12-05 23:07 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2095,6 +2110,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796510361
+    },
+    "2026-12-05 23:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796512126
     }
   },
   "memes": [
