@@ -1622,6 +1622,21 @@
       "facebook_id": "122099389875573128",
       "fecha": "2026-12-05 13:40 UTC",
       "instagram_id": "18011667696006089"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796483275,
+      "hora_utc": 15,
+      "id": "vandal/noticias/2026339010",
+      "url": "https://vandal.elespanol.com/noticia/2026339010/el-nivel-enfermizo-de-detalle-de-gta-6-rockstar-ha-hecho-3-animaciones-distintas-para-interactuar-con-cada-objeto/",
+      "fuente": "Vandal",
+      "titulo_original": "El nivel enfermizo de detalle de GTA 6: Rockstar ha hecho 3 animaciones distintas para interactuar con cada objeto",
+      "titular": "GTA 6 multiplica por tres las animaciones de cada objeto",
+      "facebook_id": "1469416036253963_122099440215573128",
+      "fecha": "2026-12-05 15:07 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1889,6 +1904,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796478042
+    },
+    "2026-12-05 15:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796483321
     }
   },
   "memes": [
