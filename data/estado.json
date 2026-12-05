@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796422493
+      "medido_ts": 1796434649
     },
     {
       "tema": null,
@@ -1498,6 +1498,22 @@
       "facebook_id": "122098969413573128",
       "fecha": "2026-12-04 23:39 UTC",
       "instagram_id": "18065729801800189"
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz · estilo B",
+      "categoria": "geek",
+      "nota_visual": null,
+      "ts": 1796434902,
+      "hora_utc": 1,
+      "id": "https://www.hobbyconsolas.com/videojuegos/marvel-s-iron-man-se-anota-otro-tanto-su-favor-tendra-edicion-fisica-con-disco-no-un-codigo-gta-6_7070044_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/marvel-s-iron-man-se-anota-otro-tanto-su-favor-tendra-edicion-fisica-con-disco-no-un-codigo-gta-6_7070044_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Marvel's Iron Man se anota otro tanto a su favor: tendrá edición física con disco, no un código a lo GTA 6",
+      "titular": "Marvel's Iron Man confirma disco físico y cero micropagos",
+      "facebook_id": "122099018073573128",
+      "fecha": "2026-12-05 01:41 UTC",
+      "instagram_id": "18031821674699916"
     }
   ],
   "comentarios_vistos": [
@@ -1525,7 +1541,12 @@
     "122097350013573128_1796456218102085",
     "122097452817573128_1556169490903839",
     "18035239025919464",
-    "122098693725573128_1880473549757198"
+    "122098693725573128_1880473549757198",
+    "122098957773573128_1747233973783518",
+    "122098981713573128_1154209843870312",
+    "122098963161573128_1310563204602651",
+    "122098904187573128_1564054032228777",
+    "122098879077573128_28650134171326391"
   ],
   "franjas": {
     "2026-12-02 20:37|reel": {
@@ -1722,6 +1743,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796427612
+    },
+    "2026-12-05 01:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796434934
     }
   },
   "memes": [
