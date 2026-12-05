@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796503056
+      "medido_ts": 1796513858
     },
     {
       "tema": null,
@@ -1797,7 +1797,30 @@
       "titulo_original": "Spider-Man: Brand New Day ha regresado a los cines con nuevas escenas que debes ver antes de Vengadores: Doomsday",
       "titular": "Spider-Man: Brand New Day añade escena post‑créditos con Doctor Strange",
       "facebook_id": "1469416036253963_122099753853573128",
-      "fecha": "2026-12-05 23:07 UTC"
+      "fecha": "2026-12-05 23:07 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796513858
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796513917,
+      "hora_utc": 23,
+      "id": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
+      "url": "https://www.polygon.com/gta-6-soundtrack-falls-short-one-major-way/",
+      "fuente": "Polygon",
+      "titulo_original": "GTA 6’s Soundtrack Falls Short in One Major Way",
+      "titular": "GTA 6 deja fuera a los fans de rock moderno",
+      "facebook_id": "122099767977573128",
+      "fecha": "2026-12-05 23:38 UTC",
+      "instagram_id": "18237272830335899"
     }
   ],
   "comentarios_vistos": [
@@ -2115,6 +2138,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796512126
+    },
+    "2026-12-05 23:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796513947
     }
   },
   "memes": [
