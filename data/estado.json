@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": null,
@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796446702
+      "medido_ts": 1796476047
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796441847
+      "medido_ts": 1796476047
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796446702
+      "medido_ts": 1796476047
     },
     {
       "tema": null,
@@ -1590,6 +1590,22 @@
       "facebook_id": "122099110227573128",
       "fecha": "2026-12-05 04:59 UTC",
       "instagram_id": "18124245763962258"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796476162,
+      "hora_utc": 13,
+      "id": "vandal/noticias/2026339007",
+      "url": "https://vandal.elespanol.com/noticia/2026339007/un-nino-escribe-a-gabe-newell-pidiendole-trabajo-en-valve-y-el-jefe-de-steam-le-responde-con-un-video/",
+      "fuente": "Vandal",
+      "titulo_original": "Un niño escribe a Gabe Newell pidiéndole trabajo en Valve y el jefe de Steam le responde con un vídeo",
+      "titular": "Gabe Newell responde en vídeo a niño que le pidió trabajo",
+      "facebook_id": "122099374209573128",
+      "fecha": "2026-12-05 13:09 UTC",
+      "instagram_id": "18457926694121074"
     }
   ],
   "comentarios_vistos": [
@@ -1847,6 +1863,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796443733
+    },
+    "2026-12-05 13:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796476231
     }
   },
   "memes": [
