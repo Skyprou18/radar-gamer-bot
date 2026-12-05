@@ -1729,6 +1729,21 @@
       "titular": "Fortnite celebra Avengers: Doomsday tras Out of Time",
       "facebook_id": "122099599599573128",
       "fecha": "2026-12-05 19:38 UTC"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796501322,
+      "hora_utc": 20,
+      "id": "0cee8a42-8701-4a5f-a4d8-a165887fd53f",
+      "url": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
+      "fuente": "IGN",
+      "titulo_original": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
+      "titular": "Fortnite Infinite multiplica la victoria en 1º lugar",
+      "facebook_id": "1469416036253963_122099619561573128",
+      "fecha": "2026-12-05 20:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2026,6 +2041,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796499565
+    },
+    "2026-12-05 20:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796501371
     }
   },
   "memes": [
