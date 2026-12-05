@@ -456,7 +456,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "kirby",
@@ -479,7 +479,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "fortnite",
@@ -518,7 +518,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "fortnite",
@@ -573,7 +573,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "pokemon",
@@ -612,7 +612,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "streamer",
@@ -635,7 +635,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "ishowspeed",
@@ -658,7 +658,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": null,
@@ -697,7 +697,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": null,
@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": null,
@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796427460
+      "medido_ts": 1796441847
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796425651
+      "medido_ts": 1796441847
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796427460
+      "medido_ts": 1796441847
     },
     {
       "tema": "pokemon",
@@ -1476,12 +1476,12 @@
       "facebook_id": "1469416036253963_122098957773573128",
       "fecha": "2026-12-04 23:08 UTC",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 2,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796427460
+      "puntos": 4,
+      "medido_ts": 1796441847
     },
     {
       "tema": "ea sports fc",
@@ -1528,7 +1528,30 @@
       "titulo_original": "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
       "titular": "Spider‑Man: Beyond the Spider‑Verse anuncia teaser con Miles Prowler",
       "facebook_id": "1469416036253963_122099026671573128",
-      "fecha": "2026-12-05 02:08 UTC"
+      "fecha": "2026-12-05 02:08 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 1,
+        "compartidos": 0
+      },
+      "puntos": 3,
+      "medido_ts": 1796441847
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796442054,
+      "hora_utc": 3,
+      "id": "urn:uuid:2d7e4306-89fe-4a91-a7fa-4eb3e69d66df",
+      "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
+      "fuente": "PlayStation Blog",
+      "titulo_original": "Marvel’s Wolverine December update out today, brings expanded combat options, Permadeath mode, and more",
+      "titular": "Marvel's Wolverine estrena actualización con modo permadeath",
+      "facebook_id": "122099064621573128",
+      "fecha": "2026-12-05 03:40 UTC",
+      "instagram_id": "18116017496625416"
     }
   ],
   "comentarios_vistos": [
@@ -1561,7 +1584,15 @@
     "122098981713573128_1154209843870312",
     "122098963161573128_1310563204602651",
     "122098904187573128_1564054032228777",
-    "122098879077573128_28650134171326391"
+    "122098879077573128_28650134171326391",
+    "122098920231573128_1794176382321938",
+    "122099018073573128_1516839756994925",
+    "122099026671573128_2318433368731059",
+    "122099047665573128_1443854511128689",
+    "122099041935573128_1627256328721195",
+    "122099018835573128_1879053583521452",
+    "122099012211573128_1827204655198332",
+    "122098989885573128_1699707261496638"
   ],
   "franjas": {
     "2026-12-02 20:37|reel": {
@@ -1768,6 +1799,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796436558
+    },
+    "2026-12-05 03:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796442085
     }
   },
   "memes": [
