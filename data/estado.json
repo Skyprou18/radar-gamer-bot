@@ -1514,6 +1514,21 @@
       "facebook_id": "122099018073573128",
       "fecha": "2026-12-05 01:41 UTC",
       "instagram_id": "18031821674699916"
+    },
+    {
+      "tema": "spider-man",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796436496,
+      "hora_utc": 2,
+      "id": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/",
+      "url": "https://www.polygon.com/spider-man-beyond-the-spider-verse-teaser-poster-official-synopsis/",
+      "fuente": "Polygon",
+      "titulo_original": "Spider-Man: Beyond the Spider-Verse Officially Reveals New Teaser and Story Details",
+      "titular": "Spider‑Man: Beyond the Spider‑Verse anuncia teaser con Miles Prowler",
+      "facebook_id": "1469416036253963_122099026671573128",
+      "fecha": "2026-12-05 02:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -1748,6 +1763,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796434934
+    },
+    "2026-12-05 02:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796436558
     }
   },
   "memes": [
