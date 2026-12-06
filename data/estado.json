@@ -1999,6 +1999,21 @@
       "facebook_id": "122100513939573128",
       "fecha": "2026-12-06 17:48 UTC",
       "instagram_id": "18087927839336477"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796580476,
+      "hora_utc": 18,
+      "id": "https://www.dexerto.com/fortnite/fortnite-players-already-unlocked-thors-hammer-for-everyone-by-winning-22-straight-games-3434311/",
+      "url": "https://www.dexerto.com/fortnite/fortnite-players-already-unlocked-thors-hammer-for-everyone-by-winning-22-straight-games-3434311/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Fortnite players already unlocked Thor’s hammer for everyone by winning 22 straight games",
+      "titular": "Fortnite desbloquea Mjolnir tras 22 victorias seguidas",
+      "facebook_id": "1469416036253963_122100522909573128",
+      "fecha": "2026-12-06 18:07 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2371,6 +2386,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796579354
+    },
+    "2026-12-06 18:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796580525
     }
   },
   "memes": [
