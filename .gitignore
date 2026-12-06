@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+data/ultima_*
+data/capa_reel.png
+data/reel_portada.jpg
+# El repo es PÚBLICO: tu voz, tu cara y tus capturas nunca se suben a GitHub.
+# Guárdalas en tu PC o en Google Drive (carpeta privada).
+assets/identity/**
+!assets/identity/**/
+!assets/identity/**/.gitkeep
+!assets/identity/LEEME.md
+data/screenshots/**
+!data/screenshots/.gitkeep
+# Vídeos que metas a mano en las carpetas por juego: van a Google Drive, no al repo (pesan mucho)
+assets/reels_para_facebook/**/*.mp4
+assets/reels_para_facebook/**/*.mov
+assets/reels_para_facebook/**/*.webm
