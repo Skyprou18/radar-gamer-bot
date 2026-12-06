@@ -1875,6 +1875,22 @@
       "facebook_id": "122099896917573128",
       "fecha": "2026-12-06 03:39 UTC",
       "instagram_id": "18158017015530245"
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": 7,
+      "ts": 1796530112,
+      "hora_utc": 4,
+      "id": "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
+      "url": "https://www.dexerto.com/gta/carly-rae-jepsen-plays-gta-6-after-game-sends-her-2015-song-back-up-the-charts-3434229/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Carly Rae Jepsen plays GTA 6 after game sends her 2015 song back up the charts",
+      "titular": "Carly Rae Jepsen sube su canción 288% tras GTA 6",
+      "facebook_id": "122099915259573128",
+      "fecha": "2026-12-06 04:08 UTC",
+      "instagram_id": "17981730438157775"
     }
   ],
   "comentarios_vistos": [
@@ -2212,6 +2228,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796528379
+    },
+    "2026-12-06 04:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796530175
     }
   },
   "memes": [
