@@ -6,22 +6,21 @@
 - **Instagram @r4dargamer:** 8 · +8 en la semana
 
 ## 📊 Facebook esta semana
-- Personas alcanzadas: **4.289**
-- Visualizaciones del contenido: **7.106**
+- Personas alcanzadas: **4.295**
+- Visualizaciones del contenido: **7.136**
 - Interacciones: **199**
-- Reels publicados: **87** · vistas de esos Reels: **4.142** · media por Reel: **47**
+- Reels publicados: **87** · vistas de esos Reels: **4.147** · media por Reel: **47**
 - Compartidos de Reels: **0** (la señal que más valora Facebook)
 - Segundos que se ve cada Reel de media: **3.8 s** de unos 20 s (retención: cuanto más cerca del final, más lo reparte Facebook)
 
 ## 🎯 Metas de Meta para monetizar (creadores parecidos que ya cobran)
 - Reproducción media de los reels: **3.8 s** de **15,2 s** ⏳
-- Visualizaciones: **7.106** esta semana → unas **28.424** al mes de **2.900** ✅
+- Visualizaciones: **7.136** esta semana → unas **28.544** al mes de **2.900** ✅
 
 ## 📸 Instagram esta semana
-- Cuentas alcanzadas: **—** · visualizaciones: **—**
-- Visitas al perfil: **—** · interacciones: **—**
+- Cuentas alcanzadas: **8.120** · visualizaciones: **10.692**
+- Visitas al perfil: **18** · interacciones: **218**
 - Publicaciones de la semana: **60**
-- ⚠️ Las estadísticas de Instagram necesitan el permiso **instagram_manage_insights** en el token de la página (FB_PAGE_TOKEN). Sin él solo se ven seguidores y publicaciones.
 
 ## 🏆 Mejores Reels de Facebook (por vistas)
 
@@ -38,6 +37,16 @@
 
 ## 💡 Candidato para promocionar
 [Nintendo usará Tarjetas llave en futuros juegos, según rumor](https://www.facebook.com/reel/4844598915866889/) tuvo 271 vistas, más del doble de la media (47). Si se quiere probar publicidad, es el que ya demostró que gusta.
+
+## 🏆 Mejores de Instagram
+
+| Vistas | Alcance | 🔁 | 💾 | Tipo | Publicación |
+|---:|---:|---:|---:|---|---|
+| 156 | 137 | 0 | 0 | reel | [🎮 El legendario streamer se despide de los streams diarios y se centra en la fam](https://www.instagram.com/reel/Dgm_GX4ox2p/) |
+| 143 | 117 | 0 | 0 | reel | [🎮 Diseños filtrados muestran a Pikachu y Sylveon con forma humana y al padre de ](https://www.instagram.com/reel/DgnYtFxyber/) |
+| 142 | 116 | 0 | 0 | reel | [🎮 El juego que nos hizo revivir a los Rangers se despide este mes](https://www.instagram.com/reel/DglXvjzP3bL/) |
+| 141 | 118 | 0 | 0 | reel | [🎮 Tyler Blevins confirma que sus transmisiones serán solo para ocasiones muy esp](https://www.instagram.com/reel/DgnEL1iqF0d/) |
+| 138 | 114 | 0 | 0 | reel | [🎮 Si fallas el bonus en el prólogo, Lucia termina en una ambulancia en vez de la](https://www.instagram.com/reel/DglywdaB7Le/) |
 
 ## 🎯 Camino a la invitación de monetización
 Meta no publica cifras: invita a las páginas con **crecimiento constante**, **vistas en Reels que suben semana a semana**, contenido con aporte propio y la cuenta sin avisos. Lo que hay que vigilar aquí:
