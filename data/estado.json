@@ -2037,6 +2037,21 @@
       "facebook_id": "122100577947573128",
       "fecha": "2026-12-06 19:39 UTC",
       "instagram_id": "18042418301650644"
+    },
+    {
+      "tema": "mrbeast",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "ts": 1796587693,
+      "hora_utc": 20,
+      "id": "https://www.dexerto.com/uncategorized/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/",
+      "url": "https://www.dexerto.com/uncategorized/mrbeast-contestant-falls-43-seconds-short-of-166k-in-100-hour-gta-6-challenge-3434354/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "MrBeast contestant falls 43 seconds short of $166K in 100 hour GTA 6 challenge",
+      "titular": "Darius pierde 43 s de los 166.000 $ en reto de 100 h de GTA 6",
+      "facebook_id": "1469416036253963_122100587835573128",
+      "fecha": "2026-12-06 20:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2419,6 +2434,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796586039
+    },
+    "2026-12-06 20:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796587749
     }
   },
   "memes": [
