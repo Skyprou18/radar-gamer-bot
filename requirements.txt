@@ -5,3 +5,4 @@ pyyaml>=6.0.2
 pillow>=11.0.0
 imageio-ffmpeg>=0.5.1
 edge-tts>=7.0.0
+google-auth>=2.0   # opcional: carpetas por juego en Google Drive (bot/carpetas.py)
