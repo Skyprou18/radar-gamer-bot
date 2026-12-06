@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796575046
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796571449
+      "medido_ts": 1796585849
     },
     {
       "tema": null,
@@ -2013,7 +2013,30 @@
       "titulo_original": "Fortnite players already unlocked Thor’s hammer for everyone by winning 22 straight games",
       "titular": "Fortnite desbloquea Mjolnir tras 22 victorias seguidas",
       "facebook_id": "1469416036253963_122100522909573128",
-      "fecha": "2026-12-06 18:07 UTC"
+      "fecha": "2026-12-06 18:07 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796585849
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796585997,
+      "hora_utc": 19,
+      "id": "steam:2272360:2026-12-06",
+      "url": "https://store.steampowered.com/app/2272360/",
+      "fuente": "Steam",
+      "titulo_original": "Warhammer 40,000: Dawn of War IV",
+      "titular": "Warhammer 40,000: Dawn of War IV lo más vendido",
+      "facebook_id": "122100577947573128",
+      "fecha": "2026-12-06 19:39 UTC",
+      "instagram_id": "18042418301650644"
     }
   ],
   "comentarios_vistos": [
@@ -2391,6 +2414,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796580525
+    },
+    "2026-12-06 19:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796586039
     }
   },
   "memes": [
@@ -2694,6 +2722,11 @@
       "tipo": "steam",
       "id": "3357650",
       "ts": 1796571849
+    },
+    {
+      "tipo": "steam",
+      "id": "2272360",
+      "ts": 1796586039
     }
   ]
 }
