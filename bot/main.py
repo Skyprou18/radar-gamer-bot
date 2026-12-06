@@ -55,6 +55,13 @@ def _ficha_steam(config: dict, juego: str, noticia=None):
     if noticia is not None and es_cine_o_serie(noticia):
         print("[info] Noticia de cine/series: no se busca tráiler en Steam (sería de otro producto).")
         return None
+    streamers = {" ".join(str(s).lower().split()) for s in config.get("streamers_masivos", [])}
+    if " ".join(juego.lower().split()) in streamers:
+        # "Ninja" (el streamer) encontró en Steam el tráiler de Ninja Gaiden 4 (06/12/2026): con un streamer
+        # nunca se busca tráiler de juego; se usa un clip suyo de Twitch o, si no hay, las fotos.
+        print(f"[info] '{juego}' es un streamer: no se busca tráiler de juego.")
+        from . import reel_respaldo
+        return reel_respaldo.clip_de_streamer(juego)
     if " ".join(juego.lower().replace("’", "'").split()) in _NO_SON_JUEGOS:
         # "Rockstar" encontró en Steam "Santa Rockstar" (un juego musical de Papá Noel) para una noticia
         # de Dan Houser: el nombre de una compañía o plataforma nunca da el tráiler correcto
