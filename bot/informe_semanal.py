@@ -111,7 +111,7 @@ def _facebook(desde: int, hasta: int, titulares: dict) -> dict:
         url = r.get("permalink_url", "")
         if url.startswith("/"):
             url = "https://www.facebook.com" + url
-        return {"titulo": titulo[:80], "url": url, **m}
+        return {"titulo": titulo[:80], "url": url, "clave": clave, "vid": vid, **m}
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         res["reels"] = list(pool.map(medir, recientes))
@@ -186,11 +186,13 @@ def generar() -> str:
     hasta = int(time.time())
     desde = hasta - DIAS * 86400
     estado = state.cargar()
-    titulares = {}
+    titulares, ganchos = {}, {}
     for p in estado.get("publicadas", []):
         fid = str(p.get("facebook_id") or "")
         if fid and not fid.startswith("historia:"):
             titulares[fid.split("_")[-1]] = p.get("titular", "")
+            if p.get("gancho_tipo"):
+                ganchos[fid.split("_")[-1]] = p["gancho_tipo"]
 
     fb = _facebook(desde, hasta, titulares)
     ig = _instagram(desde, hasta)
@@ -243,6 +245,23 @@ def generar() -> str:
             L.append("- ⚠️ Las estadísticas de Instagram necesitan el permiso **instagram_manage_insights** en el "
                      "token de la página (FB_PAGE_TOKEN). Sin él solo se ven seguidores y publicaciones.")
         L.append("")
+
+    # Prueba de los 3 ganchos (desde el 06/12/2026): qué tipo de primera frase retiene más
+    por_gancho: dict[str, list] = {}
+    for r in reels:
+        tipo = ganchos.get(r.get("clave")) or ganchos.get(r.get("vid"))
+        if tipo:
+            por_gancho.setdefault(tipo, []).append(r)
+    if por_gancho:
+        L += ["## 🪝 Prueba de ganchos (primeros 3 segundos)", "",
+              "| Gancho | Reels | Seg. vistos (media) | Vistas (media) | 🔁 |", "|---|---:|---:|---:|---:|"]
+        for tipo, rs in sorted(por_gancho.items()):
+            sg = [x["segundos_medios"] for x in rs if x.get("segundos_medios")]
+            vs = [x["vistas"] or 0 for x in rs]
+            L.append(f"| {tipo} | {len(rs)} | {sum(sg) / len(sg):.1f} s | {_n(sum(vs) // len(vs))} | "
+                     f"{_n(sum(x.get('compartidos') or 0 for x in rs))} |" if sg else
+                     f"| {tipo} | {len(rs)} | — | {_n(sum(vs) // len(vs))} | {_n(sum(x.get('compartidos') or 0 for x in rs))} |")
+        L += ["", "Con 5 reels o más de cada tipo ya se puede elegir el ganador (el de más segundos vistos) y usarlo siempre.", ""]
 
     if reels:
         L += ["## 🏆 Mejores Reels de Facebook (por vistas)", "",
