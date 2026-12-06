@@ -267,6 +267,12 @@ def juego_del_momento(config: dict, estado: dict, prueba: bool) -> bool:
         print(f"[aviso] Respaldo: Steam no responde ({exc}).")
         return False
     usados = _usados(estado, "steam", dias=10)
+    # Tampoco un juego del que ya habló la página en las últimas 48 h (el 06/12/2026 salió Warhammer 40,000:
+    # Dawn of War IV como "lo más vendido" un día después de su reel de lanzamiento)
+    from .video import _tokens
+    hace = time.time() - 2 * 86400
+    recientes = [_tokens(f"{p.get('titulo_original', '')} {p.get('titular', '')}")
+                 for p in estado.get("publicadas", []) if (p.get("ts") or 0) >= hace]
     for appid, motivo in candidatos:
         if str(appid) in usados:
             continue
@@ -277,6 +283,10 @@ def juego_del_momento(config: dict, estado: dict, prueba: bool) -> bool:
             continue
         descriptores = set((ficha.get("content_descriptors") or {}).get("ids") or [])
         if ficha.get("type") != "game" or descriptores & SIN_CONTENIDO_ADULTO:
+            continue
+        nombre = {t for t in _tokens(ficha.get("name") or "") if not t.isdigit()}
+        if nombre and any(nombre <= r or len(nombre & r) >= 3 for r in recientes):
+            print(f"[info] Respaldo: '{ficha.get('name')}' ya salió en las últimas 48 h; se busca otro.")
             continue
         peliculas = sorted(ficha.get("movies") or [], key=lambda m: ("trailer" not in m.get("name", "").lower()))
         trailer = next((m.get("hls_h264") or (m.get("mp4") or {}).get("max") for m in peliculas
