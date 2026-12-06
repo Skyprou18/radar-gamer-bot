@@ -550,11 +550,18 @@ def _franjas(url: str, desde: float) -> str | None:
     return None
 
 
+# REGLA DE ORO del usuario (06/12/2026): el vídeo se ve ENTERO y panorámico, nunca ampliado ni con los
+# lados recortados. Igual que las fotos: a todo lo ancho, entre el titular y los subtítulos, sobre el
+# mismo vídeo difuminado. (Solo se quitan las franjas negras de cine, que no son imagen.)
+_ALTO_MAX_VIDEO = Y_SUBTITULOS - 90 - Y_TRAILER
+_ENCAJE_VIDEO = f"scale=w={W}:h={_ALTO_MAX_VIDEO}:force_original_aspect_ratio=decrease"
+_OVERLAY_VIDEO = f"overlay=x=(main_w-overlay_w)/2:y={Y_FOTO_CENTRO}-overlay_h/2"
+
+
 def _plano_trailer(url: str, duracion: float, carpeta: Path, seg: float = SEG_TRAILER) -> tuple[Path, list[float]]:
-    """Tráiler oficial a casi PANTALLA COMPLETA (desde debajo del titular hasta abajo, recortando los
-    lados), sin franjas negras de cine y montado con CORTES RÁPIDOS entre varios momentos del tráiler.
+    """Tráiler oficial ENTERO y a todo lo ancho (sin zoom ni recortar los lados) sobre el mismo tráiler
+    difuminado, sin franjas negras de cine y montado con CORTES RÁPIDOS entre varios momentos.
     Devuelve el vídeo y los segundos de cada corte (para el "whoosh")."""
-    alto = H - Y_TRAILER
     url = mejor_variante(url)
     try:
         dur = _duracion_video(url)
@@ -579,9 +586,8 @@ def _plano_trailer(url: str, duracion: float, carpeta: Path, seg: float = SEG_TR
                        f"setsar=1,split[a{i}][b{i}];"
                        f"[a{i}]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=8:2,"
                        f"scale={W}:{H},eq=brightness=-0.28[f{i}];"
-                       f"[b{i}]scale={W}:{alto}:force_original_aspect_ratio=increase,crop={W}:{alto},"
-                       f"eq=saturation=1.12[v{i}];"
-                       f"[f{i}][v{i}]overlay=0:{Y_TRAILER},setsar=1[p{i}]")
+                       f"[b{i}]{_ENCAJE_VIDEO},eq=saturation=1.12[v{i}];"
+                       f"[f{i}][v{i}]{_OVERLAY_VIDEO},setsar=1[p{i}]")
     union = "".join(f"[p{i}]" for i in range(len(inicios)))
     filtros.append(f"{union}concat=n={len(inicios)}:v=1:a=0,"
                    f"tpad=stop_mode=clone:stop_duration={duracion:.2f},format=yuv420p[v]")
