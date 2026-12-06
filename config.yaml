@@ -29,6 +29,9 @@ publicacion:
   reels: true
   # Repetir cada post, Reel e historia en Instagram (@r4dargamer, vinculado a la página)
   instagram: true
+  # Qué se sube al FEED de Instagram (las historias van siempre). Consejo del 06/12/2026: la imagen sola
+  # tenía 0 vistas allí; solo reels y carruseles. Añade "imagen" para volver a subirlas.
+  instagram_formatos: ["reel", "carrusel"]
   # Duración máxima del tráiler dentro del Reel (segundos)
   segundos_trailer: 30
   # Solo se consideran noticias publicadas en las últimas N horas
