@@ -11,7 +11,7 @@ on:
         type: string
         required: true
       instagram_id:
-        description: "Id de Instagram (opcional)"
+        description: "Id o ENLACE de Instagram (opcional; con '-' en Facebook se borra solo en Instagram)"
         type: string
         default: ""
 
