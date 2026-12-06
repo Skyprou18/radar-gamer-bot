@@ -62,3 +62,17 @@ Una pieza cada hora de 8:37 a 22:37 (hora de México), alternando Reel y post; R
 - Los crons de `.github/workflows/publicar.yml` y las alarmas de cron-job.org tendrían que coincidir.
 
 Se revisa con `/reporte` dentro de 7 días, cuando haya un informe semanal nuevo.
+
+## 5. Añadido: el día de hoy (06/12/2026, informe lanzado a las 15:2x México)
+Comparando el informe de hoy (ventana 29/11→06/12) con el de ayer (28/11→05/12):
+- **Seguidores:** Facebook 18 → **23** (+5 en un día, el mejor día hasta ahora); Instagram 6 → **8**.
+- **Alcance:** 2.892 → **4.289** personas; visualizaciones 4.903 → **7.106**.
+- **Reels:** 54 → 87 en la ventana, pero la **media por Reel no sube (48 → 47)** y la **retención baja
+  (4,3 s → 3,8 s)**. Compartidos: siguen en **0**. Ningún Reel de hoy entra en el top 8.
+- **Posts con imagen de hoy (7:08, 9:08, 12:07, 14:08): 0 reacciones, 0 comentarios y 0 compartidos.**
+- Hoy hubo piezas a solo **33-35 min** unas de otras (7:08 post → 7:41 reel; 9:08 → 9:43): justo lo que
+  la separación ≥45 min quiere evitar.
+
+**Conclusión:** hoy confirma la propuesta. Más volumen trae más alcance total y seguidores, pero cada Reel
+rinde igual o peor, y la retención cae. El cuello de botella sigue siendo el gancho de los primeros 3 s,
+no la cantidad. **Horario nuevo aplicado el 06/12/2026** (8 reels + 6 posts + 5 memes).
