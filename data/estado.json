@@ -1943,7 +1943,30 @@
       "titulo_original": "Filtrado Project FLX, el nuevo juego de Riot Games, aunque esta vez el estudio cambia MOBA por fútbol",
       "titular": "Riot Games filtra Project FLX, su nuevo fútbol 3v3 estilo Rocket League",
       "facebook_id": "1469416036253963_122100388443573128",
-      "fecha": "2026-12-06 15:08 UTC"
+      "fecha": "2026-12-06 15:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796571449
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796571815,
+      "hora_utc": 15,
+      "id": "steam:3357650:2026-12-06",
+      "url": "https://store.steampowered.com/app/3357650/",
+      "fuente": "Steam",
+      "titulo_original": "PRAGMATA",
+      "titular": "PRAGMATA -34% en Steam",
+      "facebook_id": "122100411951573128",
+      "fecha": "2026-12-06 15:43 UTC",
+      "instagram_id": "18117071998872870"
     }
   ],
   "comentarios_vistos": [
@@ -2301,6 +2324,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796569733
+    },
+    "2026-12-06 15:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796571849
     }
   },
   "memes": [
@@ -2590,6 +2618,11 @@
       "tipo": "steam",
       "id": "3768760",
       "ts": 1796528379
+    },
+    {
+      "tipo": "steam",
+      "id": "3357650",
+      "ts": 1796571849
     }
   ]
 }
