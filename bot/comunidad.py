@@ -234,7 +234,7 @@ def atender(config: dict, estado: dict, prueba: bool = False) -> int:
         try:
             del_bot = {str(p.get("facebook_id") or "").split("_")[-1] for p in estado["publicadas"]}
             feed = _get(f"{page_id}/posts", {"fields": "id,message,created_time", "since": int(desde),
-                                               "limit": 25, "access_token": token}).get("data", [])
+                                               "limit": 100, "access_token": token}).get("data", [])
             for f in feed:
                 if f["id"].split("_")[-1] not in del_bot:
                     texto = " ".join((f.get("message") or "").split())
