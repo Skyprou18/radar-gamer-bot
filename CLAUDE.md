@@ -20,3 +20,16 @@ Bot en Python que publica noticias de videojuegos en una página de Facebook, en
 - Secretos (nunca en el repo): `GROQ_API_KEY`, `FB_PAGE_ID`, `FB_PAGE_TOKEN`.
 - Repo del usuario: github.com/Skyprou18/gaming-news-bot (privado). La subida web ignora carpetas con punto: `.github/` hay que crearlo con "new file".
 - El usuario habla español y no es programador: explicaciones paso a paso y en español.
+
+## Sistema de contenido (06-dic-2026) — leer solo lo que haga falta
+- Ahorro de tokens: tareas rutinarias = scripts deterministas (Python/Actions), sin IA. Leer `estado.json` con scripts que agreguen, nunca entero. Subagentes solo para búsquedas amplias. Skills del repo: `ub-mode` (cambios pequeños, idempotentes, verificables), `consejo` (decisiones con 5 miradas; barata por defecto).
+- Comandos: `/reporte`, `/guion-reel`, `/pico-flash`, `/revisar-duplicados` (en `.claude/commands/`).
+- Semáforo IA: 🟢 copy/hashtags/imágenes rotadas/clips del usuario · 🟡 voz clonada o YouTube · 🔴 avatar con rostro (solo piezas estrella). Elegir siempre el más barato que funcione.
+- Vídeo antes que imagen fija. Fuente de vídeo: clip del usuario en Drive `Reels para Facebook/<Juego>/<Saga>` → `<Juego> General` → otra saga → tráiler oficial → gameplay de entregas anteriores → material temático → IA último recurso.
+- Carpetas vacías por juego/saga: `bot/carpetas.py` (en cada ejecución; local `assets/reels_para_facebook/<juego>/<juego>_general` y en Drive si hay `GDRIVE_SA_JSON` + `GDRIVE_CARPETA_REELS`). NUNCA buscar/descargar vídeos para ellas.
+- Anti-repetición: las fotos de reels de las últimas 24 h van al final de la cola (`estado.json → huellas_imagenes`). Reel duplicado = igual o ≥90 % parecido; solo se repite pasadas 24 h.
+- Hashtags: FB 5-8 específicos + fijos; Instagram máximo 5 (límite de Meta dic-2025, lo recorta `instagram._texto`).
+- Cada guion de Reel: 3 hooks para los 3 primeros segundos (pregunta / dato fuerte / corte visual) y aporte propio (Meta penaliza contenido no original desde 2025).
+- Horarios: análisis en `data/research/horarios_2026-12.md` (recomienda NO 24 h; concentrar 13-23 h México; separación ≥45 min entre piezas, ≥90 min entre Reels). Cambios de horario = decisión del usuario.
+- Identidad IA (voz/cara) y capturas: nunca al repo público (`.gitignore`); van en local o Drive privado.
+- Borrado solo en Instagram: botón "Borrar publicación" con Facebook = `-` y el id de Instagram.
