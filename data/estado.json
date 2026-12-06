@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796578661
+      "medido_ts": 1796596255
     },
     {
       "tema": "ninja",
@@ -2075,6 +2075,21 @@
       "facebook_id": "122100613407573128",
       "fecha": "2026-12-06 20:41 UTC",
       "instagram_id": "18110859899528192"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796596300,
+      "hora_utc": 22,
+      "id": "https://www.dexerto.com/entertainment/japanese-ski-resort-gives-free-entry-to-anyone-dressed-in-full-body-cosplay-3434371/",
+      "url": "https://www.dexerto.com/entertainment/japanese-ski-resort-gives-free-entry-to-anyone-dressed-in-full-body-cosplay-3434371/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Japanese ski resort gives free entry to anyone dressed in full-body cosplay",
+      "titular": "Rokkosan Snow Park ofrece entrada gratis a cosplay completos el 5 de diciembre",
+      "facebook_id": "1469416036253963_122100672897573128",
+      "fecha": "2026-12-06 22:31 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2467,6 +2482,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796589738
+    },
+    "2026-12-06 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796596353
     }
   },
   "memes": [
