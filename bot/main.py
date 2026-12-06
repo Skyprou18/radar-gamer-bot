@@ -342,22 +342,33 @@ def _preparar(config: dict, estado: dict, prueba: bool, tendencias: list, ganado
     _CACHE.update(tendencias=tendencias, ganadores=ganadores, pista=config.get("_aprendizaje", ""))
 
 
+_VACIAS = {"the", "of", "and", "for", "with", "una", "uno", "los", "las", "del", "con", "para", "por",
+            "que", "sus", "les", "des", "and"}
+
+
 def _por_tema(noticias: list, claves: list[str]) -> list:
     """Noticias del tema pedido, tolerando faltas ("Fornite" = Fortnite) y palabras que no salen en el
     titular ("sábado"): basta con que aparezcan al menos 2 de cada 3 palabras. Las mejores primero."""
     import difflib
+    import re as _re
+
+    # "Beyond the spider-verse" (04/12/2026) aceptó una noticia de Kirby: "beyond" + "the" (que además
+    # se encontraba DENTRO de otras palabras) daban 2 de 3. Fuera las palabras vacías y solo palabras enteras.
+    claves = [c for c in claves if c not in _VACIAS] or claves
 
     def esta(clave: str, palabras: set[str], texto: str) -> bool:
-        if clave in texto:
+        if _re.search(rf"(?<![a-z0-9]){_re.escape(clave)}(?![a-z0-9])", texto):
             return True
         return len(clave) >= 4 and bool(difflib.get_close_matches(clave, palabras, n=1, cutoff=0.8))
 
+    # 1-2 palabras clave: tienen que salir todas; 3 o más: al menos 2 de cada 3
+    minimo = 1 if len(claves) <= 2 else 0.6
     puntuadas = []
     for n in noticias:
         texto = _normalizar(f"{n.titulo} {n.resumen}")
         palabras = set(texto.split())
         nota = sum(esta(c, palabras, texto) for c in claves) / len(claves)
-        if nota >= (1 if len(claves) == 1 else 0.6):
+        if nota >= minimo:
             puntuadas.append((nota, n))
     puntuadas.sort(key=lambda x: x[0], reverse=True)
     return [n for _, n in puntuadas]
@@ -379,7 +390,8 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
     # Botón "Tema exacto": solo noticias de ese tema (aunque ya se haya hablado de él hace poco)
     tema = os.environ.get("TEMA", "").strip()
     if tema:
-        claves = [p for p in _normalizar(tema).split() if len(p) > 2 or p.isdigit()] or [_normalizar(tema)]
+        claves = [p for p in _normalizar(tema).split()
+                  if (len(p) > 2 or p.isdigit()) and p not in _VACIAS] or [_normalizar(tema)]
         todas = sources.obtener_noticias(config)
         del_tema = _por_tema(todas, claves)
         nuevas = [n for n in del_tema if n.id not in vistos and n.url not in vistos]
@@ -448,9 +460,11 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
         recientes = []  # tema elegido por el usuario: puede repetir algo ya publicado (p. ej. para sustituirlo)
     solo_con_foto = config["publicacion"].get("solo_con_foto", True)
 
-    # Palabras clave de lo publicado en las últimas ~12 publicaciones, para no repetir tema
+    # Palabras clave de lo publicado en las últimas 24 h (y como mínimo las 12 últimas), para no repetir tema
+    hace_24h = time.time() - 86400
     temas_recientes = [video._tokens(f"{p.get('titulo_original', '')} {p.get('titular', '')}")
-                       for p in estado["publicadas"][-12:]]
+                       for i, p in enumerate(estado["publicadas"])
+                       if i >= len(estado["publicadas"]) - 12 or (p.get("ts") or 0) >= hace_24h]
 
     def repetido(p: dict) -> bool:
         claves = {t for t in video._tokens(f"{p['noticia'].titulo} {p['titular']}") if not t.isdigit()}
@@ -817,9 +831,13 @@ def publicar_en_instagram(config: dict, post: dict, reel, archivo, historia_img,
             elif galeria:
                 ig_post = instagram.publicar_carrusel([archivo] + galeria, post['mensaje'])
                 print(f"[ok] Carrusel en Instagram: {ig_post}")
-            else:
+            elif "imagen" in config["publicacion"].get("instagram_formatos", ["reel", "carrusel", "imagen"]):
                 ig_post = instagram.publicar_foto(archivo, post['mensaje'])
                 print(f"[ok] Post publicado en Instagram: {ig_post}")
+            else:
+                # Consejo del 06/12/2026: en Instagram la imagen sola tenía 0 vistas y ensucia el perfil.
+                # Solo reels y carruseles (la historia sí se sube).
+                print("[info] Instagram: la imagen sola no se sube (solo reels y carruseles); va la historia.")
         except Exception as exc:
             print(f"[aviso] No se pudo publicar en Instagram ({exc}).")
     if historia_img or historia_mp4:
