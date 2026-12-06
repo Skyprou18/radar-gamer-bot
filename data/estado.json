@@ -1837,6 +1837,21 @@
       "facebook_id": "122099829003573128",
       "fecha": "2026-12-06 01:40 UTC",
       "instagram_id": "18080927768727186"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "ts": 1796522918,
+      "hora_utc": 2,
+      "id": "1981729",
+      "url": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+      "fuente": "GameSpot",
+      "titulo_original": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+      "titular": "FILTRADO: Leonida Man, el peor personaje de GTA 6",
+      "facebook_id": "1469416036253963_122099841957573128",
+      "fecha": "2026-12-06 02:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2164,6 +2179,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796521291
+    },
+    "2026-12-06 02:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796522970
     }
   },
   "memes": [
