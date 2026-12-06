@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796562449
+      "medido_ts": 1796575046
     },
     {
       "tema": null,
@@ -1967,6 +1967,22 @@
       "facebook_id": "122100411951573128",
       "fecha": "2026-12-06 15:43 UTC",
       "instagram_id": "18117071998872870"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796575282,
+      "hora_utc": 16,
+      "id": "https://tierragamer.com/?p=766273",
+      "url": "https://tierragamer.com/noticias/videojuegos/fortnite-infinite-anunciado-por-epic-games/",
+      "fuente": "TierraGamer",
+      "titulo_original": "Fortnite Infinite anunciado por Epic Games",
+      "titular": "Fortnite Infinite permite iniciar un Run tras ganar una partida",
+      "facebook_id": "122100454203573128",
+      "fecha": "2026-12-06 16:41 UTC",
+      "instagram_id": "18185856166412420"
     }
   ],
   "comentarios_vistos": [
@@ -2329,6 +2345,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796571849
+    },
+    "2026-12-06 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796575311
     }
   },
   "memes": [
