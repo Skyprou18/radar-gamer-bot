@@ -107,6 +107,8 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           XAI_API_KEY: ${{ secrets.XAI_API_KEY }}                    # Grok (xAI)
           CERCANOS: ${{ secrets.CERCANOS }}   # nombres de personas cercanas (no van en el código público)
+          GDRIVE_SA_JSON: ${{ secrets.GDRIVE_SA_JSON }}              # opcional: cuenta de servicio de Google
+          GDRIVE_CARPETA_REELS: ${{ secrets.GDRIVE_CARPETA_REELS }}  # id de la carpeta "Reels para Facebook"
         run: python -m bot.main
 
       - name: Guardar la imagen para verla (Artifacts)
