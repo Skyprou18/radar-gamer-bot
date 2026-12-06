@@ -325,6 +325,13 @@ def _preparar(config: dict, estado: dict, prueba: bool, tendencias: list, ganado
         comunidad.atender(config, estado, prueba=prueba)
     except Exception as exc:
         print(f"[aviso] El community manager falló ({exc}); se sigue publicando igual.")
+    # Carpetas vacías por juego/saga (local y Google Drive) para que el usuario meta sus vídeos a mano.
+    # Sin IA y sin descargar nada; si falla, no afecta a la publicación.
+    try:
+        from . import carpetas
+        carpetas.sincronizar(config, estado)
+    except Exception as exc:
+        print(f"[aviso] Carpetas por juego: {str(exc)[:120]}")
     _CACHE.update(tendencias=tendencias, ganadores=ganadores, pista=config.get("_aprendizaje", ""))
 
 
