@@ -784,7 +784,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "twitch",
@@ -822,7 +822,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "gta",
@@ -860,7 +860,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": null,
@@ -898,7 +898,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "call of duty",
@@ -968,7 +968,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "the witcher",
@@ -1006,7 +1006,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": null,
@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796512049
+      "medido_ts": 1796528248
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796513858
+      "medido_ts": 1796528248
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796513858
+      "medido_ts": 1796528248
     },
     {
       "tema": "gta",
@@ -1851,7 +1851,30 @@
       "titulo_original": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
       "titular": "FILTRADO: Leonida Man, el peor personaje de GTA 6",
       "facebook_id": "1469416036253963_122099841957573128",
-      "fecha": "2026-12-06 02:08 UTC"
+      "fecha": "2026-12-06 02:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796528248
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796528347,
+      "hora_utc": 3,
+      "id": "steam:3768760:2026-12-06",
+      "url": "https://store.steampowered.com/app/3768760/",
+      "fuente": "Steam",
+      "titulo_original": "007 First Light",
+      "titular": "007 First Light a mitad de precio",
+      "facebook_id": "122099896917573128",
+      "fecha": "2026-12-06 03:39 UTC",
+      "instagram_id": "18158017015530245"
     }
   ],
   "comentarios_vistos": [
@@ -2184,6 +2207,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796522970
+    },
+    "2026-12-06 03:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796528379
     }
   },
   "memes": [
@@ -2468,6 +2496,11 @@
       "tipo": "steam",
       "id": "3764200",
       "ts": 1796521291
+    },
+    {
+      "tipo": "steam",
+      "id": "3768760",
+      "ts": 1796528379
     }
   ]
 }
