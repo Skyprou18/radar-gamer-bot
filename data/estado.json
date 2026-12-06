@@ -2051,7 +2051,30 @@
       "titulo_original": "MrBeast contestant falls 43 seconds short of $166K in 100 hour GTA 6 challenge",
       "titular": "Darius pierde 43 s de los 166.000 $ en reto de 100 h de GTA 6",
       "facebook_id": "1469416036253963_122100587835573128",
-      "fecha": "2026-12-06 20:08 UTC"
+      "fecha": "2026-12-06 20:08 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796589454
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796589697,
+      "hora_utc": 20,
+      "id": "https://www.polygon.com/mouse-work-impressions-switch-2/",
+      "url": "https://www.polygon.com/mouse-work-impressions-switch-2/",
+      "fuente": "Polygon",
+      "titulo_original": "New Switch 2 Game Finally Puts the Console’s Most Overlooked Feature to Use",
+      "titular": "Mouse Work multiplica la diversión con ratón en Switch 2",
+      "facebook_id": "122100613407573128",
+      "fecha": "2026-12-06 20:41 UTC",
+      "instagram_id": "18110859899528192"
     }
   ],
   "comentarios_vistos": [
@@ -2439,6 +2462,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796587749
+    },
+    "2026-12-06 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796589738
     }
   },
   "memes": [
