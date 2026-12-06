@@ -87,6 +87,11 @@ def _texto(mensaje: str) -> str:
     lineas = [l for l in mensaje.splitlines() if "http" not in l]
     while lineas and not lineas[-1].strip():
         lineas.pop()
+    # Instagram solo admite 5 hashtags por post/Reel desde dic-2025: se quedan los 5 primeros (los más
+    # específicos; Facebook conserva todos)
+    if lineas and lineas[-1].lstrip().startswith("#"):
+        tags = [t for t in lineas[-1].split() if t.startswith("#")]
+        lineas[-1] = " ".join(tags[:5])
     invitacion = "🔔 Síguenos para enterarte de todo el gaming cada día"
     if lineas and lineas[-1].lstrip().startswith("#"):
         lineas[-1:-1] = [invitacion, ""]
