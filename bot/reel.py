@@ -18,6 +18,7 @@ from __future__ import annotations
 
 import asyncio
 import io
+import time
 import math
 import os
 import re
@@ -124,8 +125,44 @@ def _abrir(url: str) -> Image.Image | None:
         return None
 
 
+# Rotación anti-repetición ENTRE reels: huellas de las fotos usadas en las últimas 24 h (estado.json →
+# "huellas_imagenes"). Una foto ya usada no se descarta (a veces no hay otra), pero va al final de la cola.
+ULTIMAS_HUELLAS: list[int] = []
+_RECIENTES: set[int] | None = None
+
+
+def _huellas_recientes() -> set[int]:
+    global _RECIENTES
+    if _RECIENTES is None:
+        _RECIENTES = set()
+        try:
+            from . import state
+            limite = time.time() - 86400
+            for x in state.cargar().get("huellas_imagenes", []):
+                if x.get("ts", 0) >= limite:
+                    _RECIENTES.update(int(h) for h in x.get("h", []))
+        except Exception:
+            pass
+    return _RECIENTES
+
+
+def _ya_usada(img: Image.Image) -> bool:
+    h = _huella(img)
+    return any(_parecidas(h, o) for o in _huellas_recientes())
+
+
 def reunir_fotos(principal: Image.Image | None, url_articulo: str, capturas: list[str] | None = None,
                  relacionadas: list | None = None, maximo: int = 6) -> list[Image.Image]:
+    fotos = _reunir_fotos(principal, url_articulo, capturas, relacionadas, maximo)
+    if len(fotos) > 2:  # la portada sigue primero; las fotos ya usadas en otro reel de hoy, al final
+        resto = fotos[1:]
+        fotos = [fotos[0]] + [f for f in resto if not _ya_usada(f)] + [f for f in resto if _ya_usada(f)]
+    ULTIMAS_HUELLAS[:] = [_huella(f) for f in fotos]
+    return fotos
+
+
+def _reunir_fotos(principal: Image.Image | None, url_articulo: str, capturas: list[str] | None = None,
+                  relacionadas: list | None = None, maximo: int = 6) -> list[Image.Image]:
     """Fotos DISTINTAS para el Reel: la de la noticia, las del artículo, otros medios que cuentan
     lo mismo y capturas oficiales de Steam. Así nunca es una sola imagen fija."""
     fotos, huellas = [], []
