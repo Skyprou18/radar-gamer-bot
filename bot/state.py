@@ -56,6 +56,17 @@ def registrar(estado: dict, noticia, titular: str, fb_id: str | None, **extra) -
         "facebook_id": fb_id,
         "fecha": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
     })
+    # Vídeo propio de Drive usado en este reel: no se repite en 24 h (bot/videos_drive.py)
+    try:
+        from . import videos_drive
+        if videos_drive.ULTIMO:
+            limite = time.time() - 7 * 86400
+            lista = [x for x in estado.get("clips_drive", []) if x.get("ts", 0) >= limite]
+            lista.append({"id": videos_drive.ULTIMO, "ts": int(time.time())})
+            estado["clips_drive"] = lista[-300:]
+            videos_drive.ULTIMO = None
+    except Exception:
+        pass
     # Fotos usadas en este reel: el siguiente reel de las próximas 24 h las deja al final (rotación)
     if "reel" in str(extra.get("formato") or "").lower():
         try:
