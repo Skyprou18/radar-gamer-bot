@@ -81,13 +81,14 @@ horario:
 comunidad:
   activa: true
   dias: 3                 # comentarios de los posts de los últimos N días
-  posts: 12               # cuántos posts recientes se revisan
+  posts: 60               # cuántos posts recientes se revisan (con ~20 al día, 12 solo cubría medio día:
+                          # los comentarios de reels de ayer se quedaban sin contestar)
   max_por_ejecucion: 15
   instagram: true
   # Para que se vea natural (no un bot): probabilidad de contestar una pregunta / otro comentario,
   # y de dejar un comentario sin "me gusta"
-  prob_respuesta_pregunta: 0.75
-  prob_respuesta: 0.35
+  prob_respuesta_pregunta: 0.95
+  prob_respuesta: 0.6
   prob_sin_like: 0.25
   # Personas a las que se contesta SIEMPRE, con un poquito más de cariño (sin que se note): sus nombres
   # van en el secreto CERCANOS de GitHub (separados por comas), nunca aquí, porque el código es público.
