@@ -118,14 +118,57 @@ def _mp4_del_clip(slug: str) -> str | None:
     return f"{calidades[0]['sourceURL']}?sig={acceso['signature']}&token={quote(acceso['value'])}"
 
 
+# Nombre del streamer (como sale en config.yaml → streamers_masivos) → su usuario de Twitch
+_LOGIN_TWITCH = {"kai cenat": "kaicenat", "juan guarnizo": "juansguarnizo", "grefg": "thegrefg",
+                 "rivers": "rivers_gg", "elmariana": "elmariana"}
+_NO_SON_STREAMERS = {"twitch", "streamer", "youtuber", "tiktoker"}
+
+
+def clip_de_streamer(nombre: str) -> dict | None:
+    """Vídeo REAL del streamer de la noticia (para que el reel de "Ninja deja los streams" muestre a Ninja,
+    no el tráiler de Ninja Gaiden): su clip más visto de Twitch de los últimos 90 días.
+    Devuelve {'juego', 'trailer', 'url', 'capturas'} como una ficha de tráiler, o None.
+    Necesita TWITCH_CLIENT_ID y TWITCH_CLIENT_SECRET (app gratuita en dev.twitch.tv)."""
+    nombre = " ".join((nombre or "").lower().split())
+    if not nombre or nombre in _NO_SON_STREAMERS:
+        return None
+    token = _twitch_token()
+    if not token:
+        print(f"[info] Sin claves de Twitch: no hay clip real de {nombre}; el reel se hace con fotos.")
+        return None
+    login = _LOGIN_TWITCH.get(nombre, nombre.replace(" ", ""))
+    cab = {"Client-Id": os.environ["TWITCH_CLIENT_ID"], "Authorization": f"Bearer {token}"}
+    try:
+        usuarios = requests.get("https://api.twitch.tv/helix/users", headers=cab, timeout=20,
+                                params={"login": login}).json().get("data", [])
+        if not usuarios:
+            return None
+        desde = datetime.fromtimestamp(time.time() - 90 * 86400, timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        clips = requests.get("https://api.twitch.tv/helix/clips", headers=cab, timeout=20,
+                             params={"broadcaster_id": usuarios[0]["id"], "started_at": desde,
+                                     "first": 20}).json().get("data", [])
+    except Exception as exc:
+        print(f"[aviso] Twitch no respondió ({exc.__class__.__name__}).")
+        return None
+    for clip in sorted(clips, key=lambda c: c.get("view_count", 0), reverse=True):
+        if float(clip.get("duration") or 0) < 8:
+            continue
+        url = _mp4_del_clip(clip["id"])
+        if url:
+            print(f"[info] Clip real de {usuarios[0]['display_name']} en Twitch: {clip.get('title', '')[:60]}")
+            return {"juego": usuarios[0]["display_name"], "trailer": f"clip de Twitch: {clip.get('title', '')[:60]}",
+                    "url": url, "capturas": [], "clip_twitch": True}
+    return None
+
+
 def _reel_de_clip(url_video: str, capa: Path, destino: Path, segundos: float) -> Path:
-    """Clip a pantalla casi completa bajo el titular, con su AUDIO original (la gracia del clip)."""
-    W, H_, Y = reel_voz.W, reel_voz.H, reel_voz.Y_TRAILER
-    alto = H_ - Y
+    """Clip ENTERO y panorámico bajo el titular (regla de oro: sin zoom ni recortar los lados), sobre el
+    mismo clip difuminado, con su AUDIO original (la gracia del clip)."""
+    W, H_ = reel_voz.W, reel_voz.H
     filtro = (f"[0:v]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,boxblur=8:2,"
               f"scale={W}:{H_},eq=brightness=-0.28[f];"
-              f"[0:v]scale={W}:{alto}:force_original_aspect_ratio=increase,crop={W}:{alto}[v];"
-              f"[f][v]overlay=0:{Y}[b];[b][1:v]overlay=0:0,format=yuv420p[out]")
+              f"[0:v]{reel_voz._ENCAJE_VIDEO}[v];"
+              f"[f][v]{reel_voz._OVERLAY_VIDEO}[b];[b][1:v]overlay=0:0,format=yuv420p[out]")
     reel_voz._ffmpeg("-i", url_video, "-i", str(capa), "-filter_complex", filtro, "-map", "[out]", "-map", "0:a?",
                      "-t", f"{segundos:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21", "-r", "30",
                      "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(destino.resolve()), timeout=600)
