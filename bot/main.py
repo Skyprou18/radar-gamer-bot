@@ -55,6 +55,15 @@ def _ficha_steam(config: dict, juego: str, noticia=None):
     if noticia is not None and es_cine_o_serie(noticia):
         print("[info] Noticia de cine/series: no se busca tráiler en Steam (sería de otro producto).")
         return None
+    # 0) Vídeo PROPIO del usuario en Drive (Reels para Facebook/<Franquicia>/<Juego>): lo más original
+    try:
+        from . import videos_drive
+        propio = videos_drive.elegir(f"{juego} {noticia.titulo if noticia is not None else ''}",
+                                     pagina.datos_dir())
+        if propio:
+            return propio
+    except Exception as exc:
+        print(f"[aviso] Vídeos de Drive: {str(exc)[:120]}")
     streamers = {" ".join(str(s).lower().split()) for s in config.get("streamers_masivos", [])}
     if " ".join(juego.lower().split()) in streamers:
         # "Ninja" (el streamer) encontró en Steam el tráiler de Ninja Gaiden 4 (06/12/2026): con un streamer
@@ -342,6 +351,33 @@ def _preparar(config: dict, estado: dict, prueba: bool, tendencias: list, ganado
     _CACHE.update(tendencias=tendencias, ganadores=ganadores, pista=config.get("_aprendizaje", ""))
 
 
+def _apertura_reel(config: dict, estado: dict, post: dict, hechos: str) -> None:
+    """Cambia la primera frase del guion por una de 3 aperturas (pregunta / dato / visual), por turnos,
+    y apunta cuál se usó (post["gancho_tipo"] → estado.json) para comparar la retención en el informe."""
+    guion = str(post.get("guion") or "").strip()
+    if not guion:
+        return
+    try:
+        opciones = writer.aperturas_reel(config, post["titular"], hechos, guion)
+    except Exception as exc:
+        print(f"[aviso] Ganchos del reel: {exc.__class__.__name__}; se queda el gancho original.")
+        return
+    if not opciones:
+        return
+    usados = [p.get("gancho_tipo") for p in estado.get("publicadas", []) if p.get("gancho_tipo")]
+    orden = list(writer.TIPOS_APERTURA)
+    tipo = orden[len(usados) % len(orden)]
+    if tipo not in opciones:
+        tipo = next(iter(opciones))
+    import re as _re
+    m = _re.match(r"\s*(.+?[.?!])\s+(.+)", guion, _re.S)
+    resto = m.group(2) if m else guion
+    post["guion"] = f"{opciones[tipo]} {resto}"
+    post["gancho_tipo"] = tipo
+    print(f"[info] Gancho del reel ({tipo}): {opciones[tipo]}  ·  otras: "
+          + " | ".join(f"{t}: {f}" for t, f in opciones.items() if t != tipo))
+
+
 _VACIAS = {"the", "of", "and", "for", "with", "una", "uno", "los", "las", "del", "con", "para", "por",
             "que", "sus", "les", "des", "and"}
 
@@ -622,11 +658,16 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
                 if nuevo:
                     print(f"[info] Guion rehecho para el reel: {n_palabras} → {len(nuevo.split())} palabras.")
                     post["guion"] = nuevo
+            _apertura_reel(config, estado, post, f"{noticia.titulo}\n{post['mensaje']}")
             reel = reel_voz.crear(post, foto, datos_dir / "ultima_reel.mp4", musica,
                                   trailer_url=trailer and trailer["url"], config=config,
                                   capturas=capturas, relacionadas=relacionadas)
             if reel:
-                tipo_reel = "reel con voz" + (" + tráiler oficial" if trailer else "") + f" · estilo {estilo}"
+                fondo = ""
+                if trailer:
+                    fondo = (" + vídeo propio (Drive)" if trailer.get("video_propio") else
+                             " + clip de Twitch" if trailer.get("clip_twitch") else " + tráiler oficial")
+                tipo_reel = "reel con voz" + fondo + f" · estilo {estilo}"
                 print(f"[info] Reel creado ({tipo_reel}): {reel}")
                 print(f"[info] Guion del reel: {post.get('guion', '')}")
         except Exception as exc:
@@ -696,6 +737,7 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
         "tema": _tema(f"{noticia.titulo} {post['titular']}", config),
         "hacer_post": hacer_post, "tipo_reel": tipo_reel, "todo": todo,
         "guion": post.get("guion", ""),  # para poder rehacer el mismo reel si hiciera falta
+        "gancho_tipo": post.get("gancho_tipo"),  # pregunta / dato / visual (prueba de retención)
         "archivo": archivo, "reel": str(reel) if reel else None, "galeria": galeria,
         "historia_img": str(historia_img) if historia_img else None,
         "historia_mp4": str(historia_mp4) if historia_mp4 else None,
@@ -751,7 +793,8 @@ def publicar_contenido(config: dict, estado: dict, c: dict) -> int:
         # Modo TODO: el reel queda registrado aparte (para medirlo y contestar sus comentarios) y
         # además se publica el post con imagen de la misma noticia
         state.registrar(estado, noticia, post["titular"], fb_id, tema=c.get("tema"), formato=tipo_reel,
-                        categoria=post["categoria"], nota_visual=c.get("nota_visual"))
+                        categoria=post["categoria"], nota_visual=c.get("nota_visual"),
+                        gancho_tipo=c.get("gancho_tipo"))
         state.guardar(estado)
         ig_reel = publicar_en_instagram(config, post, reel, archivo, None, None, solo_historia=False)
         if ig_reel:
@@ -770,7 +813,7 @@ def publicar_contenido(config: dict, estado: dict, c: dict) -> int:
             print(f"[ok] Publicado en Facebook: {fb_id}")
     state.registrar(estado, noticia, post["titular"], fb_id, tema=c.get("tema"),
                     formato=tipo_reel or "imagen", categoria=post["categoria"],
-                    nota_visual=c.get("nota_visual"))
+                    nota_visual=c.get("nota_visual"), gancho_tipo=c.get("gancho_tipo") if tipo_reel else None)
     state.guardar(estado)
 
     # La historia es un extra: si falla, el post ya está publicado y no se marca error
