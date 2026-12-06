@@ -65,9 +65,15 @@ def main() -> int:
         print("[error] Falta el id de Facebook de la publicación.")
         return 1
     try:
-        ok = borrar_facebook(sys.argv[1])
+        # Facebook id "-" (o "0") = solo Instagram: sirve para probar el borrado en Instagram con un vídeo
+        # de pocas vistas sin tocar el de Facebook
+        solo_ig = sys.argv[1].strip() in ("-", "0")
+        ok = True if solo_ig else borrar_facebook(sys.argv[1])
         if len(sys.argv) > 2 and sys.argv[2].strip():
-            borrar_instagram(sys.argv[2])
+            ok = borrar_instagram(sys.argv[2]) and ok
+        elif solo_ig:
+            print("[error] Con '-' en Facebook hay que poner el id de Instagram.")
+            return 1
     except FacebookError as exc:
         print(f"[error] {exc}")
         return 1
