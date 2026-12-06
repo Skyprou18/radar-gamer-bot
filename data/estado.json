@@ -1821,6 +1821,22 @@
       "facebook_id": "122099767977573128",
       "fecha": "2026-12-05 23:38 UTC",
       "instagram_id": "18237272830335899"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796521250,
+      "hora_utc": 1,
+      "id": "steam:3764200:2026-12-06",
+      "url": "https://store.steampowered.com/app/3764200/",
+      "fuente": "Steam",
+      "titulo_original": "Resident Evil Requiem",
+      "titular": "Resident Evil Requiem: 43% OFF",
+      "facebook_id": "122099829003573128",
+      "fecha": "2026-12-06 01:40 UTC",
+      "instagram_id": "18080927768727186"
     }
   ],
   "comentarios_vistos": [
@@ -2143,6 +2159,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796513947
+    },
+    "2026-12-06 01:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796521291
     }
   },
   "memes": [
@@ -2404,6 +2425,11 @@
       "tipo": "steam",
       "id": "1174180",
       "ts": 1796330386
+    },
+    {
+      "tipo": "steam",
+      "id": "3764200",
+      "ts": 1796521291
     }
   ]
 }
