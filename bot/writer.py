@@ -237,7 +237,8 @@ Frases de 8 palabras como mucho, ritmo rápido. Estructura:
 Usa RUMOR o FILTRACIÓN si no está confirmado; OFICIAL solo si lo anuncia la propia compañía.
 
 Generales: nada de Markdown (ni asteriscos ni almohadillas de título): Facebook no lo muestra.
-En "hashtags" da 2-4 hashtags específicos (ej. #GTA6, #NintendoSwitch2), sin repetir #gaming ni #videojuegos.
+En "hashtags" da 5-8 hashtags específicos y de descubrimiento (ej. #GTA6, #Rockstar, #NintendoSwitch2, #NoticiasGamer),
+sin repetir #gaming ni #videojuegos: juego, saga, estudio, plataforma y nicho; nada de relleno genérico.
 Solo del juego, streamer o tema EXACTO de la noticia: nunca de otra entrega (si es GTA 6, nada de #GTAV).
 Los números de los hashtags, en cifras y como los escribe la gente: #GTA6 (nunca #GTASix ni #GTASeis),
 #Switch2, #MW4. Nada de hashtags de franquicias o personajes que solo se MENCIONAN de pasada (si el
@@ -273,7 +274,7 @@ Cómo escribir cada parte (el programa las une; tú NO pongas la fuente ni el en
   palabras que se entienda sola (sale escrita en grande, sin sonido) y termine en punto; luego 2-4 frases cortas con datos concretos, guardando lo más sorprendente para el final;
   última frase = la pregunta. Solo texto hablado: sin emojis, hashtags ni enlaces; números en letra.
 "categoria": "gaming" (se usa solo como etiqueta interna).
-"hashtags": 2-4 hashtags específicos de la noticia.
+"hashtags": 5-8 hashtags específicos de la noticia (juego, saga, estudio, plataforma, nicho).
 Nada de Markdown."""
 
 
