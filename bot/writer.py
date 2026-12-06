@@ -592,6 +592,42 @@ Responde SOLO con el guion, sin nada más."""
     return mejor if mejor and len(mejor.split()) >= 30 else None
 
 
+TIPOS_APERTURA = ("pregunta", "dato", "visual")
+
+
+def aperturas_reel(config: dict, titular: str, hechos: str, guion: str) -> dict[str, str]:
+    """Regla de los 3 primeros segundos: 3 variantes de la PRIMERA frase del guion (pregunta directa, dato
+    fuerte, frase visual corta). El bot las va turnando y apunta cuál usó, para ver en el informe cuál
+    retiene más. {} si la IA no responde (se queda la frase original)."""
+    import json as _json
+
+    from . import ia_gratis
+    sistema = """Escribes la PRIMERA frase de un reel de noticias de videojuegos (la que decide si la gente se
+queda los 3 primeros segundos). Español latino neutro, ortografía perfecta con tildes.
+Da 3 variantes, cada una de MÁXIMO 8 palabras, que nombren el juego o protagonista y usen SOLO datos de
+los HECHOS (nunca inventes):
+- "pregunta": pregunta directa al espectador que pique la curiosidad. Ej.: "¿Sabías que GTA seis esconde a Messi?"
+- "dato": la afirmación o cifra más fuerte de la noticia. Ej.: "GTA seis ya vendió más que Zelda."
+- "visual": frase muy corta (3-5 palabras), como un corte rápido. Ej.: "Mira esto en GTA seis."
+Números escritos con letras (la voz los lee). Sin emojis, comillas ni hashtags.
+Responde SOLO un JSON: {"pregunta": "...", "dato": "...", "visual": "..."}"""
+    usuario = f"TITULAR: {titular}\n\nHECHOS:\n{hechos[:2000]}\n\nGUION ACTUAL:\n{guion}"
+    texto = ia_gratis.chat([{"role": "system", "content": sistema}, {"role": "user", "content": usuario}],
+                           config, json_mode=True, max_tokens=300, temperature=0.7, etiqueta="Ganchos del reel")
+    try:
+        datos = _json.loads(texto[texto.find("{"):texto.rfind("}") + 1]) if texto else {}
+    except ValueError:
+        return {}
+    res = {}
+    for tipo in TIPOS_APERTURA:
+        frase = " ".join(str(datos.get(tipo) or "").replace('"', "").replace("*", "").split())
+        if 2 <= len(frase.split()) <= 9:
+            if frase[-1] not in ".?!":
+                frase += "."
+            res[tipo] = frase
+    return res
+
+
 def _afinar(config: dict, datos: dict, noticia: Noticia) -> dict:
     """Reescribe el post con el artículo completo. Si algo falla, se queda el borrador."""
     from . import articulo, ia_gratis
