@@ -56,3 +56,15 @@ def registrar(estado: dict, noticia, titular: str, fb_id: str | None, **extra) -
         "facebook_id": fb_id,
         "fecha": time.strftime("%Y-%m-%d %H:%M UTC", time.gmtime()),
     })
+    # Fotos usadas en este reel: el siguiente reel de las próximas 24 h las deja al final (rotación)
+    if "reel" in str(extra.get("formato") or "").lower():
+        try:
+            from . import reel
+            if reel.ULTIMAS_HUELLAS:
+                limite = time.time() - 86400
+                lista = [x for x in estado.get("huellas_imagenes", []) if x.get("ts", 0) >= limite]
+                lista.append({"ts": int(time.time()), "h": [str(h) for h in reel.ULTIMAS_HUELLAS]})
+                estado["huellas_imagenes"] = lista[-60:]
+                reel.ULTIMAS_HUELLAS.clear()
+        except Exception:
+            pass
