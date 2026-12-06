@@ -49,9 +49,40 @@ def borrar_facebook(post_id: str) -> bool:
     return False
 
 
+def _id_instagram(texto: str, token: str) -> str | None:
+    """Acepta el id numérico o el ENLACE de la publicación (https://www.instagram.com/reel/Dgn…/),
+    que es lo que el usuario ve en la app. Con el enlace, busca su id en las últimas publicaciones."""
+    texto = texto.strip()
+    if texto.isdigit():
+        return texto
+    import re
+    m = re.search(r"instagram\.com/(?:[^/]+/)?(?:p|reel|reels|tv)/([\w-]+)", texto)
+    codigo = m.group(1) if m else texto.strip("/").split("/")[-1]
+    from . import instagram
+    url, params = f"{BASE}/{instagram.cuenta()}/media", {"fields": "id,permalink", "limit": 100,
+                                                         "access_token": token}
+    for _ in range(5):  # hasta 500 publicaciones
+        r = requests.get(url, params=params, timeout=60).json()
+        for x in r.get("data", []):
+            if f"/{codigo}/" in (x.get("permalink") or "") + "/":
+                return str(x["id"])
+        url, params = (r.get("paging") or {}).get("next"), None
+        if not url:
+            break
+    print(f"[error] No encontré en Instagram la publicación {codigo}.")
+    return None
+
+
 def borrar_instagram(media_id: str) -> bool:
     _, token = _credenciales()
-    ok, error = _borrar(media_id.strip(), token)
+    media_id = _id_instagram(media_id, token)
+    if not media_id:
+        return False
+    info = requests.get(f"{BASE}/{media_id}", params={"fields": "permalink,caption,timestamp",
+                                                      "access_token": token}, timeout=60).json()
+    print(f"[info] Se va a borrar de Instagram: {info.get('permalink')} — "
+          f"{(info.get('caption') or '').splitlines()[0][:80] if info.get('caption') else ''}")
+    ok, error = _borrar(media_id, token)
     if ok:
         print(f"[ok] Borrado de Instagram: {media_id}")
         return True
