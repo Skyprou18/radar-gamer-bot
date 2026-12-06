@@ -1929,6 +1929,21 @@
       "facebook_id": "122100306645573128",
       "fecha": "2026-12-06 13:41 UTC",
       "instagram_id": "17909183250356387"
+    },
+    {
+      "tema": "rocket league",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "ts": 1796569683,
+      "hora_utc": 15,
+      "id": "https://www.hobbyconsolas.com/videojuegos/filtrado-project-flx-nuevo-juego-riot-games-aunque-esta-vez-estudio-cambia-moba-por-futbol_7070289_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/filtrado-project-flx-nuevo-juego-riot-games-aunque-esta-vez-estudio-cambia-moba-por-futbol_7070289_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Filtrado Project FLX, el nuevo juego de Riot Games, aunque esta vez el estudio cambia MOBA por fútbol",
+      "titular": "Riot Games filtra Project FLX, su nuevo fútbol 3v3 estilo Rocket League",
+      "facebook_id": "1469416036253963_122100388443573128",
+      "fecha": "2026-12-06 15:08 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2281,6 +2296,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796564537
+    },
+    "2026-12-06 15:07|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796569733
     }
   },
   "memes": [
