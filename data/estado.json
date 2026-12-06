@@ -1044,7 +1044,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": "spider-man",
@@ -1082,7 +1082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": "ninja",
@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -2020,7 +2020,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796585849
+      "medido_ts": 1796596652
     },
     {
       "tema": null,
@@ -2089,7 +2089,30 @@
       "titulo_original": "Japanese ski resort gives free entry to anyone dressed in full-body cosplay",
       "titular": "Rokkosan Snow Park ofrece entrada gratis a cosplay completos el 5 de diciembre",
       "facebook_id": "1469416036253963_122100672897573128",
-      "fecha": "2026-12-06 22:31 UTC"
+      "fecha": "2026-12-06 22:31 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796596652
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796596967,
+      "hora_utc": 22,
+      "id": "steam:4435490:2026-12-06",
+      "url": "https://store.steampowered.com/app/4435490/",
+      "fuente": "Steam",
+      "titulo_original": "Call of Duty®: Modern Warfare® 4",
+      "titular": "Call of Duty Modern Warfare 4 es lo más vendido",
+      "facebook_id": "122100677331573128",
+      "fecha": "2026-12-06 22:42 UTC",
+      "instagram_id": "17958903330319843"
     }
   ],
   "comentarios_vistos": [
@@ -2487,6 +2510,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796596353
+    },
+    "2026-12-06 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796596995
     }
   },
   "memes": [
@@ -2813,6 +2841,19 @@
       "tipo": "steam",
       "id": "2272360",
       "ts": 1796586039
+    },
+    {
+      "tipo": "steam",
+      "id": "4435490",
+      "ts": 1796596995
+    }
+  ],
+  "huellas_imagenes": [
+    {
+      "ts": 1796596967,
+      "h": [
+        "288477226158981119"
+      ]
     }
   ]
 }
