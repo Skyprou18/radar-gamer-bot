@@ -624,6 +624,8 @@ Responde SOLO un JSON: {"pregunta": "...", "dato": "...", "visual": "..."}"""
         if 2 <= len(frase.split()) <= 9:
             if frase[-1] not in ".?!":
                 frase += "."
+            if frase.endswith("?") and "¿" not in frase:  # "Sabías que…?" → "¿Sabías que…?"
+                frase = "¿" + frase[0].upper() + frase[1:]
             res[tipo] = frase
     return res
 
