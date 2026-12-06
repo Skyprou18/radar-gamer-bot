@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796564251
+      "medido_ts": 1796578661
     },
     {
       "tema": "ninja",
@@ -1983,6 +1983,22 @@
       "facebook_id": "122100454203573128",
       "fecha": "2026-12-06 16:41 UTC",
       "instagram_id": "18185856166412420"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "ts": 1796579322,
+      "hora_utc": 17,
+      "id": "https://www.hobbyconsolas.com/videojuegos/nuevo-juego-batman-por-rocksteady-se-lanzaria-2028-tras-casi-cuatro-anos-desarrollo-wb-montreal-estaria-con-un-proyecto-superman_7070321_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/nuevo-juego-batman-por-rocksteady-se-lanzaria-2028-tras-casi-cuatro-anos-desarrollo-wb-montreal-estaria-con-un-proyecto-superman_7070321_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "El nuevo juego de Batman por Rocksteady se lanzaría en 2028 tras casi cuatro años en desarrollo y WB Montreal estaría con un proyecto de Superman",
+      "titular": "Rocksteady anuncia Batman 2028",
+      "facebook_id": "122100513939573128",
+      "fecha": "2026-12-06 17:48 UTC",
+      "instagram_id": "18087927839336477"
     }
   ],
   "comentarios_vistos": [
@@ -2350,6 +2366,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796575311
+    },
+    "2026-12-06 17:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796579354
     }
   },
   "memes": [
