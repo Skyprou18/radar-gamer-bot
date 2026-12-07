@@ -2218,6 +2218,22 @@
       "facebook_id": "122101437585573128",
       "fecha": "2026-12-07 20:56 UTC",
       "instagram_id": "17994438420081708"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796679532,
+      "hora_utc": 21,
+      "id": "c3257d9b-468c-4ff7-a0f7-137040ee0a91",
+      "url": "https://www.ign.com/articles/tim-sweeney-says-epic-is-all-in-on-ai-as-accusations-over-its-use-in-fortnite-intensify",
+      "fuente": "IGN",
+      "titulo_original": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
+      "titular": "Fortnite registra 19 millones de usuarios simultáneos y la IA se vuelve polémica",
+      "facebook_id": "1469416036253963_122101460895573128",
+      "fecha": "2026-12-07 21:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2635,6 +2651,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796677032
+    },
+    "2026-12-07 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796679570
     }
   },
   "memes": [
