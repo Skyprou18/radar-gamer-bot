@@ -81,10 +81,16 @@ def main() -> int:
     borrados = 0
     if a_borrar:
         lineas += ["", f"BORRANDO {len(a_borrar)}:"]
+    import time
     for m in a_borrar:
         r = requests.delete(f"{BASE}/{m['id']}", params={"access_token": token}, timeout=60)
         datos = r.json() if r.content else {}
         ok = r.ok and "error" not in datos
+        if not ok and "too many actions" in str(datos).lower():
+            lineas.append("  [aviso] Instagram frenó el borrado por exceso de acciones: se para aquí. "
+                          "Vuelve a pulsar el botón en 1-2 horas para seguir.")
+            break
+        time.sleep(4)  # sin prisa: muchas acciones seguidas hacen que Instagram bloquee un rato
         borrados += ok
         lineas.append(f"  {'[ok] borrado' if ok else '[aviso] NO borrado'} {m['id']} {m.get('permalink', '')}"
                       + ("" if ok else f" — {(datos.get('error') or {}).get('message', r.text[:120])}"))
