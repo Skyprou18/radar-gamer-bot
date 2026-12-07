@@ -952,8 +952,10 @@ if __name__ == "__main__":
     def _ejecutar() -> int:
         """Una publicación según QUE_PUBLICAR; si es un reel, con toda la cadena de respaldo."""
         codigo = main()
-        while codigo == SIN_REEL and len(_SIN_REEL) < INTENTOS_REEL:
-            print(f"\n[info] Reintento de Reel {len(_SIN_REEL) + 1}/{INTENTOS_REEL} con otra noticia.\n")
+        intentos = 1   # contador propio: con "Tema exacto" puede volver la MISMA noticia y el set no crece
+        while codigo == SIN_REEL and intentos < INTENTOS_REEL:
+            intentos += 1
+            print(f"\n[info] Reintento de Reel {intentos}/{INTENTOS_REEL} con otra noticia.\n")
             codigo = main()
         prueba_env = os.environ.get("MODO_PRUEBA", "").lower() in ("1", "true", "si", "sí") or "--prueba" in sys.argv
         if codigo == SIN_REEL or (_TODO_SIN_REEL and codigo == 0):
