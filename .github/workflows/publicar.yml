@@ -27,6 +27,7 @@ on:
           - "Solo reel"
           - "Todo (noticia + reel + historia)"
           - "Reel de respaldo (clip de streamer o juego del momento)"
+          - "Solo comentarios: contestar TODO (FB + IG, una vez)"
         default: "Noticia + historia"
       tema:
         description: "Tema exacto (opcional, ej: GTA 6 tráiler 3). Vacío = el bot elige"
