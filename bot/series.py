@@ -125,7 +125,7 @@ def _publicar(archivos: list[Path], mensaje: str, prueba: bool) -> None:
     fb = facebook.publicar_carrusel([str(a) for a in archivos], mensaje)
     print(f"[ok] Publicado en Facebook: {fb}")
     try:
-        if instagram.cuenta():
+        if instagram.cuenta() and instagram.permite("carrusel"):
             print(f"[ok] Carrusel en Instagram: {instagram.publicar_carrusel([str(a) for a in archivos], mensaje)}")
     except Exception as exc:
         print(f"[aviso] Instagram falló ({exc}).")
