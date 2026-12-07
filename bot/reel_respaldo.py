@@ -197,7 +197,12 @@ def clip_de_twitch(config: dict, estado: dict, prueba: bool) -> bool:
         except Exception:
             continue
     clips = [c for c in clips if c["id"] not in usados and 8 <= float(c.get("duration") or 0) <= 60]
-    # En español primero, luego los más vistos
+    # Solo clips que de verdad gustaron (con 582 vistas salió una streamer mirando el navegador). En español
+    # primero, luego los más vistos; si ninguno llega al mínimo, se pasa al juego del momento de Steam.
+    minimo = 3000
+    clips = [c for c in clips if int(c.get("view_count") or 0) >= minimo]
+    if not clips:
+        print(f"[info] Respaldo: ningún clip de Twitch de hoy llega a {minimo} vistas; se salta.")
     clips.sort(key=lambda c: (c.get("language") != "es", -int(c.get("view_count") or 0)))
     for c in clips[:5]:
         try:
