@@ -111,13 +111,36 @@ def _fotos_candidatas(post: dict, candidatas: list, config: dict | None = None):
     ficha = _ficha_steam(config or {}, juego, noticia)
     for url in (ficha or {}).get("capturas", [])[:2]:
         yield reel_voz._abrir(url)
+    # Fotograma del vídeo oficial / de Drive del MISMO juego: siempre es del juego correcto
+    if (ficha or {}).get("url"):
+        yield _fotograma(ficha["url"])
     # Sin foto propia: una foto GENÉRICA del tema (noticia de Sonic sin imágenes → una imagen de Sonic),
-    # nunca el fondo de la marca si se puede evitar
+    # nunca el fondo de la marca si se puede evitar. Primero Wikipedia (es del juego seguro); las fotos de
+    # OTRAS noticias solo si cuentan casi lo mismo: con solo compartir "Fortnite" salió la foto de otra
+    # noticia (un tipo con una Coca-Cola) en un reel de Fortnite.
     urls, otras = _fotos_genericas(juego or noticia.titulo, config or {}, excluir=noticia)
-    for n in otras[:3]:
-        yield imagen.obtener_foto(n.imagen, n.url)
     for url in urls[:2]:
         yield reel_voz._abrir(url)
+    for n in otras[:5]:
+        if len(claves & crecimiento._tokens(n.titulo)) >= 3:
+            yield imagen.obtener_foto(n.imagen, n.url)
+
+
+def _fotograma(url: str):
+    """Un fotograma (segundo ~12) de un vídeo local o remoto, como imagen; None si no se puede."""
+    import tempfile
+    from PIL import Image as _Image
+    from . import reel as _reel
+    destino = Path(tempfile.mkstemp(suffix=".jpg")[1])
+    for segundo in ("12", "4"):
+        try:
+            _reel._ffmpeg("-ss", segundo, "-i", str(url), "-frames:v", "1", "-q:v", "2", str(destino), timeout=90)
+            if destino.exists() and destino.stat().st_size > 5000:
+                with _Image.open(destino) as img:
+                    return img.convert("RGB")
+        except Exception:
+            continue
+    return None
 
 
 _TODAS: list = []
