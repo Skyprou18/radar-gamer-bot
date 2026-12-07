@@ -913,6 +913,14 @@ if __name__ == "__main__":
     franja = None
     if os.environ.get("AUTO", "").lower() == "true" and os.environ.get("MODO_PRUEBA", "").lower() != "true":
         franja = _franja_automatica()
+    if os.environ.get("QUE_PUBLICAR", "").lower().startswith("solo comentarios"):
+        # Botón "Solo comentarios: contestar TODO": puesta al día del community manager, sin publicar nada
+        prueba_env = os.environ.get("MODO_PRUEBA", "").lower() in ("1", "true", "si", "sí")
+        _estado = state.cargar()
+        comunidad.contestar_todo(pagina.cargar_config(), _estado, prueba=prueba_env)
+        if not prueba_env:
+            state.guardar(_estado)
+        sys.exit(0)
     if os.environ.get("QUE_PUBLICAR", "").lower().startswith("reel de respaldo"):
         # Botón "Reel de respaldo": directamente un clip de streamer o el juego del momento
         from . import reel_respaldo
