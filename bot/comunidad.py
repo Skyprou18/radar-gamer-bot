@@ -343,6 +343,10 @@ def atender(config: dict, estado: dict, prueba: bool = False) -> int:
         elif accion == "responder" and texto:
             prob = float(c.get("prob_respuesta_pregunta", 0.75) if "?" in com["texto"]
                          else c.get("prob_respuesta", 0.35))
+            # Posts de conversación (debate, nostalgia, ofertas): existen para conversar → se contesta todo
+            # (consejo 07/12/2026: un comentario sin respuesta muere; con respuesta, el hilo crece)
+            if str(por_post[com["id"]].get("formato") or "").startswith("conversacion"):
+                prob = float(c.get("prob_conversacion", 1.0))
             if random.random() > prob:
                 accion, texto = ("like" if random.random() < 0.7 else "nada"), ""
                 d["nota"] = "sin respuesta a propósito (para que se vea natural)"
