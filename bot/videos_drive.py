@@ -125,7 +125,9 @@ def elegir(texto_noticia: str, carpeta_datos: Path) -> dict | None:
                 print(f"[aviso] Vídeos de Drive: no se pudo descargar {v['name']} ({exc.__class__.__name__}).")
                 continue
             ULTIMO = v["id"]
-            print(f"[info] Vídeo TUYO de Drive para el reel: {carpetas[cid]['nombre']} / {v['name']}")
-            return {"juego": carpetas[cid]["nombre"], "trailer": f"tu vídeo de Drive: {v['name']}",
-                    "url": str(destino), "capturas": [], "video_propio": True}
+            oficial = v["name"].startswith("oficial_")  # de la biblioteca oficial (tiendas), no grabado por ti
+            origen = "vídeo oficial (biblioteca de Drive)" if oficial else "vídeo TUYO de Drive"
+            print(f"[info] {origen[0].upper() + origen[1:]} para el reel: {carpetas[cid]['nombre']} / {v['name']}")
+            return {"juego": carpetas[cid]["nombre"], "trailer": f"{origen}: {v['name']}",
+                    "url": str(destino), "capturas": [], "video_propio": not oficial}
     return None
