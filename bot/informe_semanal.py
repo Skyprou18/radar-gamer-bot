@@ -182,6 +182,46 @@ def _historial(ruta: Path) -> list[dict]:
         return []
 
 
+def _conversacion_vs_noticias(estado: dict, desde: int) -> list[str]:
+    """Media por post de comentarios, compartidos y reacciones: cada formato de conversación frente a las
+    noticias con imagen (los reels se miden aparte). Medida del consejo del 07/12/2026: objetivo ≥ 2x."""
+    page_id, _ = facebook._credenciales()
+    posts = [p for p in estado.get("publicadas", []) if (p.get("ts") or 0) >= desde and p.get("facebook_id")
+             and not str(p["facebook_id"]).startswith("historia:") and "reel" not in str(p.get("formato") or "").lower()]
+    if not any(str(p.get("formato") or "").startswith("conversacion") for p in posts):
+        return []
+
+    def medir(p):
+        fid = str(p["facebook_id"])
+        try:
+            s = _get(fid if "_" in fid else f"{page_id}_{fid}",
+                     fields="shares,comments.summary(true).limit(0),reactions.summary(true).limit(0)")
+        except Exception:
+            return None
+        f = str(p.get("formato") or "")
+        grupo = f.split(":", 1)[1] if f.startswith("conversacion:") else "noticia"
+        return grupo, ((s.get("comments") or {}).get("summary", {}).get("total_count", 0),
+                       (s.get("shares") or {}).get("count", 0),
+                       (s.get("reactions") or {}).get("summary", {}).get("total_count", 0))
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        datos = [x for x in pool.map(medir, posts[-60:]) if x]
+    grupos: dict[str, list] = {}
+    for g, m in datos:
+        grupos.setdefault(g, []).append(m)
+    L = ["## 🗣️ Conversación vs noticias (media por post)", "",
+         "| Formato | Posts | 💬 Comentarios | 🔁 Compartidos | ❤️ Reacciones |", "|---|---:|---:|---:|---:|"]
+    for g in ["noticia"] + sorted(k for k in grupos if k != "noticia"):
+        ms = grupos.get(g)
+        if ms:
+            n = len(ms)
+            L.append(f"| {g} | {n} | {sum(m[0] for m in ms) / n:.1f} | {sum(m[1] for m in ms) / n:.1f} | "
+                     f"{sum(m[2] for m in ms) / n:.1f} |")
+    L += ["", "Objetivo del consejo: que cada formato de conversación saque **el doble** de comentarios + "
+          "compartidos por post que una noticia. El que no llegue en 2 semanas, se cambia.", ""]
+    return L
+
+
 def generar() -> str:
     hasta = int(time.time())
     desde = hasta - DIAS * 86400
@@ -262,6 +302,9 @@ def generar() -> str:
                      f"{_n(sum(x.get('compartidos') or 0 for x in rs))} |" if sg else
                      f"| {tipo} | {len(rs)} | — | {_n(sum(vs) // len(vs))} | {_n(sum(x.get('compartidos') or 0 for x in rs))} |")
         L += ["", "Con 5 reels o más de cada tipo ya se puede elegir el ganador (el de más segundos vistos) y usarlo siempre.", ""]
+
+    # Formatos de conversación (consejo 07/12/2026): ¿traen más comentarios y compartidos POR POST que las noticias?
+    L += _conversacion_vs_noticias(estado, desde)
 
     if reels:
         L += ["## 🏆 Mejores Reels de Facebook (por vistas)", "",
