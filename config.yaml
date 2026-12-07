@@ -129,6 +129,9 @@ reels:
   whoosh: true
   volumen_whoosh: 0.35
   cierre: false
+  # 07/12/2026 (decisión del usuario): reels SOLO con vídeo real (Drive, biblioteca oficial, tráiler de tienda,
+  # clip de Twitch). Sin vídeo → otra noticia → reel de respaldo (juego del momento / Twitch). Nunca reels de fotos.
+  solo_video: true
 
 # Agente revisor visual (IA con visión gratis de Groq): descarta fotos con marcas de agua de otras páginas
 # y pone nota del 1 al 10 a cada post; por debajo de nota_minima prueba otra foto. modelo: vacío = automático.
