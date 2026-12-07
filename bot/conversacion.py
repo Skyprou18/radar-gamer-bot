@@ -321,8 +321,35 @@ def _resumen_wiki(titulo: str) -> dict | None:
     if not img or not texto or not re.search(r"videojuego|video game", texto, re.I):
         return None
     pagina_es = (es.get("content_urls") or {}).get("desktop", {}).get("page")
-    return {"titulo": es.get("title") or en.get("title") or titulo, "extracto": texto, "imagen": img,
+    limpio = re.sub(r"\s*\((videojuego|franquicia|video game|[^)]*\d{4}[^)]*)\)", "", es.get("title") or en.get("title") or titulo)
+    return {"titulo": limpio, "extracto": texto, "imagen": img,
             "url": pagina_es or (en.get("content_urls") or {}).get("desktop", {}).get("page") or ""}
+
+def _imagen_nostalgia(portada: Image.Image, titular: str, destino: Path) -> Path:
+    """La "caja del juego": la portada (en Wikipedia es pequeña, ~250 px) centrada a un tamaño que no se
+    pixela, sobre ella misma difuminada. Nunca estirada a pantalla completa."""
+    from PIL import ImageFilter
+    portada = portada.convert("RGB")
+    fondo = _cubrir(portada, W, H).filter(ImageFilter.GaussianBlur(38))
+    fondo = ImageEnhance.Brightness(fondo).enhance(0.55).convert("RGBA")
+    escala = min(2.4, 620 / portada.height, 760 / portada.width)
+    caja = portada.resize((int(portada.width * escala), int(portada.height * escala)), Image.LANCZOS)
+    x, y = (W - caja.width) // 2, 170 + (640 - caja.height) // 2
+    sombra = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ImageDraw.Draw(sombra).rounded_rectangle([x + 14, y + 18, x + caja.width + 14, y + caja.height + 18],
+                                             radius=18, fill=(0, 0, 0, 170))
+    fondo = Image.alpha_composite(fondo, sombra.filter(ImageFilter.GaussianBlur(14)))
+    mascara = Image.new("L", caja.size, 0)
+    ImageDraw.Draw(mascara).rounded_rectangle([0, 0, caja.width - 1, caja.height - 1], radius=18, fill=255)
+    fondo.paste(caja, (x, y), mascara)
+    fondo = _degradado(fondo, 0.55)
+    d = ImageDraw.Draw(fondo)
+    _marca(d)
+    arriba = _texto_ajustado(d, titular, W // 2, 1230, W - 110, 96, 56, BLANCO, max_lineas=3)
+    _pastilla(d, W // 2, arriba - 40, "NOSTALGIA", VERDE, tam=40, centro=True)
+    fondo.convert("RGB").save(destino, quality=92)
+    return destino
+
 
 def nostalgia(config: dict, estado: dict, prueba: bool) -> bool:
     usados = _usados(estado, "nostalgia", dias=120)
@@ -336,13 +363,10 @@ def nostalgia(config: dict, estado: dict, prueba: bool) -> bool:
                      "Nostalgia")
         if not d or not d.get("titular") or not d.get("texto"):
             continue
-        foto = None
         arte = _bajar(w["imagen"])
-        if arte:
-            foto = arte.convert("RGB")
-        archivo = imagen.crear_imagen(str(d["titular"]), "Wikipedia", w["url"], None, "¿TE ACUERDAS?",
-                                      destino=pagina.datos_dir() / "conversacion_nostalgia.jpg",
-                                      destacar=[w["titulo"]], foto=foto, sin_foto=foto is None)
+        if not arte:
+            continue
+        archivo = _imagen_nostalgia(arte, str(d["titular"]), pagina.datos_dir() / "conversacion_nostalgia.jpg")
         mensaje = "\n\n".join([
             f"🕹️ {str(d['titular']).strip()}", str(d["texto"]).strip(), f"👉 {str(d.get('pregunta') or '').strip()}",
             "📌 Cada semana, un clásico que nos marcó.", "📚 Datos: Wikipedia",
