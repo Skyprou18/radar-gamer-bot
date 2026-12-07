@@ -281,7 +281,9 @@ def main() -> int:
         ig_id = None
         try:
             from . import instagram
-            if instagram.cuenta():
+            if not instagram.permite("imagen"):
+                print("[info] Instagram: el meme no se sube (en el perfil solo van reels).")
+            elif instagram.cuenta():
                 ig_id = instagram.publicar_foto(str(archivo), mensaje)
                 print(f"[ok] Meme publicado en Instagram: {ig_id}")
         except Exception as exc:
