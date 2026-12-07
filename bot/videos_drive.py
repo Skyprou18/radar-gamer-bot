@@ -89,16 +89,16 @@ def _otra_entrega(texto: str, saga: set[str], video: str) -> bool:
     palabras_lista = [
         _ROMANOS.get(p, p) for p in re.findall(
             r"[a-z0-9]+", unicodedata.normalize("NFKD", texto or "").encode("ascii", "ignore").decode().lower())]
-    if distintivos & set(palabras_lista):
-        return False   # la noticia nombra justo ese juego
     if not saga & set(palabras_lista):
         return True       # la noticia ni nombra la saga: un vídeo de un juego concreto sería un invento
+    # Primero: ¿nombra OTRA entrega ("Resident Evil Veronica", "Resident Evil 4")? Entonces no, aunque la
+    # noticia mencione de pasada el juego del vídeo ("…por el feedback de Requiem").
     n = len(saga)
     for i in range(len(palabras_lista) - n):
         if set(palabras_lista[i:i + n]) == saga:
             siguiente = palabras_lista[i + n]
-            if siguiente not in _NEUTRAS and siguiente not in saga:
-                return True   # "Resident Evil CODE…", "Resident Evil 4…": otra entrega
+            if siguiente not in _NEUTRAS and siguiente not in saga and siguiente not in distintivos:
+                return True
     return False
 
 
