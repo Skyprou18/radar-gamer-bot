@@ -1152,7 +1152,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596255
+      "medido_ts": 1796672253
     },
     {
       "tema": "ninja",
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -2015,12 +2015,12 @@
       "facebook_id": "1469416036253963_122100522909573128",
       "fecha": "2026-12-06 18:07 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1796596652
+      "puntos": 1,
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -2058,7 +2058,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796589454
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -2096,7 +2096,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796596652
+      "medido_ts": 1796672253
     },
     {
       "tema": null,
@@ -2126,7 +2126,14 @@
       "categoria": "gaming",
       "ts": 1796631289,
       "fecha": "2026-12-07 08:14",
-      "nota": "anotado a mano (falló el guardado)"
+      "nota": "anotado a mano (falló el guardado)",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796672253
     },
     {
       "id": "historia:986835314216909",
@@ -2154,6 +2161,23 @@
       "ts": 1796631589,
       "fecha": "2026-12-07 08:19",
       "nota": "anotado a mano (falló el guardado)"
+    },
+    {
+      "tema": "spider-man",
+      "formato": "reel con voz · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796672343,
+      "hora_utc": 19,
+      "id": "https://www.vidaextra.com/cine/al-fin-miles-morales-regresa-primer-trailer-esperadisima-espectacular-spider-man-alla-multiverso",
+      "url": "https://www.vidaextra.com/cine/al-fin-miles-morales-regresa-primer-trailer-esperadisima-espectacular-spider-man-alla-multiverso",
+      "fuente": "VidaExtra",
+      "titulo_original": "¡Al fin! Miles Morales regresa en el primer tráiler de la esperadísima y espectacular Spider-Man: Más allá del Multiverso",
+      "titular": "Spider-Man: Más allá del Multiverso lanza tráiler, estreno 18‑jun‑2027",
+      "facebook_id": "122101387005573128",
+      "fecha": "2026-12-07 19:39 UTC",
+      "instagram_id": "18054751409815756"
     }
   ],
   "comentarios_vistos": [
@@ -2556,6 +2580,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796596995
+    },
+    "2026-12-07 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796672374
     }
   },
   "memes": [
@@ -2894,6 +2923,14 @@
       "ts": 1796596967,
       "h": [
         "288477226158981119"
+      ]
+    },
+    {
+      "ts": 1796672343,
+      "h": [
+        "177459508111934512",
+        "9295737545149116415",
+        "35176642154797092"
       ]
     }
   ]
