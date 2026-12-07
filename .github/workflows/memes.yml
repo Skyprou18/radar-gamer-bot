@@ -18,6 +18,7 @@ on:
 
 permissions:
   contents: write   # para guardar data/estado.json (memes ya hechos)
+  issues: write     # avisos del vigilante del token
 
 concurrency:
   group: memes   # turno propio: un meme en cola nunca cancela una publicación o un reel que espera
@@ -37,6 +38,13 @@ jobs:
           cache: pip
       # Solo lo que usan los memes (sin vídeo ni voz): instala en segundos y gasta menos minutos
       - run: pip install requests feedparser pyyaml pillow
+      - name: Comprobar el token de Facebook (si está caducado, avisa y corta sin gastar IA)
+        if: inputs.prueba != true
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m bot.vigilar_token
       - name: Crear y publicar el meme
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -61,8 +69,9 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
       - name: Guardar memoria
-        if: success()
+        if: always()   # también si algo falló después de publicar: así nunca se repite
         run: |
+          python -c "import json;json.load(open('data/estado.json',encoding='utf-8'))" || { echo 'estado.json dañado: no se guarda'; exit 0; }
           git config user.name "gaming-news-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/estado.json
