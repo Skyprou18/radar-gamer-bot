@@ -83,6 +83,11 @@ horario:
   # Reels (México): 8:37, 10:37, 12:37, 14:37, 16:37, 18:37, 20:37, 22:37
   # Todo a los :37 para que cron-job.org use una sola línea: 37 8-16,18-22 * * * (hora de México)
   reels: ["14:37", "16:37", "18:37", "20:37", "22:37", "00:37", "02:37", "04:37"]
+  # Conversación (consejo 07/12/2026): 2 de las 6 publicaciones dejan de ser noticia pura para buscar
+  # comentarios y compartidos. Si un día no hay material, esa franja publica una noticia normal.
+  #   19:37 UTC = 13:37 México → ofertas del día (Steam MX + Epic gratis, carrusel)
+  #   03:37 UTC = 21:37 México → debate o nostalgia (se alternan por día)
+  conversacion: {"19:37": "ofertas", "03:37": "debate_nostalgia"}
   ventana_min: 100   # una franja que GitHub se salte se recupera en la siguiente ejecución (hasta 100 min)
   max_intentos: 2
 
