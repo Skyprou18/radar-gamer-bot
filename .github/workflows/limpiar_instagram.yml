@@ -9,7 +9,7 @@ on:
       modo:
         description: "¿Qué hacer?"
         type: choice
-        options: ["listar", "borrar_no_reels", "borrar_ids"]
+        options: ["listar", "borrar_imagenes", "borrar_no_reels", "borrar_ids"]
         default: "listar"
       ids:
         description: "Solo para borrar_ids: ids de Instagram separados por comas"
