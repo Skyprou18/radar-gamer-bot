@@ -2193,7 +2193,31 @@
       "titulo_original": "Un informático ha creado su propio GTA en Murcia, con un mundo abierto de 110 kilómetros que puedes jugar gratis",
       "titular": "Murcia Driver recrea un mapa de 110 kilómetros gratis",
       "facebook_id": "1469416036253963_122101390923573128",
-      "fecha": "2026-12-07 19:41 UTC"
+      "fecha": "2026-12-07 19:41 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796676831
+    },
+    {
+      "tema": "overwatch",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796676998,
+      "hora_utc": 20,
+      "id": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+      "url": "https://www.eurogamer.net/overwatch-bethesda-fallout-collaboration",
+      "fuente": "Eurogamer",
+      "titulo_original": "Overwatch confirms a collaboration with Bethesda's Fallout series, right in time for the shooter's new robot detective hero",
+      "titular": "Overwatch confirma colaboración con Fallout para su temporada seis",
+      "facebook_id": "122101437585573128",
+      "fecha": "2026-12-07 20:56 UTC",
+      "instagram_id": "17994438420081708"
     }
   ],
   "comentarios_vistos": [
@@ -2606,6 +2630,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796672545
+    },
+    "2026-12-07 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796677032
     }
   },
   "memes": [
