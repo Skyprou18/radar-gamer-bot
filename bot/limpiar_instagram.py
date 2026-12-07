@@ -58,20 +58,24 @@ def main() -> int:
     lineas = [f"Instagram: {len(todas)} publicaciones (modo {modo})", ""]
     reels = [m for m in todas if m.get("media_product_type") == "REELS"]
     otras = [m for m in todas if m.get("media_product_type") != "REELS"]
-    lineas.append(f"Reels: {len(reels)} · Otras (fotos/carruseles): {len(otras)}")
+    carr = sum(1 for m in otras if m.get("media_type") == "CAROUSEL_ALBUM")
+    lineas.append(f"Reels: {len(reels)} · Carruseles: {carr} · Fotos sueltas: {len(otras) - carr}")
     lineas.append("")
     for m in todas:
         es_reel = m.get("media_product_type") == "REELS"
         vistas = _vistas(m["id"], token) if (modo == "listar" and es_reel) else None
         m["_vistas"] = vistas
         texto = (m.get("caption") or "").splitlines()[0][:70] if m.get("caption") else ""
-        lineas.append(f"{'REEL ' if es_reel else 'OTRA '} {m['timestamp'][:16]}  id={m['id']}  "
+        tipo = "REEL " if es_reel else ("CARR " if m.get("media_type") == "CAROUSEL_ALBUM" else "FOTO ")
+        lineas.append(f"{tipo} {m['timestamp'][:16]}  id={m['id']}  "
                       f"vistas={vistas if vistas is not None else '-'}  ♥{m.get('like_count', 0)}  "
                       f"💬{m.get('comments_count', 0)}  {m.get('permalink', '')}  {texto}")
 
     a_borrar = []
     if modo == "borrar_no_reels":
         a_borrar = otras
+    elif modo == "borrar_imagenes":  # consejo 06/12: perfil limpio de imágenes sueltas; reels y carruseles se quedan
+        a_borrar = [m for m in otras if m.get("media_type") == "IMAGE"]
     elif modo == "borrar_ids":
         a_borrar = [m for m in todas if m["id"] in ids]
     borrados = 0
