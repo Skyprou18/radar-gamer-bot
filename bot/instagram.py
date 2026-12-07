@@ -108,6 +108,17 @@ def publicar_foto(archivo_imagen: str, mensaje: str) -> str:
     return _publicar_contenedor(ig, c["id"], token)
 
 
+def permite(formato: str) -> bool:
+    """¿Se sube este formato al FEED de Instagram? (config → publicacion.instagram_formatos: reel / carrusel /
+    imagen). Desde el 07/12/2026 el usuario quiere solo reels en el perfil; las historias no cuentan."""
+    from . import pagina
+    try:
+        formatos = (pagina.cargar_config().get("publicacion") or {}).get("instagram_formatos")
+    except Exception:
+        formatos = None
+    return formato in (formatos or ["reel", "carrusel", "imagen"])
+
+
 def publicar_carrusel(archivos: list[str], mensaje: str) -> str:
     """Carrusel de 2 a 10 imágenes (Instagram recorta todas a la proporción de la primera)."""
     ig = cuenta()
