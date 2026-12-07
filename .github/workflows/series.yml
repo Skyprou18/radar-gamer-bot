@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  issues: write     # avisos del vigilante del token
 
 concurrency:
   group: publicar        # la misma cola que las noticias: nunca dos publicaciones a la vez
@@ -42,6 +43,13 @@ jobs:
       - name: Instalar dependencias
         run: pip install -r requirements.txt
 
+      - name: Comprobar el token de Facebook (si está caducado, avisa y corta sin gastar IA)
+        if: inputs.prueba != true
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m bot.vigilar_token
       - name: Música de fondo (del repositorio privado)
         env:
           MUSICA_TOKEN: ${{ secrets.MUSICA_TOKEN }}
@@ -69,7 +77,7 @@ jobs:
           retention-days: 7
 
       - name: Guardar memoria de las series
-        if: success()
+        if: always()   # también si algo falló después de publicar: así nunca se repite
         run: |
           git config user.name "gaming-news-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
