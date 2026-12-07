@@ -813,6 +813,11 @@ def crear(post: dict, foto: Image.Image | None, destino: Path, musica: Path | No
         except Exception as exc:
             print(f"[aviso] No se pudo usar el tráiler ({exc}); se usan las fotos.")
             trailer_url = None
+    if not trailer_url and opciones.get("solo_video"):
+        # Decisión del usuario (07/12/2026): reels SOLO con vídeo real (Drive, biblioteca oficial, tráiler de
+        # tienda o clip de Twitch). Nada de reels hechos con fotos fijas: se prueba otra noticia o el respaldo.
+        print("[info] Sin vídeo real para esta noticia: no se hace reel con fotos (config reels.solo_video).")
+        return None
     if not trailer_url:
         if not fotos:
             fotos = reunir_fotos(foto, post["noticia"].url, capturas, relacionadas)
