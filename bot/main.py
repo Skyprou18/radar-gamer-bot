@@ -894,7 +894,7 @@ def publicar_en_instagram(config: dict, post: dict, reel, archivo, historia_img,
             if reel:
                 ig_post = instagram.publicar_reel(str(reel), post['mensaje'])
                 print(f"[ok] Reel publicado en Instagram: {ig_post}")
-            elif galeria:
+            elif galeria and instagram.permite("carrusel"):
                 ig_post = instagram.publicar_carrusel([archivo] + galeria, post['mensaje'])
                 print(f"[ok] Carrusel en Instagram: {ig_post}")
             elif "imagen" in config["publicacion"].get("instagram_formatos", ["reel", "carrusel", "imagen"]):
@@ -903,7 +903,7 @@ def publicar_en_instagram(config: dict, post: dict, reel, archivo, historia_img,
             else:
                 # Consejo del 06/12/2026: en Instagram la imagen sola tenía 0 vistas y ensucia el perfil.
                 # Solo reels y carruseles (la historia sí se sube).
-                print("[info] Instagram: la imagen sola no se sube (solo reels y carruseles); va la historia.")
+                print("[info] Instagram: en el perfil solo van reels (config instagram_formatos); va la historia.")
         except Exception as exc:
             print(f"[aviso] No se pudo publicar en Instagram ({exc}).")
     if historia_img or historia_mp4:
