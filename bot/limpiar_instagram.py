@@ -88,7 +88,8 @@ def main() -> int:
         ok = r.ok and "error" not in datos
         if not ok and "too many actions" in str(datos).lower():
             lineas.append("  [aviso] Instagram frenó el borrado por exceso de acciones: se para aquí. "
-                          "Vuelve a pulsar el botón en 1-2 horas para seguir.")
+                          "Vuelve a pulsar el botón en 24 h para seguir. Mensaje de Instagram: "
+                          + str((datos.get("error") or {}).get("message", datos))[:200])
             break
         time.sleep(4)  # sin prisa: muchas acciones seguidas hacen que Instagram bloquee un rato
         borrados += ok
