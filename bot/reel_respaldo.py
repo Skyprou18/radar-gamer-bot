@@ -98,8 +98,13 @@ def _twitch_token() -> str | None:
     if not (cid and secreto):
         return None
     r = requests.post("https://id.twitch.tv/oauth2/token", timeout=20,
-                      data={"client_id": cid, "client_secret": secreto, "grant_type": "client_credentials"})
-    return r.json().get("access_token") if r.ok else None
+                      data={"client_id": cid.strip(), "client_secret": secreto.strip(),
+                            "grant_type": "client_credentials"})
+    if not r.ok:
+        print(f"[aviso] Twitch rechazó las claves (HTTP {r.status_code}: {r.text[:120]}). Revisa "
+              "TWITCH_CLIENT_ID / TWITCH_CLIENT_SECRET: si pulsaste 'Nuevo secreto' otra vez, el anterior ya no vale.")
+        return None
+    return r.json().get("access_token")
 
 
 def _mp4_del_clip(slug: str) -> str | None:
