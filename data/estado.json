@@ -2233,7 +2233,31 @@
       "titulo_original": "Tim Sweeney Says Epic Is 'All in on AI' as Accusations Over Its Use in Fortnite Intensify",
       "titular": "Fortnite registra 19 millones de usuarios simultáneos y la IA se vuelve polémica",
       "facebook_id": "1469416036253963_122101460895573128",
-      "fecha": "2026-12-07 21:38 UTC"
+      "fecha": "2026-12-07 21:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796683044
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1796683160,
+      "hora_utc": 22,
+      "id": "https://kotaku.com/?p=2001005552",
+      "url": "https://kotaku.com/free-update-for-star-wars-galactic-racer-adds-a-ton-of-new-podracing-content-2001005552",
+      "fuente": "Kotaku",
+      "titulo_original": "Free Update For Star Wars: Galactic Racer Adds A Ton Of New Podracing Content",
+      "titular": "Star Wars: Galactic Racer añade 2 podracers y lobbies privados",
+      "facebook_id": "122101487955573128",
+      "fecha": "2026-12-07 22:39 UTC",
+      "instagram_id": "18079711910782979"
     }
   ],
   "comentarios_vistos": [
@@ -2656,6 +2680,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796679570
+    },
+    "2026-12-07 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796683191
     }
   },
   "memes": [
