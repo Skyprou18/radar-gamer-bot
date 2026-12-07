@@ -1,0 +1,42 @@
+name: Limpiar Instagram
+
+# Botón manual. "listar" no borra nada: enseña todas las publicaciones con sus vistas.
+# "borrar_no_reels" borra fotos y carruseles (deja solo los Reels). "borrar_ids" borra los ids indicados.
+# El borrado en Instagram es DEFINITIVO.
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "¿Qué hacer?"
+        type: choice
+        options: ["listar", "borrar_no_reels", "borrar_ids"]
+        default: "listar"
+      ids:
+        description: "Solo para borrar_ids: ids de Instagram separados por comas"
+        type: string
+        default: ""
+
+jobs:
+  limpiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml
+      - name: Limpiar
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          MODO: ${{ inputs.modo }}
+          IDS: ${{ inputs.ids }}
+        run: python -m bot.limpiar_instagram "$MODO" "$IDS"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: limpieza-instagram
+          path: data/ultima_limpieza_ig.txt
+          if-no-files-found: ignore
