@@ -13,6 +13,9 @@ from pathlib import Path
 
 NOMBRE = "ultima_borrador.json"   # empieza por "ultima_" → viaja solo en el Artifact de la prueba
 ARCHIVOS = ("archivo", "reel", "historia_img", "historia_mp4")
+# Decisión del usuario (07/12/2026): nada generado ANTES de este momento se publica (contenido viejo, de antes
+# de la biblioteca de vídeos de Drive). Los borradores sin fecha o anteriores se rechazan.
+CORTE = 1796673600   # 2026-12-07 20:00 UTC
 
 
 def guardar(contenido: dict, carpeta: Path) -> Path:
@@ -22,6 +25,8 @@ def guardar(contenido: dict, carpeta: Path) -> Path:
         if c.get(k):
             c[k] = Path(c[k]).name
     c["galeria"] = [Path(g).name for g in c.get("galeria") or []]
+    import time
+    c["creado"] = int(time.time())
     destino = Path(carpeta) / NOMBRE
     destino.write_text(json.dumps(c, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"[prueba] Borrador guardado ({'reel' if c.get('reel') else 'galería' if c['galeria'] else 'imagen'}"
@@ -48,6 +53,9 @@ def main() -> int:
         print("[error] No se encontró ningún borrador. Lanza antes una ejecución en 'Modo prueba'.")
         return 1
     c = cargar(carpeta)
+    if int(c.get("creado") or 0) < CORTE:
+        print("[info] Borrador generado antes del 07/12/2026 20:00 UTC: ya no se publica (solo contenido nuevo).")
+        return 0
     if not c.get("archivo"):
         print("[error] El borrador no tiene imagen; no se puede publicar.")
         return 1
