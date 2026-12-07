@@ -962,8 +962,9 @@ if __name__ == "__main__":
             print("\n[info] Reel de respaldo (clip de streamer / juego del momento).\n")
             if reel_respaldo.publicar(prueba_env):
                 codigo = 0
-        if codigo == SIN_REEL:
-            # Último recurso: la noticia más relevante aunque no pase el filtro de calidad (2 fotos bastan)
+        if codigo == SIN_REEL and not pagina.cargar_config().get("reels", {}).get("solo_video"):
+            # Último recurso: la noticia más relevante aunque no pase el filtro de calidad (2 fotos bastan).
+            # Con reels.solo_video no existe: un reel de fotos no es contenido de calidad.
             print("\n[info] Último recurso: reel con la noticia más relevante disponible.\n")
             os.environ["REEL_ULTIMO_RECURSO"] = "1"
             _SIN_REEL.clear()
