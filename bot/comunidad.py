@@ -383,3 +383,24 @@ def atender(config: dict, estado: dict, prueba: bool = False) -> int:
         state.guardar(estado)
     print(f"[info] Community manager: {hechos} comentario(s) atendido(s)" + (" (prueba)" if prueba else "") + ".")
     return hechos
+
+
+def contestar_todo(config: dict, estado: dict, prueba: bool = False, dias: int = 14, tandas: int = 15) -> int:
+    """Puesta al día de UNA vez (botón "Solo comentarios: contestar TODO"): atiende todos los comentarios
+    sin contestar de los últimos `dias` días en Facebook e Instagram, sin dejar ninguno "para que se vea
+    natural" (eso es solo para el día a día). Va de 15 en 15 para no saturar a la IA. No cambia config.yaml:
+    la siguiente ejecución normal vuelve sola a las probabilidades de siempre."""
+    c = dict(config.get("comunidad") or {})
+    c.update(activa=True, dias=dias, posts=400, max_por_ejecucion=15,
+             prob_respuesta_pregunta=1.0, prob_respuesta=1.0, prob_sin_like=0.0)
+    config = {**config, "comunidad": c}
+    total = 0
+    for i in range(tandas):
+        print(f"\n[info] Community manager — puesta al día, tanda {i + 1}:")
+        hechos = atender(config, estado, prueba=prueba)
+        total += hechos
+        if not hechos or prueba:  # en prueba no se marca nada como visto: una tanda basta para ver cómo va
+            break
+    print(f"\n[info] Puesta al día terminada: {total} comentario(s) atendido(s). "
+          "Desde la próxima ejecución, el community manager vuelve a su modo normal.")
+    return total
