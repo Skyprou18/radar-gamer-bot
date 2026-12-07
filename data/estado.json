@@ -2178,6 +2178,22 @@
       "facebook_id": "122101387005573128",
       "fecha": "2026-12-07 19:39 UTC",
       "instagram_id": "18054751409815756"
+    },
+    {
+      "tema": "gta",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 6,
+      "gancho_tipo": null,
+      "ts": 1796672489,
+      "hora_utc": 19,
+      "id": "https://www.3djuegos.com/pc/noticias/informatico-ha-creado-su-propio-gta-murcia-mundo-abierto-110-kilometros-que-puedes-jugar-gratis",
+      "url": "https://www.3djuegos.com/pc/noticias/informatico-ha-creado-su-propio-gta-murcia-mundo-abierto-110-kilometros-que-puedes-jugar-gratis",
+      "fuente": "3DJuegos",
+      "titulo_original": "Un informático ha creado su propio GTA en Murcia, con un mundo abierto de 110 kilómetros que puedes jugar gratis",
+      "titular": "Murcia Driver recrea un mapa de 110 kilómetros gratis",
+      "facebook_id": "1469416036253963_122101390923573128",
+      "fecha": "2026-12-07 19:41 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2585,6 +2601,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796672374
+    },
+    "2026-12-07 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796672545
     }
   },
   "memes": [
