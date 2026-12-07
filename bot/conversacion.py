@@ -112,7 +112,7 @@ def _ofertas_steam(usados: set[str], n: int = 4) -> list[dict]:
         if len(res) >= n:
             break
         appid = str(it.get("id"))
-        if appid in usados or int(it.get("discount_percent") or 0) < 40 or _NO_ES_JUEGO.search(it.get("name", "")):
+        if appid in usados or int(it.get("discount_percent") or 0) < 30 or _NO_ES_JUEGO.search(it.get("name", "")):
             continue
         try:
             ficha = requests.get("https://store.steampowered.com/api/appdetails", headers=H_UA, timeout=20,
@@ -163,7 +163,7 @@ def _imagen_portada_ofertas(n: int, gratis: int, destino: Path) -> Path:
     hoy = datetime.now(timezone.utc)
     d.text((W // 2, 520), "OFERTAS", font=imagen._fuente("Anton-Regular.ttf", 210), fill=BLANCO, anchor="ms")
     d.text((W // 2, 700), "DEL DÍA", font=imagen._fuente("Anton-Regular.ttf", 170), fill=VERDE, anchor="ms")
-    extra = f"{n} JUEGOS REBAJADOS" + (f" + {gratis} GRATIS" if gratis else "")
+    extra = " + ".join(x for x in ((f"{gratis} GRATIS" if gratis else ""), (f"{n} REBAJADOS" if n else "")) if x)
     _pastilla(d, W // 2, 790, extra, VERDE, tam=48, centro=True)
     d.text((W // 2, 1000), f"{_fecha(hoy).upper()}", font=imagen._fuente("Anton-Regular.ttf", 64), fill=BLANCO,
            anchor="ms")
@@ -171,6 +171,44 @@ def _imagen_portada_ofertas(n: int, gratis: int, destino: Path) -> Path:
            anchor="ms")
     lienzo.convert("RGB").save(destino, quality=92)
     return destino
+
+
+_TIENDAS_SERIAS = ("steam", "epic", "gog", "playstation", "ps4", "ps5", "xbox", "nintendo", "switch", "prime",
+                   "ubisoft", "ea app", "battle.net", "android", "ios")
+
+
+def _gratis_gamerpower(usados: set[str], ya: set[str], n: int = 2) -> list[dict]:
+    """Juegos REGALADOS en todas las plataformas (gamerpower.com, gratis y sin clave). Solo tiendas serias y
+    juegos que costaban 10 dólares o más: nada de sorteos de relleno."""
+    try:
+        lista = requests.get("https://www.gamerpower.com/api/giveaways", params={"type": "game", "sort-by": "popularity"},
+                             headers=H_UA, timeout=25).json()
+    except Exception:
+        return []
+    res = []
+    for g in lista if isinstance(lista, list) else []:
+        plataformas = str(g.get("platforms") or "")
+        titulo = re.sub(r"\s*\([^)]*\)\s*Giveaway$|\s*Giveaway$", "", str(g.get("title") or "")).strip()
+        try:
+            valor = float(str(g.get("worth") or "0").replace("$", ""))
+        except ValueError:
+            valor = 0.0
+        if (f"gp:{g.get('id')}" in usados or titulo.lower() in ya or valor < 10 or g.get("status") != "Active"
+                or not any(x in plataformas.lower() for x in _TIENDAS_SERIAS)
+                or re.search(r"indiegala|itch\.io", plataformas + str(g.get("title")), re.I)):
+            continue
+        hasta = None
+        if g.get("end_date") and g["end_date"] != "N/A":
+            try:
+                hasta = datetime.fromisoformat(g["end_date"]).replace(tzinfo=timezone.utc)
+            except ValueError:
+                pass
+        res.append({"id": f"gp:{g['id']}", "titulo": titulo, "plataforma": plataformas.replace("PC, ", ""),
+                    "valia": g.get("worth"), "hasta": hasta, "imagen": g.get("image") or g.get("thumbnail"),
+                    "url": g.get("open_giveaway_url") or g.get("gamerpower_url")})
+        if len(res) >= n:
+            break
+    return res
 
 
 def ofertas(config: dict, estado: dict, prueba: bool) -> bool:
@@ -186,23 +224,36 @@ def ofertas(config: dict, estado: dict, prueba: bool) -> bool:
         gratis = [g for g in _juegos_epic()[0] if f"epic:{g['id']}" not in usados][:2]
     except Exception:
         pass
-    if len(lista) + len(gratis) < 2:
-        print("[info] Ofertas: hoy no hay suficientes ofertas nuevas (≥40 %) para un carrusel.")
+    # Consejo 07/12: lo GRATIS va primero y de TODAS las plataformas (es lo que más se comparte)
+    otros = _gratis_gamerpower(usados, {g["titulo"].lower() for g in gratis})
+    if len(lista) + len(gratis) + len(otros) < 2:
+        print("[info] Ofertas: hoy no hay suficientes ofertas nuevas para un carrusel.")
         return False
-    archivos = [_imagen_portada_ofertas(len(lista), len(gratis), datos / "conversacion_0.jpg")]
+    archivos = [_imagen_portada_ofertas(len(lista), len(gratis) + len(otros), datos / "conversacion_0.jpg")]
     from .series import _imagen_epic
     for i, g in enumerate(gratis):
         archivos.append(_imagen_epic(g, datos / f"conversacion_g{i}.jpg"))
+    for i, g in enumerate(otros):
+        arte = _bajar(g["imagen"]) if g.get("imagen") else None
+        if arte:
+            pie = f"{g['plataforma']} · antes {g['valia']}" + (f" · hasta el {_fecha(g['hasta'])}" if g.get("hasta") else "")
+            archivos.append(_imagen_caja(arte, g["titulo"], datos / f"conversacion_p{i}.jpg", pastilla="¡GRATIS!",
+                                         pie=pie))
     for i, o in enumerate(lista):
         archivos.append(_imagen_oferta(o, datos / f"conversacion_{i + 1}.jpg"))
-    lineas = ["🔥 OFERTAS DEL DÍA: lo que vale la pena comprar hoy (precios de Steam en México)"]
+    lineas = ["🎁 GRATIS Y 🔥 OFERTAS DEL DÍA: lo que vale la pena reclamar y comprar hoy"]
     for g in gratis:
         lineas.append(f"🎁 {g['titulo']}: GRATIS en Epic Games Store hasta el {_fecha(g['hasta'])}")
+    for g in otros:
+        hasta = f" hasta el {_fecha(g['hasta'])}" if g.get("hasta") else ""
+        lineas.append(f"🎁 {g['titulo']}: GRATIS en {g['plataforma']} (antes {g['valia']}){hasta}")
+    if lista:
+        lineas.append("Ofertas de Steam (precios en México):")
     for o in lista:
         hasta = f", hasta el {_fecha(o['hasta'])}" if o.get("hasta") else ""
         lineas.append(f"🎮 {o['titulo']}: -{o['dto']} % → {o['ahora']} (antes {o['antes']}){hasta}")
     lineas += ["👉 ¿Cuál te llevarías tú? Y si ya jugaste alguno, ¿lo recomiendas o es humo?",
-               "📌 Cada día a esta hora, las mejores ofertas. Guárdalo para cuando cobres 😉",
+               "📌 Lo gratis y las mejores ofertas, todos los días. Guárdalo y pásaselo a quien le sirva 😉",
                _hashtags(["OfertasSteam", "JuegosBaratos", "Steam"])]
     mensaje = "\n\n".join(lineas)
     if prueba:
@@ -217,7 +268,7 @@ def ofertas(config: dict, estado: dict, prueba: bool) -> bool:
     except Exception as exc:
         print(f"[aviso] Instagram no aceptó el carrusel ({exc}).")
     estado = state.cargar()
-    _apuntar(estado, "ofertas", [o["id"] for o in lista] + [f"epic:{g['id']}" for g in gratis])
+    _apuntar(estado, "ofertas", [o["id"] for o in lista] + [f"epic:{g['id']}" for g in gratis] + [g["id"] for g in otros])
     _registrar(estado, "ofertas", f"{datetime.now(timezone.utc):%Y-%m-%d}", "Ofertas del día",
                "Ofertas del día", "https://store.steampowered.com/specials", "Steam", fb)
     state.guardar(estado)
@@ -260,9 +311,12 @@ def debate(config: dict, estado: dict, prueba: bool) -> bool:
         print("[aviso] Debate: el texto pedía interacción forzada (engagement bait); no se publica.")
         return False
     foto = imagen.obtener_foto(None, p["url"])
-    archivo = imagen.crear_imagen(pregunta, p.get("fuente") or "", p["url"], None, "DEBATE",
-                                  destino=pagina.datos_dir() / "conversacion_debate.jpg", foto=foto,
-                                  sin_foto=foto is None)
+    destino = pagina.datos_dir() / "conversacion_debate.jpg"
+    if foto is not None:  # diseño propio de conversación: que no parezca otra noticia en el feed
+        archivo = _imagen_caja(foto, pregunta, destino, pastilla="DEBATE")
+    else:
+        archivo = imagen.crear_imagen(pregunta, p.get("fuente") or "", p["url"], None, "DEBATE",
+                                      destino=destino, sin_foto=True)
     mensaje = "\n\n".join([
         f"🗣️ DEBATE: {pregunta}", str(d.get("contexto") or "").strip(),
         f"✅ Unos dicen: {str(d.get('postura_a') or '').strip()}",
@@ -325,7 +379,8 @@ def _resumen_wiki(titulo: str) -> dict | None:
     return {"titulo": limpio, "extracto": texto, "imagen": img,
             "url": pagina_es or (en.get("content_urls") or {}).get("desktop", {}).get("page") or ""}
 
-def _imagen_nostalgia(portada: Image.Image, titular: str, destino: Path) -> Path:
+def _imagen_caja(portada: Image.Image, titular: str, destino: Path, pastilla: str = "NOSTALGIA",
+                 pie: str = "") -> Path:
     """La "caja del juego": la portada (en Wikipedia es pequeña, ~250 px) centrada a un tamaño que no se
     pixela, sobre ella misma difuminada. Nunca estirada a pantalla completa."""
     from PIL import ImageFilter
@@ -346,7 +401,9 @@ def _imagen_nostalgia(portada: Image.Image, titular: str, destino: Path) -> Path
     d = ImageDraw.Draw(fondo)
     _marca(d)
     arriba = _texto_ajustado(d, titular, W // 2, 1230, W - 110, 96, 56, BLANCO, max_lineas=3)
-    _pastilla(d, W // 2, arriba - 40, "NOSTALGIA", VERDE, tam=40, centro=True)
+    _pastilla(d, W // 2, arriba - 40, pastilla, VERDE, tam=40, centro=True)
+    if pie:
+        d.text((W // 2, 1300), pie, font=imagen._fuente("BarlowCondensed-SemiBold.ttf", 36), fill=BLANCO, anchor="ms")
     fondo.convert("RGB").save(destino, quality=92)
     return destino
 
@@ -366,10 +423,10 @@ def nostalgia(config: dict, estado: dict, prueba: bool) -> bool:
         arte = _bajar(w["imagen"])
         if not arte:
             continue
-        archivo = _imagen_nostalgia(arte, str(d["titular"]), pagina.datos_dir() / "conversacion_nostalgia.jpg")
+        archivo = _imagen_caja(arte, str(d["titular"]), pagina.datos_dir() / "conversacion_nostalgia.jpg")
         mensaje = "\n\n".join([
             f"🕹️ {str(d['titular']).strip()}", str(d["texto"]).strip(), f"👉 {str(d.get('pregunta') or '').strip()}",
-            "📌 Cada semana, un clásico que nos marcó.", "📚 Datos: Wikipedia",
+            "📌 Muy pronto, otro clásico que nos marcó.", "📚 Datos: Wikipedia",
             _hashtags(d.get("hashtags") or [], ("#RetroGaming", "#gaming"))])
         if prueba:
             print(f"[prueba] Nostalgia en {archivo} (no se publica)\n{mensaje}")
