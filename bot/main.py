@@ -928,6 +928,10 @@ def _franja_automatica():
         sys.exit(0)
     k, tipo = franja
     os.environ["QUE_PUBLICAR"] = "Solo reel" if tipo == "reel" else "Noticia + historia"
+    # Franjas de conversación (consejo 07/12/2026): ofertas, debate o nostalgia en vez de una noticia
+    formato = ((config.get("horario") or {}).get("conversacion") or {}).get(k[11:16])
+    if tipo == "post" and formato:
+        os.environ["QUE_PUBLICAR"] = f"Conversación: {formato}"
     print(f"[info] Horario: toca la franja {k} → {os.environ['QUE_PUBLICAR']}.")
     return k, len(estado.get("publicadas", []))
 
@@ -978,7 +982,18 @@ if __name__ == "__main__":
         return codigo
 
     try:
-        if os.environ.get("QUE_PUBLICAR", "").lower().startswith("todo"):
+        _qp = os.environ.get("QUE_PUBLICAR", "")
+        if _qp.lower().startswith(("conversación", "conversacion")):
+            from . import conversacion
+            _prueba = os.environ.get("MODO_PRUEBA", "").lower() in ("1", "true", "si", "sí") or "--prueba" in sys.argv
+            _formato = _qp.split(":", 1)[1].strip() if ":" in _qp else "auto"
+            if conversacion.publicar(_formato, _prueba):
+                codigo = 0
+            else:
+                print("\n[info] Conversación sin material hoy: en esta franja va una noticia normal.\n")
+                os.environ["QUE_PUBLICAR"] = "Noticia + historia"
+                codigo = _ejecutar()
+        elif os.environ.get("QUE_PUBLICAR", "").lower().startswith("todo"):
             # Modo Todo: post + historia con la mejor NOTICIA, y aparte el mejor REEL (pueden ser de temas
             # distintos: así el reel no depende de que esa noticia tenga vídeo)
             print("[info] Modo TODO: primero post + historia, después un reel (cada uno con su mejor material).")
