@@ -436,6 +436,17 @@ def _brillo_trailer(url: str) -> list[tuple[float, float]]:
 
 
 OSCURO = 45          # brillo medio por debajo del cual un fotograma cuenta como "pantalla negra"
+NEGRO_REAL = 20      # el negro de vídeo es ~16: por debajo de esto es pantalla negra siempre
+
+
+def _umbral_oscuro(muestras: list[tuple[float, float]]) -> float:
+    """Umbral de "negro" según el propio tráiler: en uno de terror (RE, Silent Hill) TODO es oscuro y con
+    45 fijo se tiraba entero. Se rebaja hasta la mitad de su brillo típico, sin bajar del negro real."""
+    brillos = sorted(y for _, y in muestras)
+    if not brillos:
+        return OSCURO
+    mediana = brillos[len(brillos) // 2]
+    return max(NEGRO_REAL, min(OSCURO, mediana * 0.7))
 MIN_LUZ = 0.65       # el tramo elegido debe tener al menos este % de fotogramas con imagen
 
 
@@ -446,12 +457,13 @@ def _mejor_tramo(muestras: list[tuple[float, float]], dur: float, necesita: floa
     hasta = dur - necesita - min(8.0, dur * 0.06)
     if hasta < desde:  # tráiler corto: lo que quepa
         desde, hasta = 2.0, max(2.0, dur - necesita)
+    umbral = _umbral_oscuro(muestras)
     mejor, nota_mejor, luz_mejor = None, -1.0, 0.0
     inicio = desde
     while inicio <= hasta + 0.01:
         tramo = [y for t, y in muestras if inicio <= t <= inicio + necesita]
         if len(tramo) >= 3:
-            luz = sum(y >= OSCURO for y in tramo) / len(tramo)
+            luz = sum(y >= umbral for y in tramo) / len(tramo)
             # Desempate: preferir el primer tercio del tráiler (suele ser lo más espectacular)
             nota = luz - 0.08 * abs(inicio - dur * 0.25) / dur
             if nota > nota_mejor:
@@ -509,13 +521,14 @@ def _tramos_cortos(muestras: list[tuple[float, float]], dur: float, necesita: fl
     largo = necesita / n
     desde = max(6.0, dur * 0.10)
     hasta = dur - largo - min(8.0, dur * 0.06)
+    umbral = _umbral_oscuro(muestras)
     candidatos = []
     s = desde
     while s <= hasta:
         tramo = [y for t, y in muestras if s - 0.5 <= t <= s + largo + 0.5]
         if tramo:
             # Ni pantallas negras ni destellos en blanco: solo imagen "normal"
-            luz = sum(OSCURO <= y <= BLANCO for y in tramo) / len(tramo)
+            luz = sum(umbral <= y <= BLANCO for y in tramo) / len(tramo)
             if luz >= 0.99:
                 candidatos.append((min(sum(tramo) / len(tramo), 150), s))
         s += 1.0
