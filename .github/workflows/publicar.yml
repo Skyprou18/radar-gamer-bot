@@ -128,7 +128,9 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: imagen-del-post
-          path: data/ultima_*
+          path: |
+            data/ultima_*
+            data/conversacion_*
           if-no-files-found: ignore
           retention-days: 7
 
