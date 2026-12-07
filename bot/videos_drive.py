@@ -79,10 +79,11 @@ def _juego_del_archivo(nombre: str) -> set[str]:
     return _tokens(partes[1].replace("-", " ")) if nombre.startswith("oficial_") and len(partes) >= 3 else set()
 
 
-def _otra_entrega(texto: str, saga: set[str], video: str) -> bool:
+def _otra_entrega(texto: str, saga: set[str], video: str, juego_carpeta: set[str] | None = None) -> bool:
     """True si el vídeo es de un juego concreto de la saga y la noticia habla de OTRO juego de esa saga.
-    Ej.: vídeo de RE Requiem + noticia "Resident Evil Code Veronica remake" → True (no se usa)."""
-    juego = _juego_del_archivo(video)
+    Ej.: vídeo de RE Requiem + noticia "Resident Evil Code Veronica remake" → True (no se usa).
+    juego_carpeta: para vídeos sin etiqueta dentro de la carpeta de un juego concreto (el juego = la carpeta)."""
+    juego = _juego_del_archivo(video) or (juego_carpeta or set())
     distintivos = juego - saga - _GENERICAS_JUEGO
     if not distintivos:
         return False   # vídeo genérico de la saga (o grabado por el usuario sin etiqueta)
@@ -93,12 +94,14 @@ def _otra_entrega(texto: str, saga: set[str], video: str) -> bool:
         return True       # la noticia ni nombra la saga: un vídeo de un juego concreto sería un invento
     # Primero: ¿nombra OTRA entrega ("Resident Evil Veronica", "Resident Evil 4")? Entonces no, aunque la
     # noticia mencione de pasada el juego del vídeo ("…por el feedback de Requiem").
+    # Manda la PRIMERA vez que se nombra una entrega concreta (normalmente el titular): "GTA 6 … como en
+    # GTA V" es de GTA 6; "Resident Evil Veronica … por Requiem" es de Veronica.
     n = len(saga)
     for i in range(len(palabras_lista) - n):
         if set(palabras_lista[i:i + n]) == saga:
             siguiente = palabras_lista[i + n]
-            if siguiente not in _NEUTRAS and siguiente not in saga and siguiente not in distintivos:
-                return True
+            if siguiente not in _NEUTRAS and siguiente not in saga:
+                return siguiente not in distintivos
     return False
 
 
@@ -157,14 +160,15 @@ def elegir(texto_noticia: str, carpeta_datos: Path) -> dict | None:
         exacta = not es_franquicia and "general" not in _tokens(carpetas[cid]["nombre"])
         for grupo in grupos:
             libres = [v for v in grupo if v["id"] not in usados]
-            if not (exacta and grupo is not generales):
-                # carpeta General/de saga: nunca el vídeo de OTRA entrega (RE Requiem ≠ RE Code Veronica)
-                malo = (lambda v: _de_otro_juego(texto_noticia, v["name"])) if exacta else \
-                       (lambda v: _otra_entrega(texto_noticia, saga, v["name"]))
-                descartados = [v for v in libres if malo(v)]
-                if descartados:
-                    print(f"[info] Vídeos de Drive: {len(descartados)} descartados por ser de otro juego de la saga.")
-                libres = [v for v in libres if v not in descartados]
+            # Nunca el vídeo de OTRA entrega de la saga (RE Requiem ≠ RE Code Veronica), ni aunque la noticia
+            # mencione de pasada el juego del vídeo y por eso haya encajado su carpeta.
+            juego_carpeta = _tokens(carpetas[cid]["nombre"]) if exacta and grupo is not generales else None
+            descartados = [v for v in libres
+                           if _otra_entrega(texto_noticia, saga, v["name"], juego_carpeta)
+                           or (exacta and grupo is generales and _de_otro_juego(texto_noticia, v["name"]))]
+            if descartados:
+                print(f"[info] Vídeos de Drive: {len(descartados)} descartados por ser de otro juego de la saga.")
+            libres = [v for v in libres if v not in descartados]
             if not libres:
                 continue
             v = random.choice(libres)
