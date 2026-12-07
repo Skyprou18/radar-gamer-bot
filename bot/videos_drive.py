@@ -64,6 +64,51 @@ def _en_arbol(cid: str, carpetas: dict, videos: dict) -> list:
     return res
 
 
+# Palabras que pueden ir tras el nombre de la saga sin señalar OTRA entrega ("Resident Evil recibe…")
+_NEUTRAS = {"de", "del", "la", "el", "los", "las", "y", "e", "en", "con", "para", "por", "que", "se", "su", "sus",
+            "a", "al", "un", "una", "es", "ya", "no", "o", "lo", "como", "sobre", "tras", "sin", "mas", "pero",
+            "the", "of", "and", "game", "games", "juego", "juegos", "saga", "serie", "franquicia", "fans", "nuevo",
+            "nueva", "nuevos", "trailer", "tráiler", "anuncio", "anuncia", "llega", "llegara", "recibe", "tendra",
+            "tiene", "celebra", "cumple", "anos", "aniversario", "pelicula", "serie", "general"}
+_GENERICAS_JUEGO = {"the", "of", "part", "remastered", "edition", "enhanced", "definitive", "game", "year", "ii", "2"}
+
+
+def _juego_del_archivo(nombre: str) -> set[str]:
+    """Tokens del juego real de un vídeo de la biblioteca (oficial_steam__resident-evil-requiem__x.mp4)."""
+    partes = nombre.split("__")
+    return _tokens(partes[1].replace("-", " ")) if nombre.startswith("oficial_") and len(partes) >= 3 else set()
+
+
+def _otra_entrega(texto: str, saga: set[str], video: str) -> bool:
+    """True si el vídeo es de un juego concreto de la saga y la noticia habla de OTRO juego de esa saga.
+    Ej.: vídeo de RE Requiem + noticia "Resident Evil Code Veronica remake" → True (no se usa)."""
+    juego = _juego_del_archivo(video)
+    distintivos = juego - saga - _GENERICAS_JUEGO
+    if not distintivos:
+        return False   # vídeo genérico de la saga (o grabado por el usuario sin etiqueta)
+    palabras_lista = [
+        _ROMANOS.get(p, p) for p in re.findall(
+            r"[a-z0-9]+", unicodedata.normalize("NFKD", texto or "").encode("ascii", "ignore").decode().lower())]
+    if distintivos & set(palabras_lista):
+        return False   # la noticia nombra justo ese juego
+    if not saga & set(palabras_lista):
+        return True       # la noticia ni nombra la saga: un vídeo de un juego concreto sería un invento
+    n = len(saga)
+    for i in range(len(palabras_lista) - n):
+        if set(palabras_lista[i:i + n]) == saga:
+            siguiente = palabras_lista[i + n]
+            if siguiente not in _NEUTRAS and siguiente not in saga:
+                return True   # "Resident Evil CODE…", "Resident Evil 4…": otra entrega
+    return False
+
+
+def _de_otro_juego(texto: str, video: str) -> bool:
+    """Para noticias de un juego concreto (carpeta exacta sin vídeos libres): el vídeo de la General solo vale
+    si es de ese mismo juego o es genérico."""
+    distintivos = _juego_del_archivo(video) - _GENERICAS_JUEGO
+    return bool(distintivos) and not (distintivos & _tokens(texto))
+
+
 def _usados_recientes() -> set[str]:
     try:
         from . import state
@@ -108,8 +153,18 @@ def elegir(texto_noticia: str, carpeta_datos: Path) -> dict | None:
                      for v in videos.get(k, [])]
         grupos = ([generales, _en_arbol(cid, carpetas, videos)] if es_franquicia
                   else [_en_arbol(cid, carpetas, videos), generales])
+        saga = _tokens(carpetas[franquicia]["nombre"]) - {"general"}
+        exacta = not es_franquicia and "general" not in _tokens(carpetas[cid]["nombre"])
         for grupo in grupos:
             libres = [v for v in grupo if v["id"] not in usados]
+            if not (exacta and grupo is not generales):
+                # carpeta General/de saga: nunca el vídeo de OTRA entrega (RE Requiem ≠ RE Code Veronica)
+                malo = (lambda v: _de_otro_juego(texto_noticia, v["name"])) if exacta else \
+                       (lambda v: _otra_entrega(texto_noticia, saga, v["name"]))
+                descartados = [v for v in libres if malo(v)]
+                if descartados:
+                    print(f"[info] Vídeos de Drive: {len(descartados)} descartados por ser de otro juego de la saga.")
+                libres = [v for v in libres if v not in descartados]
             if not libres:
                 continue
             v = random.choice(libres)
