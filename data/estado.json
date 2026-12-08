@@ -2603,7 +2603,30 @@
       "titulo_original": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
       "titular": "GTA VI llega a Samsung Smart TV sin consola",
       "facebook_id": "1469416036253963_122102373249573128",
-      "fecha": "2026-12-08 21:40 UTC"
+      "fecha": "2026-12-08 21:40 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796769452
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796769699,
+      "hora_utc": 22,
+      "id": "twitch:AmazonianResourcefulVanillaFrankerZ-N8hDfialWL0TWV3l",
+      "url": "https://www.twitch.tv/bewitching/clip/AmazonianResourcefulVanillaFrankerZ-N8hDfialWL0TWV3l",
+      "fuente": "Twitch (Bewitching)",
+      "titulo_original": "LvL 25  & we be back  𝓵𝓮𝓽'𝓼 𝓰o ❗",
+      "titular": "Bewitching llega al nivel 25 y regresa con todo",
+      "facebook_id": "122102409915573128",
+      "fecha": "2026-12-08 22:41 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3096,6 +3119,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796766037
+    },
+    "2026-12-08 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796769732
     }
   },
   "memes": [
@@ -3487,6 +3515,11 @@
       "tipo": "steam",
       "id": "4150720",
       "ts": 1796740945
+    },
+    {
+      "tipo": "twitch",
+      "id": "AmazonianResourcefulVanillaFrankerZ-N8hDfialWL0TWV3l",
+      "ts": 1796769732
     }
   ],
   "huellas_imagenes": [
