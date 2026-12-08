@@ -2403,6 +2403,23 @@
       "facebook_id": "122102058609573128",
       "fecha": "2026-12-08 14:24 UTC",
       "instagram_id": "18103136177396816"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796740914,
+      "hora_utc": 14,
+      "id": "steam:4150720:2026-12-08",
+      "url": "https://store.steampowered.com/app/4150720/",
+      "fuente": "Steam",
+      "titulo_original": "PUKEY GODDESS SHOT TRICK",
+      "titular": "PUKEY GODDESS SHOT TRICK lo más vendido en Steam",
+      "facebook_id": "122102066961573128",
+      "fecha": "2026-12-08 14:41 UTC",
+      "instagram_id": "18121457324591558"
     }
   ],
   "comentarios_vistos": [
@@ -2855,6 +2872,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796704790
+    },
+    "2026-12-08 14:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796740945
     }
   },
   "memes": [
@@ -3232,6 +3254,11 @@
       "tipo": "steam",
       "id": "108600",
       "ts": 1796698809
+    },
+    {
+      "tipo": "steam",
+      "id": "4150720",
+      "ts": 1796740945
     }
   ],
   "huellas_imagenes": [
@@ -3257,6 +3284,17 @@
       "h": [
         "2333111495373364750",
         "217237109099000048"
+      ]
+    },
+    {
+      "ts": 1796740914,
+      "h": [
+        "651670654363625315",
+        "13978031057745490992",
+        "36046652235907070",
+        "16847798268476834039",
+        "9421150286971139",
+        "17861663150244430723"
       ]
     }
   ],
