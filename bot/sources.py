@@ -100,6 +100,29 @@ def buscar_tema(tema: str, claves: list[str] | None = None, max_horas: float = 7
     return recientes[:15]
 
 
+def de_youtube(video_id: str, canal_id: str, canal: str = "") -> Noticia | None:
+    """La noticia ES el vídeo oficial recién subido (vigía de tráilers, consejo 08/12/2026): título y descripción
+    del RSS público del canal oficial y su miniatura oficial. Así se publica antes de que lo cuenten los medios."""
+    try:
+        feed = feedparser.parse(requests.get("https://www.youtube.com/feeds/videos.xml",
+                                             params={"channel_id": canal_id}, timeout=20,
+                                             headers={"User-Agent": USER_AGENT}).content)
+    except Exception as exc:
+        print(f"[aviso] No se pudo leer el canal oficial de YouTube: {exc}")
+        return None
+    for e in feed.entries:
+        if e.get("yt_videoid") == video_id:
+            fecha = e.get("published_parsed")
+            return Noticia(id=f"yt:{video_id}", titulo=_limpiar(e.get("title", ""), 200),
+                           resumen=_limpiar(e.get("summary", ""), 1500),
+                           url=f"https://www.youtube.com/watch?v={video_id}",
+                           fuente=canal or feed.feed.get("title", "YouTube"),
+                           publicada_ts=calendar.timegm(fecha) if fecha else time.time(),
+                           imagen=f"https://i.ytimg.com/vi/{video_id}/maxresdefault.jpg")
+    print(f"[aviso] El vídeo {video_id} ya no está entre los últimos del canal.")
+    return None
+
+
 # Artículos patrocinados o de publicidad (p. ej. dexerto.com/sponsored/…): nunca se publican
 _PATROCINADO_RE = re.compile(r"/(sponsored|partner(-content)?|promoted|patrocinado|publirreportaje|advertorial)/", re.I)
 
