@@ -60,7 +60,9 @@ def _ficha_steam(config: dict, juego: str, noticia=None):
         from . import videos_drive
         propio = videos_drive.elegir(f"{juego} {noticia.titulo if noticia is not None else ''}",
                                      pagina.datos_dir())
-        if propio and ("oficial_cine__" in str(propio.get("trailer"))) == cine:
+        # Un tráiler de cine solo encaja si la noticia nombra la película ENTERA (nombre de su carpeta), así
+        # que vale aunque la noticia no parezca "de cine"; en noticias de cine, nunca vídeos de juegos.
+        if propio and (not cine or "oficial_cine__" in str(propio.get("trailer"))):
             return propio
     except Exception as exc:
         print(f"[aviso] Vídeos de Drive: {str(exc)[:120]}")
