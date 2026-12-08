@@ -52,18 +52,21 @@ def _ficha_steam(config: dict, juego: str, noticia=None):
     noticias de cine o series (Star Wars: Starfighter, la película, sacó el tráiler de un juego de 2001)."""
     if not juego or not config.get("steam", True):
         return None
-    if noticia is not None and es_cine_o_serie(noticia):
-        print("[info] Noticia de cine/series: no se busca tráiler en Steam (sería de otro producto).")
-        return None
-    # 0) Vídeo PROPIO del usuario en Drive (Reels para Facebook/<Franquicia>/<Juego>): lo más original
+    cine = noticia is not None and es_cine_o_serie(noticia)
+    # 0) Vídeo PROPIO del usuario en Drive (Reels para Facebook/<Franquicia>/<Juego>): lo más original.
+    #    Tráileres de películas (08/12/2026, decisión del usuario): solo los puestos a mano en Drive con
+    #    nombre "oficial_cine__<pelicula>__…"; nunca salen en noticias de juegos ni al revés.
     try:
         from . import videos_drive
         propio = videos_drive.elegir(f"{juego} {noticia.titulo if noticia is not None else ''}",
                                      pagina.datos_dir())
-        if propio:
+        if propio and ("oficial_cine__" in str(propio.get("trailer"))) == cine:
             return propio
     except Exception as exc:
         print(f"[aviso] Vídeos de Drive: {str(exc)[:120]}")
+    if cine:
+        print("[info] Noticia de cine/series: no se busca tráiler en Steam (sería de otro producto).")
+        return None
     streamers = {" ".join(str(s).lower().split()) for s in config.get("streamers_masivos", [])}
     if " ".join(juego.lower().split()) in streamers:
         # "Ninja" (el streamer) encontró en Steam el tráiler de Ninja Gaiden 4 (06/12/2026): con un streamer
