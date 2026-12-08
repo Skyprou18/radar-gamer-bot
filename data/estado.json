@@ -1190,7 +1190,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": "pokemon",
@@ -1212,7 +1212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": "street fighter",
@@ -1250,7 +1250,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": "ninja",
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -2020,7 +2020,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -2058,7 +2058,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -2096,7 +2096,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "tema": null,
@@ -2133,7 +2133,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796672253
+      "medido_ts": 1796690262
     },
     {
       "id": "historia:986835314216909",
@@ -2200,7 +2200,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796676831
+      "medido_ts": 1796690262
     },
     {
       "tema": "overwatch",
@@ -2258,6 +2258,23 @@
       "facebook_id": "122101487955573128",
       "fecha": "2026-12-07 22:39 UTC",
       "instagram_id": "18079711910782979"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796690414,
+      "hora_utc": 0,
+      "id": "steam:2668510:2026-12-08",
+      "url": "https://store.steampowered.com/app/2668510/",
+      "fuente": "Steam",
+      "titulo_original": "Red Dead Redemption",
+      "titular": "Red Dead Redemption con un descuento imperdible",
+      "facebook_id": "122101547763573128",
+      "fecha": "2026-12-08 00:40 UTC",
+      "instagram_id": "18189441790427070"
     }
   ],
   "comentarios_vistos": [
@@ -2685,6 +2702,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796683191
+    },
+    "2026-12-08 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796690445
     }
   },
   "memes": [
@@ -3034,21 +3056,29 @@
       "tipo": "steam",
       "id": "4435490",
       "ts": 1796596995
+    },
+    {
+      "tipo": "steam",
+      "id": "2668510",
+      "ts": 1796690445
     }
   ],
   "huellas_imagenes": [
-    {
-      "ts": 1796596967,
-      "h": [
-        "288477226158981119"
-      ]
-    },
     {
       "ts": 1796672343,
       "h": [
         "177459508111934512",
         "9295737545149116415",
         "35176642154797092"
+      ]
+    },
+    {
+      "ts": 1796690414,
+      "h": [
+        "18435418845234849767",
+        "17070583139860017398",
+        "4674984644119087047",
+        "13739003465820823070"
       ]
     }
   ]
