@@ -2290,7 +2290,31 @@
       "titulo_original": "‘Spite Coding’ Girlfriend Makes Mission App To Get GTA 6-Obsessed Boyfriends To Do Chores IRL",
       "titular": "Chica crea app estilo GTA 6 para que su novio haga las tareas",
       "facebook_id": "1469416036253963_122101580517573128",
-      "fecha": "2026-12-08 01:38 UTC"
+      "fecha": "2026-12-08 01:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796697451
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796697560,
+      "hora_utc": 2,
+      "id": "urn:uuid:cd51a78c-9c09-4976-a85c-aaa21f23cb56",
+      "url": "https://blog.playstation.com/2026/12/07/ananta-launches-on-ps5-january-15-2027-new-gameplay-revealed/",
+      "fuente": "PlayStation Blog",
+      "titulo_original": "Ananta launches on PS5 January 15, 2027, new gameplay revealed",
+      "titular": "Ananta llega a PS5 el 15 de enero de 2027",
+      "facebook_id": "122101607799573128",
+      "fecha": "2026-12-08 02:39 UTC",
+      "instagram_id": "18089645756708364"
     }
   ],
   "comentarios_vistos": [
@@ -2728,6 +2752,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796693951
+    },
+    "2026-12-08 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796697592
     }
   },
   "memes": [
