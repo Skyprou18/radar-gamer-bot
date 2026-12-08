@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": "ninja",
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -2020,7 +2020,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -2058,7 +2058,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -2096,7 +2096,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -2133,7 +2133,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "id": "historia:986835314216909",
@@ -2200,7 +2200,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": "overwatch",
@@ -2240,7 +2240,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -2297,7 +2297,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": null,
@@ -2368,7 +2368,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796739227
+      "medido_ts": 1796751461
     },
     {
       "tema": "fortnite",
@@ -2494,6 +2494,22 @@
       "facebook_id": "122102146557573128",
       "fecha": "2026-12-08 16:41 UTC",
       "instagram_id": "18037202516914226"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "geek",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796751524,
+      "hora_utc": 17,
+      "id": "https://www.vidaextra.com/aventura-plataformas/descubren-mensaje-anti-ia-nuevo-rayman-parece-dardo-ubisoft-jamas-alcanzareis-nivel-amor-alma-pasion",
+      "url": "https://www.vidaextra.com/aventura-plataformas/descubren-mensaje-anti-ia-nuevo-rayman-parece-dardo-ubisoft-jamas-alcanzareis-nivel-amor-alma-pasion",
+      "fuente": "VidaExtra",
+      "titulo_original": "Descubren un mensaje anti-IA en el nuevo Rayman y parece un dardo contra Ubisoft: \"Jamás alcanzaréis el mismo nivel de amor, alma y pasión\"",
+      "titular": "Rayman Legends: Retold revela mensaje anti‑IA en PS5 y PC",
+      "facebook_id": "1469416036253963_122102180607573128",
+      "fecha": "2026-12-08 17:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2961,6 +2977,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796748126
+    },
+    "2026-12-08 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796751560
     }
   },
   "memes": [
