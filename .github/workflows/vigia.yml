@@ -1,0 +1,36 @@
+name: Vigía de tráilers
+
+# Consejo 08/12/2026 (data/research/consejo_2026-12-08_llegar-primero.md): cada 10 min mira los canales oficiales
+# de YouTube SIN IA. Si sale un tráiler de una franquicia gorda, lanza el post ÚLTIMA HORA y avisa al móvil.
+# Lo despierta cron-job.org (POST .../actions/workflows/vigia.yml/dispatches, cada 10 min de 8 a 23 h México);
+# este cron es solo el respaldo (GitHub se salta muchas ejecuciones).
+on:
+  schedule:
+    - cron: "3,23,43 0-5,14-23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: write
+
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+
+jobs:
+  vigia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml feedparser pillow
+      - name: Mirar los canales oficiales
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m bot.vigia
