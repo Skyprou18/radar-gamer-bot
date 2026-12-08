@@ -229,3 +229,29 @@ canales_youtube:
   - { nombre: "Bethesda",             id: "UCvZHe-SP3xC7DdOk4Ri8QBw" }
   - { nombre: "SEGA",                 id: "UCVkqs_Q88BDmyaWwjYJ8_Ig" }
   - { nombre: "KOEI TECMO",           id: "UCvGWdOpqf44AChMzqV9Ja5Q" }
+
+# VIGÍA DE TRÁILERS (consejo 08/12/2026, data/research/consejo_2026-12-08_llegar-primero.md): cada 10 min
+# (cron-job.org → vigia.yml) mira los canales oficiales; si sale un tráiler de una franquicia GORDA, publica
+# al momento un post ÚLTIMA HORA y avisa al móvil. El PC baja el tráiler y lanza el reel (herramientas/vigia_pc.py).
+vigia:
+  activo: true
+  ventana_min: 45          # solo vídeos subidos hace menos de esto
+  max_dia: 3               # máximo de ÚLTIMA HORA al día
+  separacion_min: 20       # nunca a menos de esto de otra pieza
+  bajar_video: true        # el PC baja el tráiler oficial para el reel (decisión del usuario 08/12); false = apagado
+  horas_mexico: [8, 23]    # de 8:00 a 23:59
+  palabras: [trailer, tráiler, teaser, reveal, announcement, announce, anuncio, avance, "first look", gameplay]
+  excluir: [outfit, skin, skins, costume, pack, bundle, season, temporada, update, actualizacion, highlight,
+            highlights, "battle pass", "pase de batalla", accolades, elogios, collab, colaboracion, sale, oferta, "1.43:1"]
+  franquicias: [Spider-Man, Spider-Verse, GTA, Grand Theft Auto, Red Dead, Zelda, Mario, Pokémon, Metroid, Smash,
+                Call of Duty, Fortnite, Minecraft, Resident Evil, God of War, The Last of Us, Halo, Elden Ring,
+                Final Fantasy, Kingdom Hearts, Assassin's Creed, Street Fighter, Mortal Kombat, Silent Hill,
+                Metal Gear, Persona, Dragon Ball, Sonic, Battlefield, Overwatch, Valorant, League of Legends,
+                Ghost of Yotei, Death Stranding, Witcher, Cyberpunk, Hollow Knight, Switch 2, Batman, Avengers,
+                Marvel, Star Wars, Wolverine, Monster Hunter, Devil May Cry, Gears of War, Forza, Starfield,
+                Fallout, Elder Scrolls, Doom, Diablo, Uncharted, Horizon]
+  canales:                 # además de canales_youtube (cine: true = tráiler de película)
+    - { nombre: "Sony Pictures",           id: "UCz97F7dMxBNOfGYu3rx8aCw", cine: true }
+    - { nombre: "Sony Pictures Animation", id: "UCENKN_PQX1TNwxgz8YP60VQ", cine: true }
+    - { nombre: "Marvel Entertainment",    id: "UCvC4D8onUfXzvjTOM-dBfEA", cine: true }
+    - { nombre: "Pokémon",                 id: "UCFctpiB_Hnlk3ejWfHqSm6Q" }
