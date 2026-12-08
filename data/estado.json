@@ -2442,7 +2442,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796747027
+      "medido_ts": 1796762257
     },
     {
       "tema": "minecraft",
@@ -2563,7 +2563,31 @@
       "titulo_original": "Ofertas del día",
       "titular": "Ofertas del día",
       "facebook_id": "1469416036253963_122102262291573128",
-      "fecha": "2026-12-08 19:38 UTC"
+      "fecha": "2026-12-08 19:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796762257
+    },
+    {
+      "tema": "sonic",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796762707,
+      "hora_utc": 20,
+      "id": "https://kotaku.com/?p=2001006168",
+      "url": "https://kotaku.com/sonic-the-hedgehog-4-trailer-agent-stone-nick-offerman-teaser-2001006168",
+      "fuente": "Kotaku",
+      "titulo_original": "Sonic The Hedgehog 4 Gets A Trailer Tomorrow, But Its Teaser Debunks A Fan Theory About Big The Cat",
+      "titular": "Sonic 4 lanza su primer tráiler el 9 de diciembre",
+      "facebook_id": "122102337765573128",
+      "fecha": "2026-12-08 20:45 UTC",
+      "instagram_id": "18112073963264743"
     }
   ],
   "comentarios_vistos": [
@@ -3046,6 +3070,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796758732
+    },
+    "2026-12-08 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796762737
     }
   },
   "memes": [
@@ -3441,14 +3470,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1796672343,
-      "h": [
-        "177459508111934512",
-        "9295737545149116415",
-        "35176642154797092"
-      ]
-    },
-    {
       "ts": 1796690414,
       "h": [
         "18435418845234849767",
@@ -3485,6 +3506,14 @@
         "18376664531238650643",
         "1092109974220840711"
       ]
+    },
+    {
+      "ts": 1796762707,
+      "h": [
+        "1157035989246638904",
+        "28752667758565560",
+        "9007338798579199"
+      ]
     }
   ],
   "clips_drive": [
@@ -3515,6 +3544,10 @@
     {
       "id": "1nVv0qTRIZ6a9RevZGYf4k7jSaRoxfToL",
       "ts": 1796757275
+    },
+    {
+      "id": "1BWuT7sNto658OsGcpu9WEhtslS9HxPxY",
+      "ts": 1796762707
     }
   ],
   "conversacion": [
