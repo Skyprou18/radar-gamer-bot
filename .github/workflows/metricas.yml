@@ -1,0 +1,34 @@
+name: Métricas detalladas (análisis)
+
+# Solo a mano: vuelca las métricas de cada Reel / post / publicación de Instagram de los últimos días
+# a un artefacto (metricas_detalle.json, se borra en 1 día). Solo lee: no publica ni commitea nada.
+on:
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días hacia atrás"
+        default: "14"
+
+permissions:
+  contents: read
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml pillow
+      - name: Volcar métricas
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python -m bot.metricas_detalle "${{ inputs.dias }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: metricas
+          path: metricas_detalle.json
+          retention-days: 1
