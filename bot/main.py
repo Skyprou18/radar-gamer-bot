@@ -65,6 +65,8 @@ def _ficha_steam(config: dict, juego: str, noticia=None):
         # (oficial_vigia__ = tráiler que bajó el vigía para ESTA noticia: vale sea de cine o de juego)
         if propio and (not cine or any(m in str(propio.get("trailer")) for m in ("oficial_cine__", "oficial_vigia__"))):
             return propio
+        if propio:
+            videos_drive.ULTIMO = None  # descartado: no cuenta como usado
     except Exception as exc:
         print(f"[aviso] Vídeos de Drive: {str(exc)[:120]}")
     if cine:
@@ -990,7 +992,10 @@ if __name__ == "__main__":
         prueba_env = os.environ.get("MODO_PRUEBA", "").lower() in ("1", "true", "si", "sí") or "--prueba" in sys.argv
         if codigo == SIN_REEL or (_TODO_SIN_REEL and codigo == 0):
             # Los reels son la prioridad nº 1: clip de Twitch → juego del momento en Steam
-            from . import reel_respaldo
+            from . import reel_respaldo, videos_drive
+            # El clip de Drive probado en los intentos fallidos NO se usó: no se apunta como usado
+            # (08/12: el tráiler de Spider-Verse quedó "gastado" 24 h por el reel de respaldo de otro juego)
+            videos_drive.ULTIMO = None
             print("\n[info] Reel de respaldo (clip de streamer / juego del momento).\n")
             if reel_respaldo.publicar(prueba_env):
                 codigo = 0
