@@ -472,6 +472,11 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
         config["_forzar"] = True
         config["_geek_permitido"] = True
         config["_ultima_hora"] = True
+        # Consejo 08/12: el aviso ÚLTIMA HORA sale como POST (rápido); el reel lo lanza el PC con el tráiler
+        # nuevo de verdad. Antes salían 2 reels del mismo tráiler en 7 min (uno con un tráiler viejo).
+        if ((config.get("vigia") or {}).get("bajar_video", True)
+                and not os.environ.get("QUE_PUBLICAR", "").lower().startswith("solo reel")):
+            os.environ["SOLO_IMAGEN"] = "1"
     if tema:
         claves = [p for p in _normalizar(tema).split()
                   if (len(p) > 2 or p.isdigit()) and p not in _VACIAS] or [_normalizar(tema)]
@@ -955,6 +960,19 @@ def _franja_automatica():
               "horario). No se hace nada.")
         sys.exit(0)
     k, tipo = franja
+    if tipo == "reel":
+        # Consejo 08/12: dos reels seguidos se quitan las vistas (4 reels en 15 min = 0-1 vistas cada uno).
+        # Si ya salió un reel hace poco (vigía, botón a mano…), ese reel OCUPA esta franja: no se suma otro.
+        hueco = int((config.get("reels") or {}).get("separacion_min", 45)) * 60
+        recientes = [p for p in estado.get("publicadas", []) if "reel" in str(p.get("formato") or "")
+                     and time.time() - int(p.get("ts") or 0) < hueco]
+        if recientes:
+            hace = int((time.time() - int(recientes[-1].get("ts") or 0)) / 60)
+            franjas.marcar(estado, k, True, f"sustituida por un reel de hace {hace} min")
+            state.guardar(estado)
+            print(f"[info] Horario: la franja {k} ya la cubre un reel publicado hace {hace} min "
+                  f"(«{str(recientes[-1].get('titular') or '')[:60]}»). No se suma otro reel.")
+            sys.exit(0)
     os.environ["QUE_PUBLICAR"] = "Solo reel" if tipo == "reel" else "Noticia + historia"
     # Franjas de conversación (consejo 07/12/2026): ofertas, debate o nostalgia en vez de una noticia
     formato = ((config.get("horario") or {}).get("conversacion") or {}).get(k[11:16])
