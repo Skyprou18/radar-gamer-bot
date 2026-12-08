@@ -62,7 +62,8 @@ def _ficha_steam(config: dict, juego: str, noticia=None):
                                      pagina.datos_dir())
         # Un tráiler de cine solo encaja si la noticia nombra la película ENTERA (nombre de su carpeta), así
         # que vale aunque la noticia no parezca "de cine"; en noticias de cine, nunca vídeos de juegos.
-        if propio and (not cine or "oficial_cine__" in str(propio.get("trailer"))):
+        # (oficial_vigia__ = tráiler que bajó el vigía para ESTA noticia: vale sea de cine o de juego)
+        if propio and (not cine or any(m in str(propio.get("trailer")) for m in ("oficial_cine__", "oficial_vigia__"))):
             return propio
     except Exception as exc:
         print(f"[aviso] Vídeos de Drive: {str(exc)[:120]}")
@@ -453,6 +454,22 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
 
     # Botón "Tema exacto": solo noticias de ese tema (aunque ya se haya hablado de él hace poco)
     tema = os.environ.get("TEMA", "").strip()
+    if tema.startswith("yt:"):
+        # Vigía de tráilers: "yt:<vídeo>:<canal>" = la noticia es el vídeo oficial recién subido
+        _, vid, canal_id = (tema.split(":") + ["", ""])[:3]
+        nombre = next((c["nombre"] for c in (config.get("canales_youtube") or [])
+                       + ((config.get("vigia") or {}).get("canales") or []) if c.get("id") == canal_id), "")
+        n = sources.de_youtube(vid, canal_id, nombre)
+        if not n:
+            print("[aviso] Vigía: no se encontró el vídeo oficial. No se publica nada.")
+            return 0
+        print(f"[info] Vigía — ÚLTIMA HORA desde el canal oficial ({n.fuente}): {n.titulo}")
+        candidatas = [n]
+        tema = ""
+        config["_tema_manual"] = n.titulo
+        config["_forzar"] = True
+        config["_geek_permitido"] = True
+        config["_ultima_hora"] = True
     if tema:
         claves = [p for p in _normalizar(tema).split()
                   if (len(p) > 2 or p.isdigit()) and p not in _VACIAS] or [_normalizar(tema)]
@@ -605,6 +622,10 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
     # Noticia definitiva: se reescribe con el artículo completo (todos los datos, sin depender del enlace)
     post = writer.completar(config, post)
     noticia = post["noticia"]
+    if config.get("_ultima_hora"):  # vigía de tráilers: se nota que llegamos los primeros
+        post["etiqueta"] = "ÚLTIMA HORA"
+        if "ÚLTIMA HORA" not in post["mensaje"][:40].upper():
+            post["mensaje"] = "🚨 ÚLTIMA HORA\n\n" + post["mensaje"]
     print("\n" + "=" * 60 + f"\n{post['mensaje']}\n🔗 {noticia.url}\n" + "=" * 60 + "\n")
 
     # Regla de la página: nunca posts con aspecto de enlace (tarjeta con vista previa).
