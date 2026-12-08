@@ -2315,6 +2315,23 @@
       "facebook_id": "122101607799573128",
       "fecha": "2026-12-08 02:39 UTC",
       "instagram_id": "18089645756708364"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796698779,
+      "hora_utc": 2,
+      "id": "steam:108600:2026-12-08",
+      "url": "https://store.steampowered.com/app/108600/",
+      "fuente": "Steam",
+      "titulo_original": "Project Zomboid",
+      "titular": "Project Zomboid con descuento en Steam",
+      "facebook_id": "122101615719573128",
+      "fecha": "2026-12-08 02:59 UTC",
+      "instagram_id": "18090284618534096"
     }
   ],
   "comentarios_vistos": [
@@ -3120,6 +3137,11 @@
       "tipo": "steam",
       "id": "2668510",
       "ts": 1796690445
+    },
+    {
+      "tipo": "steam",
+      "id": "108600",
+      "ts": 1796698809
     }
   ],
   "huellas_imagenes": [
@@ -3139,6 +3161,19 @@
         "4674984644119087047",
         "13739003465820823070"
       ]
+    },
+    {
+      "ts": 1796698779,
+      "h": [
+        "2333111495373364750",
+        "217237109099000048"
+      ]
+    }
+  ],
+  "clips_drive": [
+    {
+      "id": "1SZsr1D1KcKOL9U5iwuaGEC0-67zJIy9P",
+      "ts": 1796698779
     }
   ]
 }
