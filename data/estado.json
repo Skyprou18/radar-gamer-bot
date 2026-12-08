@@ -2386,6 +2386,23 @@
       "facebook_id": "122101681191573128",
       "fecha": "2026-12-08 04:39 UTC",
       "instagram_id": "18191549857422873"
+    },
+    {
+      "tema": "pokemon",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796739869,
+      "hora_utc": 14,
+      "id": "yt:Y5-9bOc_Lm0",
+      "url": "https://www.youtube.com/watch?v=Y5-9bOc_Lm0",
+      "fuente": "Pokémon",
+      "titulo_original": "Pokémon: Wild Card | Official Teaser Trailer 2",
+      "titular": "Pokémon lanza el teaser oficial de Wild Card",
+      "facebook_id": "122102058609573128",
+      "fecha": "2026-12-08 14:24 UTC",
+      "instagram_id": "18103136177396816"
     }
   ],
   "comentarios_vistos": [
@@ -3255,6 +3272,10 @@
     {
       "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
       "ts": 1796704751
+    },
+    {
+      "id": "1CNV1Q-tfdAH-nwyq7OsWIgO5NCUakgpm",
+      "ts": 1796739869
     }
   ],
   "conversacion": [
