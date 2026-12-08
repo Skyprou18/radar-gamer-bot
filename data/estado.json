@@ -2460,6 +2460,23 @@
       "facebook_id": "122102139105573128",
       "fecha": "2026-12-08 16:28 UTC",
       "instagram_id": "18138224407813475"
+    },
+    {
+      "tema": "minecraft",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1796747707,
+      "hora_utc": 16,
+      "id": "yt:mexNAGKMWSY",
+      "url": "https://www.youtube.com/watch?v=mexNAGKMWSY",
+      "fuente": "PlayStation",
+      "titulo_original": "Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games",
+      "titular": "Minecraft revela el tráiler de The Deep Freeze",
+      "facebook_id": "122102143011573128",
+      "fecha": "2026-12-08 16:35 UTC",
+      "instagram_id": "17912184861669947"
     }
   ],
   "comentarios_vistos": [
@@ -3359,6 +3376,10 @@
     {
       "id": "1CNV1Q-tfdAH-nwyq7OsWIgO5NCUakgpm",
       "ts": 1796739869
+    },
+    {
+      "id": "1TIzt-69Q1RzxJ9xrGkyh6GcD-ziGzOcH",
+      "ts": 1796747707
     }
   ],
   "conversacion": [
