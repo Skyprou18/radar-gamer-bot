@@ -1320,7 +1320,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": "gta",
@@ -1358,7 +1358,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": "pokemon",
@@ -1396,7 +1396,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -1481,7 +1481,7 @@
         "compartidos": 0
       },
       "puntos": 4,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": "ea sports fc",
@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": "ninja",
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -2020,7 +2020,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -2058,7 +2058,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -2096,7 +2096,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": null,
@@ -2133,7 +2133,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "id": "historia:986835314216909",
@@ -2200,7 +2200,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796690262
+      "medido_ts": 1796704646
     },
     {
       "tema": "overwatch",
@@ -2361,7 +2361,31 @@
       "titulo_original": "GoldenEye 007",
       "titular": "¿TE ACUERDAS DE GOLDENEYE 007?",
       "facebook_id": "1469416036253963_122101635567573128",
-      "fecha": "2026-12-08 03:39 UTC"
+      "fecha": "2026-12-08 03:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796704646
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1796704751,
+      "hora_utc": 4,
+      "id": "https://tierragamer.com/?p=766400",
+      "url": "https://tierragamer.com/noticias/videojuegos/fortnite-infinite-revela-su-primer-avance/",
+      "fuente": "TierraGamer",
+      "titulo_original": "Fortnite Infinite revela su primer avance",
+      "titular": "Fortnite Infinite permite a ganadores entrar a otra partida",
+      "facebook_id": "122101681191573128",
+      "fecha": "2026-12-08 04:39 UTC",
+      "instagram_id": "18191549857422873"
     }
   ],
   "comentarios_vistos": [
@@ -2809,6 +2833,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796701180
+    },
+    "2026-12-08 04:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796704790
     }
   },
   "memes": [
@@ -3222,6 +3251,10 @@
     {
       "id": "1_8U6tE7GBcbGD9NVT0POGuYIflfB32Dn",
       "ts": 1796701099
+    },
+    {
+      "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
+      "ts": 1796704751
     }
   ],
   "conversacion": [
