@@ -1535,7 +1535,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": "ninja",
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -2020,7 +2020,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -2058,7 +2058,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -2096,7 +2096,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -2133,7 +2133,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "id": "historia:986835314216909",
@@ -2200,7 +2200,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": "overwatch",
@@ -2240,7 +2240,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -2297,7 +2297,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": null,
@@ -2368,7 +2368,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796751461
+      "medido_ts": 1796765854
     },
     {
       "tema": "fortnite",
@@ -2516,7 +2516,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796755051
+      "medido_ts": 1796765854
     },
     {
       "tema": "cyberpunk",
@@ -2588,6 +2588,22 @@
       "facebook_id": "122102337765573128",
       "fecha": "2026-12-08 20:45 UTC",
       "instagram_id": "18112073963264743"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796766002,
+      "hora_utc": 21,
+      "id": "https://news.xbox.com/en-us/?p=228949",
+      "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
+      "fuente": "Xbox Wire",
+      "titulo_original": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
+      "titular": "GTA VI llega a Samsung Smart TV sin consola",
+      "facebook_id": "1469416036253963_122102373249573128",
+      "fecha": "2026-12-08 21:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3075,6 +3091,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796762737
+    },
+    "2026-12-08 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796766037
     }
   },
   "memes": [
