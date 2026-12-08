@@ -1,0 +1,30 @@
+name: Parte de salud diario
+
+# Consejo 08/12/2026: vigila el bot SIN IA cada noche (23:50 México) y solo abre un aviso si algo va mal
+# (franjas sin publicar, ejecuciones fallidas). Si todo va bien, cierra el aviso. También tiene botón.
+on:
+  schedule:
+    - cron: "50 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+jobs:
+  salud:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml
+      - name: Revisar las últimas 24 h
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m bot.salud
