@@ -2509,7 +2509,31 @@
       "titulo_original": "Descubren un mensaje anti-IA en el nuevo Rayman y parece un dardo contra Ubisoft: \"Jamás alcanzaréis el mismo nivel de amor, alma y pasión\"",
       "titular": "Rayman Legends: Retold revela mensaje anti‑IA en PS5 y PC",
       "facebook_id": "1469416036253963_122102180607573128",
-      "fecha": "2026-12-08 17:38 UTC"
+      "fecha": "2026-12-08 17:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796755051
+    },
+    {
+      "tema": "cyberpunk",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796755182,
+      "hora_utc": 18,
+      "id": "https://www.3djuegos.com/juegos/cyberpunk-2077/noticias/cyberpunk-2077-ahora-mejor-que-ayer-rpg-ciencia-ficcion-recibe-nueva-actualizacion-que-alegrara-a-jugadores-ps5-xbox-series-switch-2",
+      "url": "https://www.3djuegos.com/juegos/cyberpunk-2077/noticias/cyberpunk-2077-ahora-mejor-que-ayer-rpg-ciencia-ficcion-recibe-nueva-actualizacion-que-alegrara-a-jugadores-ps5-xbox-series-switch-2",
+      "fuente": "3DJuegos",
+      "titulo_original": "Cyberpunk 2077 ahora es mejor que ayer. El RPG de ciencia ficción recibe una nueva actualización que alegrará a los jugadores de PS5, XBOX Series y Switch 2",
+      "titular": "Cyberpunk 2077 2.51 trae 70 nuevos mods y mejoras en Switch 2",
+      "facebook_id": "122102222859573128",
+      "fecha": "2026-12-08 18:39 UTC",
+      "instagram_id": "18122071162809202"
     }
   ],
   "comentarios_vistos": [
@@ -2982,6 +3006,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796751560
+    },
+    "2026-12-08 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796755217
     }
   },
   "memes": [
@@ -3434,6 +3463,10 @@
     {
       "id": "1TIzt-69Q1RzxJ9xrGkyh6GcD-ziGzOcH",
       "ts": 1796747707
+    },
+    {
+      "id": "18iY-78aZ1319P8nTtKczd9CG2fIZBAl8",
+      "ts": 1796755182
     }
   ],
   "conversacion": [
