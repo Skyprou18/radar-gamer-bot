@@ -34,4 +34,13 @@ Bot en Python que publica noticias de videojuegos en una página de Facebook, en
 - Identidad IA (voz/cara) y capturas: nunca al repo público (`.gitignore`); van en local o Drive privado.
 - REGLA DE ORO (06-dic-2026): en los reels el vídeo se ve ENTERO y panorámico (`reel._ENCAJE_VIDEO`), nunca zoom ni lados recortados. Noticias de streamers: nunca tráiler de juego (Ninja ≠ Ninja Gaiden); clip de Twitch si hay TWITCH_CLIENT_ID/SECRET, si no, fotos.
 - CONVERSACIÓN (07-dic-2026, consejo `data/research/consejo_2026-12-07_panorama-y-paginas.md`): `bot/conversacion.py`. 2 de las 6 publicaciones dejan de ser noticia (`config.yaml → horario.conversacion`): 13:37 México → ofertas del día (carrusel Steam MX + Epic gratis, sin IA); 21:37 México → debate o nostalgia, alternando por día. Si un formato falla, la franja publica una noticia normal. Nunca engagement bait ("comenta A/B", "dale like"): solo preguntas abiertas. Nostalgia: texto de es.wikipedia e imagen de en.wikipedia (la española no tiene portadas), en formato "caja del juego"; las portadas de menos de 200 px se saltan. Botones: "Conversación: ofertas/debate/nostalgia".
+- AUTOMATIZACIÓN (08-dic-2026, consejo `consejo_2026-12-08_automatizar-todo.md`):
+  - **Vigilancia sin IA:**
+    - `bot/vigilar_token.py`, antes de cada publicación: si el token falla, abre el Issue "🔴 Token".
+    - `bot/salud.py` + `salud.yml`, cada noche a las 23:50 México: abre el Issue "🟡 Parte del día" si hay franjas perdidas o fallos, y lo cierra cuando todo va bien.
+  - **Resumen semanal con IA gratis, solo lectura:** `bot/resumen_semanal.py` en `informe.yml`. Deja el Issue "📊 Resumen de la semana", con acciones repartidas entre 🟢 Gemini, 🔵 Claude y 🙋 usuario.
+  - **Tareas de Windows en el PC:**
+    - "Radar Gamer - videos oficiales": domingos a las 04:00.
+    - "Radar Gamer - limpiar Instagram (una vez)": 08/12 a las 14:00.
+  - **Gemini CLI** (`GEMINI.md`, `Abrir Gemini (tareas rutinarias).bat`): cambios rutinarios con el usuario delante, nunca solo. El login gratis con Google ya no vale; usa una clave de AI Studio en su propio proyecto. Sin ejecución desatendida porque es lento y depende del PC.
 - Borrado solo en Instagram: botón "Borrar publicación" con Facebook = `-` y el id de Instagram.
