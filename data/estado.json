@@ -2420,6 +2420,22 @@
       "facebook_id": "122102066961573128",
       "fecha": "2026-12-08 14:41 UTC",
       "instagram_id": "18121457324591558"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796744312,
+      "hora_utc": 15,
+      "id": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+      "url": "https://www.eurogamer.net/back-4-blood-2-closed-beta-steam-leak",
+      "fuente": "Eurogamer",
+      "titulo_original": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
+      "titular": "Back 4 Blood 2 filtra beta cerrada en Steam antes de The Game Awards",
+      "facebook_id": "1469416036253963_122102110161573128",
+      "fecha": "2026-12-08 15:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -2877,6 +2893,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796740945
+    },
+    "2026-12-08 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796744348
     }
   },
   "memes": [
