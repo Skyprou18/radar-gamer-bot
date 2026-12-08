@@ -2477,6 +2477,23 @@
       "facebook_id": "122102143011573128",
       "fecha": "2026-12-08 16:35 UTC",
       "instagram_id": "17912184861669947"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796748098,
+      "hora_utc": 16,
+      "id": "https://www.hobbyconsolas.com/videojuegos/capcom-sigue-racha-onimusha-way-of-the-sword-ha-vendido-2-millones-unidades-hasta-fecha_7070826_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/capcom-sigue-racha-onimusha-way-of-the-sword-ha-vendido-2-millones-unidades-hasta-fecha_7070826_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Capcom sigue en racha: Onimusha Way of the Sword ha vendido 2 millones de unidades hasta la fecha",
+      "titular": "Onimusha: Way of the Sword supera los 2 millones de copias vendidas",
+      "facebook_id": "122102146557573128",
+      "fecha": "2026-12-08 16:41 UTC",
+      "instagram_id": "18037202516914226"
     }
   ],
   "comentarios_vistos": [
@@ -2939,6 +2956,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796744348
+    },
+    "2026-12-08 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796748126
     }
   },
   "memes": [
@@ -3357,6 +3379,17 @@
         "16847798268476834039",
         "9421150286971139",
         "17861663150244430723"
+      ]
+    },
+    {
+      "ts": 1796748098,
+      "h": [
+        "9076602153410335",
+        "873200265578102589",
+        "1189172166825342910",
+        "576460752305471487",
+        "18376664531238650643",
+        "1092109974220840711"
       ]
     }
   ],
