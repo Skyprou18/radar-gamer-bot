@@ -138,6 +138,9 @@ reels:
   # 07/12/2026 (decisión del usuario): reels SOLO con vídeo real (Drive, biblioteca oficial, tráiler de tienda,
   # clip de Twitch). Sin vídeo → otra noticia → reel de respaldo (juego del momento / Twitch). Nunca reels de fotos.
   solo_video: true
+  # Consejo 08/12/2026: si ya salió un reel hace menos de esto (vigía, botón a mano…), ese reel ocupa la franja de
+  # reel programada y no se suma otro (4 reels en 15 min sacaron 0-1 vistas cada uno). Los posts no se tocan.
+  separacion_min: 45
 
 # Agente revisor visual (IA con visión gratis de Groq): descarta fotos con marcas de agua de otras páginas
 # y pone nota del 1 al 10 a cada post; por debajo de nota_minima prueba otra foto. modelo: vacío = automático.
