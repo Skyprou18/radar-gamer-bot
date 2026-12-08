@@ -2332,6 +2332,23 @@
       "facebook_id": "122101615719573128",
       "fecha": "2026-12-08 02:59 UTC",
       "instagram_id": "18090284618534096"
+    },
+    {
+      "tema": "spider-man",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796701099,
+      "hora_utc": 3,
+      "id": "yt:pDFKv81BxFU",
+      "url": "https://www.youtube.com/watch?v=pDFKv81BxFU",
+      "fuente": "Sony Pictures",
+      "titulo_original": "Spider-Man: Beyond the Spider-Verse - Official Trailer",
+      "titular": "Spider-Man: Beyond the Spider‑Verse revela su trailer oficial",
+      "facebook_id": "122101635027573128",
+      "fecha": "2026-12-08 03:38 UTC",
+      "instagram_id": "18146400985613241"
     }
   ],
   "comentarios_vistos": [
@@ -3183,6 +3200,10 @@
     {
       "id": "1SZsr1D1KcKOL9U5iwuaGEC0-67zJIy9P",
       "ts": 1796698779
+    },
+    {
+      "id": "1_8U6tE7GBcbGD9NVT0POGuYIflfB32Dn",
+      "ts": 1796701099
     }
   ]
 }
