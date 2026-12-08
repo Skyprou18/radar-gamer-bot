@@ -2435,7 +2435,31 @@
       "titulo_original": "Back 4 Blood 2 appears to be real as evidence of a presumably imminent Steam closed beta appears",
       "titular": "Back 4 Blood 2 filtra beta cerrada en Steam antes de The Game Awards",
       "facebook_id": "1469416036253963_122102110161573128",
-      "fecha": "2026-12-08 15:38 UTC"
+      "fecha": "2026-12-08 15:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796747027
+    },
+    {
+      "tema": "minecraft",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796747286,
+      "hora_utc": 16,
+      "id": "yt:mexNAGKMWSY",
+      "url": "https://www.youtube.com/watch?v=mexNAGKMWSY",
+      "fuente": "PlayStation",
+      "titulo_original": "Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games",
+      "titular": "Minecraft lanza el trailer de The Deep Freeze y muestra cuevas heladas",
+      "facebook_id": "122102139105573128",
+      "fecha": "2026-12-08 16:28 UTC",
+      "instagram_id": "18138224407813475"
     }
   ],
   "comentarios_vistos": [
