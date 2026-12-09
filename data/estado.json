@@ -2723,7 +2723,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796841466
+      "medido_ts": 1796855858
     },
     {
       "tema": null,
@@ -2793,7 +2793,31 @@
       "titulo_original": "GTA 6 Online reportedly still in development and won’t arrive until at least summer 2027",
       "titular": "GTA 6 Online llega al menos en verano 2027",
       "facebook_id": "1469416036253963_122103486825573128",
-      "fecha": "2026-12-09 21:40 UTC"
+      "fecha": "2026-12-09 21:40 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796855858
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1796856137,
+      "hora_utc": 22,
+      "id": "https://www.hobbyconsolas.com/videojuegos/salt-and-sacrilege-tercera-entrega-saga-soulslike-2d-pone-rumbo-ps5-xbox-switch-2-switch-pc-para-2027-primer-trailer-imagenes-detalles_7071317_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/salt-and-sacrilege-tercera-entrega-saga-soulslike-2d-pone-rumbo-ps5-xbox-switch-2-switch-pc-para-2027-primer-trailer-imagenes-detalles_7071317_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Salt and Sacrilege, tercera entrega de la saga soulslike 2D, pone rumbo a PS5, Xbox, Switch 2, Switch y PC para 2027: primer tráiler, imágenes y detalles",
+      "titular": "Salt and Sacrilege llegará en 2027 con más de 40 jefes y cooperativo",
+      "facebook_id": "122103520611573128",
+      "fecha": "2026-12-09 22:42 UTC",
+      "instagram_id": "18043971416668073"
     }
   ],
   "comentarios_vistos": [
@@ -3331,6 +3355,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796852489
+    },
+    "2026-12-09 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796856167
     }
   },
   "memes": [
@@ -3754,49 +3783,10 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1796690414,
+      "ts": 1796856137,
       "h": [
-        "18435418845234849767",
-        "17070583139860017398",
-        "4674984644119087047",
-        "13739003465820823070"
-      ]
-    },
-    {
-      "ts": 1796698779,
-      "h": [
-        "2333111495373364750",
-        "217237109099000048"
-      ]
-    },
-    {
-      "ts": 1796740914,
-      "h": [
-        "651670654363625315",
-        "13978031057745490992",
-        "36046652235907070",
-        "16847798268476834039",
-        "9421150286971139",
-        "17861663150244430723"
-      ]
-    },
-    {
-      "ts": 1796748098,
-      "h": [
-        "9076602153410335",
-        "873200265578102589",
-        "1189172166825342910",
-        "576460752305471487",
-        "18376664531238650643",
-        "1092109974220840711"
-      ]
-    },
-    {
-      "ts": 1796762707,
-      "h": [
-        "1157035989246638904",
-        "28752667758565560",
-        "9007338798579199"
+        "8583329976187905",
+        "17671892090848020480"
       ]
     }
   ],
