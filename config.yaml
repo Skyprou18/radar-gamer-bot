@@ -141,6 +141,10 @@ reels:
   # Consejo 08/12/2026: si ya salió un reel hace menos de esto (vigía, botón a mano…), ese reel ocupa la franja de
   # reel programada y no se suma otro (4 reels en 15 min sacaron 0-1 vistas cada uno). Los posts no se tocan.
   separacion_min: 45
+  # Consejo 08/12/2026 (retención 3,3 s de ~18 s): reels de 12-15 s = 32-40 palabras de voz, y siempre con el
+  # gancho "dato" (cifra o hecho fuerte en el segundo 0; fue el que más retuvo: 5,2 s). Se mide el 15/12.
+  palabras: [32, 40]
+  gancho: dato
 
 # Agente revisor visual (IA con visión gratis de Groq): descarta fotos con marcas de agua de otras páginas
 # y pone nota del 1 al 10 a cada post; por debajo de nota_minima prueba otra foto. modelo: vacío = automático.
