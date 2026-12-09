@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": "ninja",
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -2020,7 +2020,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -2058,7 +2058,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -2096,7 +2096,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -2133,7 +2133,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "id": "historia:986835314216909",
@@ -2200,7 +2200,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": "overwatch",
@@ -2240,7 +2240,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -2297,7 +2297,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -2368,7 +2368,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": "fortnite",
@@ -2442,7 +2442,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": "minecraft",
@@ -2516,7 +2516,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": "cyberpunk",
@@ -2570,7 +2570,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": "sonic",
@@ -2610,7 +2610,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796827049
+      "medido_ts": 1796837858
     },
     {
       "tema": null,
@@ -2701,6 +2701,22 @@
       "facebook_id": "122103252693573128",
       "fecha": "2026-12-09 16:39 UTC",
       "instagram_id": "18100638461127903"
+    },
+    {
+      "tema": "pokemon",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796837966,
+      "hora_utc": 17,
+      "id": "https://www.dexerto.com/pokemon/11-year-old-girls-pokemon-card-obsession-may-have-saved-her-from-a-mountain-lion-3435313/",
+      "url": "https://www.dexerto.com/pokemon/11-year-old-girls-pokemon-card-obsession-may-have-saved-her-from-a-mountain-lion-3435313/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "11-year-old girl’s Pokemon card obsession may have saved her from a mountain lion",
+      "titular": "Eden evita un encuentro con león gracias a su Mewtwo dorado",
+      "facebook_id": "1469416036253963_122103308967573128",
+      "fecha": "2026-12-09 17:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3213,6 +3229,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796834430
+    },
+    "2026-12-09 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796838011
     }
   },
   "memes": [
