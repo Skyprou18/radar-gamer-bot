@@ -2741,6 +2741,19 @@
       "facebook_id": "122103360195573128",
       "fecha": "2026-12-09 18:52 UTC",
       "instagram_id": "18135371465298197"
+    },
+    {
+      "formato": "conversacion:ofertas",
+      "tema": "ofertas",
+      "ts": 1796845090,
+      "hora_utc": 19,
+      "id": "conversacion:ofertas:2026-12-09",
+      "url": "https://store.steampowered.com/specials",
+      "fuente": "Steam",
+      "titulo_original": "Ofertas del día",
+      "titular": "Ofertas del día",
+      "facebook_id": "1469416036253963_122103393051573128",
+      "fecha": "2026-12-09 19:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3263,6 +3276,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796842376
+    },
+    "2026-12-09 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796845090
     }
   },
   "memes": [
@@ -3791,6 +3809,16 @@
       "formato": "ofertas",
       "id": "epic:72bd05148adb4e2cacb8b2efaa4c0297",
       "ts": 1796758732
+    },
+    {
+      "formato": "ofertas",
+      "id": "gp:1302",
+      "ts": 1796845090
+    },
+    {
+      "formato": "ofertas",
+      "id": "gp:3869",
+      "ts": 1796845090
     }
   ]
 }
