@@ -105,7 +105,11 @@ def main() -> int:
         return 0
     avisos = _avisos_recientes()
     cuerpos = " ".join(str(a.get("body") or "") for a in avisos)
-    hoy = [a for a in avisos if a.get("created_at", "")[:10] == datetime.now(timezone.utc).strftime("%Y-%m-%d")]
+    # Tope en 24 h corridas y solo avisos del vigía (antes contaba por día UTC: a las 18:00 México se
+    # reiniciaba y el 08/12 salieron 6 ÚLTIMA HORA en 13 h)
+    hace24 = time.time() - 86400
+    hoy = [a for a in avisos if str(a.get("title", "")).startswith(PREFIJO)
+           and datetime.fromisoformat(a["created_at"].replace("Z", "+00:00")).timestamp() >= hace24]
     if len(hoy) >= int(v.get("max_dia", 3)):
         print(f"[info] Ya van {len(hoy)} ÚLTIMA HORA hoy (máximo {v.get('max_dia', 3)}).")
         return 0
