@@ -245,7 +245,8 @@ vigia:
   horas_mexico: [8, 23]    # de 8:00 a 23:59
   palabras: [trailer, tráiler, teaser, reveal, announcement, announce, anuncio, avance, "first look", gameplay]
   excluir: [outfit, skin, skins, costume, pack, bundle, season, temporada, update, actualizacion, highlight,
-            highlights, "battle pass", "pase de batalla", accolades, elogios, collab, colaboracion, sale, oferta, "1.43:1"]
+            highlights, "battle pass", "pase de batalla", accolades, elogios, collab, colaboracion, sale, oferta, "1.43:1",
+            "Switch 2 Edition"]  # 09/12: reediciones de juegos pequeños (Minami Lane) no son noticia bomba
   franquicias: [Spider-Man, Spider-Verse, GTA, Grand Theft Auto, Red Dead, Zelda, Mario, Pokémon, Metroid, Smash,
                 Call of Duty, Fortnite, Minecraft, Resident Evil, God of War, The Last of Us, Halo, Elden Ring,
                 Final Fantasy, Kingdom Hearts, Assassin's Creed, Street Fighter, Mortal Kombat, Silent Hill,
