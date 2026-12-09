@@ -2661,6 +2661,22 @@
       "facebook_id": "122103139251573128",
       "fecha": "2026-12-09 14:39 UTC",
       "instagram_id": "18382717819241317"
+    },
+    {
+      "tema": "rubius",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796830725,
+      "hora_utc": 15,
+      "id": "https://www.vidaextra.com/seleccion/diseno-traslucido-toques-dorados-rubius-como-creador-asi-nuevo-teclado-raton-gaming-que-puedes-reservar",
+      "url": "https://www.vidaextra.com/seleccion/diseno-traslucido-toques-dorados-rubius-como-creador-asi-nuevo-teclado-raton-gaming-que-puedes-reservar",
+      "fuente": "VidaExtra",
+      "titulo_original": "Diseño traslúcido, toques dorados y el Rubius como creador: así son el nuevo teclado y ratón gaming que ya puedes reservar",
+      "titular": "KatBoard Neo y MadMouse Neo llegan el 18 de diciembre",
+      "facebook_id": "1469416036253963_122103200151573128",
+      "fecha": "2026-12-09 15:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3163,6 +3179,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796827180
+    },
+    "2026-12-09 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796830763
     }
   },
   "memes": [
