@@ -1573,7 +1573,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -1643,7 +1643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -1713,7 +1713,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": "fortnite",
@@ -1750,7 +1750,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": "ninja",
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -2020,7 +2020,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -2058,7 +2058,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -2096,7 +2096,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -2133,7 +2133,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "id": "historia:986835314216909",
@@ -2200,7 +2200,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": "overwatch",
@@ -2240,7 +2240,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -2297,7 +2297,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -2368,7 +2368,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": "fortnite",
@@ -2442,7 +2442,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": "minecraft",
@@ -2516,7 +2516,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": "cyberpunk",
@@ -2570,7 +2570,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": "sonic",
@@ -2610,7 +2610,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796809610
+      "medido_ts": 1796827049
     },
     {
       "tema": null,
@@ -2644,6 +2644,23 @@
       "facebook_id": "122102857575573128",
       "fecha": "2026-12-09 09:50 UTC",
       "instagram_id": "18093379406262658"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796827149,
+      "hora_utc": 14,
+      "id": "https://www.hobbyconsolas.com/videojuegos/nuevo-trailer-tomb-raider-legacy-of-atlantis-se-vera-durante-the-game-awards-2026_7071044_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/nuevo-trailer-tomb-raider-legacy-of-atlantis-se-vera-durante-the-game-awards-2026_7071044_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "El nuevo tráiler de Tomb Raider: Legacy of Atlantis se verá durante The Game Awards 2026",
+      "titular": "Tomb Raider: Legacy of Atlantis mostrará su tráiler en The Game Awards 2026",
+      "facebook_id": "122103139251573128",
+      "fecha": "2026-12-09 14:39 UTC",
+      "instagram_id": "18382717819241317"
     }
   ],
   "comentarios_vistos": [
@@ -3141,6 +3158,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796769732
+    },
+    "2026-12-09 14:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796827180
     }
   },
   "memes": [
