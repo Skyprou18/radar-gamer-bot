@@ -398,6 +398,9 @@ def _apertura_reel(config: dict, estado: dict, post: dict, hechos: str) -> None:
     usados = [p.get("gancho_tipo") for p in estado.get("publicadas", []) if p.get("gancho_tipo")]
     orden = list(writer.TIPOS_APERTURA)
     tipo = orden[len(usados) % len(orden)]
+    fijo = (config.get("reels") or {}).get("gancho")  # consejo 08/12: "dato" (5,2 s vistos, el que más retuvo)
+    if fijo in opciones:
+        tipo = fijo
     if tipo not in opciones:
         tipo = next(iter(opciones))
     import re as _re
@@ -705,7 +708,8 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
                 print("[info] Reel de último recurso: basta con 2 imágenes distintas.")
             n_palabras = len(str(post.get("guion") or "").split())
             estilo = reel_voz.estilo_reel(config)
-            rango = (58, 75) if estilo == "A" else (44, 58)
+            _lo, _hi = (config.get("reels") or {}).get("palabras", [44, 56])
+            rango = (58, 75) if estilo == "A" else (_lo, _hi + 2)
             print(f"[info] Estilo de reel: {estilo} ({'clásico, ~25 s' if estilo == 'A' else 'nuevo, ~18 s'}).")
             if not rango[0] <= n_palabras <= rango[1]:
                 # Retención: B = 17-21 s de voz (Meta compara con 15,2 s de media); A = ~25 s como antes
