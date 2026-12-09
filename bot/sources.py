@@ -119,6 +119,21 @@ def de_youtube(video_id: str, canal_id: str, canal: str = "") -> Noticia | None:
                            fuente=canal or feed.feed.get("title", "YouTube"),
                            publicada_ts=calendar.timegm(fecha) if fecha else time.time(),
                            imagen=f"https://i.ytimg.com/vi/{video_id}/maxresdefault.jpg")
+    # Canales que suben mucho (IGN: decenas al día) sacan el vídeo del RSS en pocas horas: se pide por oEmbed
+    # (título y canal oficiales, sin clave). 09/12: el reel de Drácula (Marvel Rivals) se perdió por esto.
+    try:
+        o = requests.get("https://www.youtube.com/oembed", timeout=20, headers={"User-Agent": USER_AGENT},
+                         params={"url": f"https://www.youtube.com/watch?v={video_id}", "format": "json"}).json()
+        titulo = _limpiar(o.get("title", ""), 200)
+        if titulo:
+            print(f"[info] El vídeo {video_id} ya no sale en el RSS del canal: datos sacados de oEmbed.")
+            fuente = canal or o.get("author_name") or "YouTube"
+            return Noticia(id=f"yt:{video_id}", titulo=titulo,
+                           resumen=f"{fuente} ha publicado el vídeo oficial «{titulo}» en su canal de YouTube.",
+                           url=f"https://www.youtube.com/watch?v={video_id}", fuente=fuente,
+                           publicada_ts=time.time(), imagen=f"https://i.ytimg.com/vi/{video_id}/maxresdefault.jpg")
+    except Exception as exc:
+        print(f"[aviso] oEmbed de YouTube no respondió: {exc}")
     print(f"[aviso] El vídeo {video_id} ya no está entre los últimos del canal.")
     return None
 
