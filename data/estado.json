@@ -2778,6 +2778,22 @@
       "facebook_id": "122103441345573128",
       "fecha": "2026-12-09 20:39 UTC",
       "instagram_id": "18390144892240443"
+    },
+    {
+      "tema": "gta",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796852437,
+      "hora_utc": 21,
+      "id": "https://www.dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/",
+      "url": "https://www.dexerto.com/gta/gta-6-online-reportedly-still-in-development-and-wont-arrive-until-at-least-summer-2027-3435476/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "GTA 6 Online reportedly still in development and won’t arrive until at least summer 2027",
+      "titular": "GTA 6 Online llega al menos en verano 2027",
+      "facebook_id": "1469416036253963_122103486825573128",
+      "fecha": "2026-12-09 21:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3310,6 +3326,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796848808
+    },
+    "2026-12-09 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796852489
     }
   },
   "memes": [
