@@ -2676,7 +2676,31 @@
       "titulo_original": "Diseño traslúcido, toques dorados y el Rubius como creador: así son el nuevo teclado y ratón gaming que ya puedes reservar",
       "titular": "KatBoard Neo y MadMouse Neo llegan el 18 de diciembre",
       "facebook_id": "1469416036253963_122103200151573128",
-      "fecha": "2026-12-09 15:38 UTC"
+      "fecha": "2026-12-09 15:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796834256
+    },
+    {
+      "tema": "ninja",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796834399,
+      "hora_utc": 16,
+      "id": "https://www.3djuegos.com/juegos/ghost-of-tsushima/noticias/creadores-batman-ninja-cambian-gotham-ghost-of-tsushima-su-nuevo-anime-mongoles-no-mayor-peligro",
+      "url": "https://www.3djuegos.com/juegos/ghost-of-tsushima/noticias/creadores-batman-ninja-cambian-gotham-ghost-of-tsushima-su-nuevo-anime-mongoles-no-mayor-peligro",
+      "fuente": "3DJuegos",
+      "titulo_original": "Los creadores de Batman Ninja cambian Gotham por Ghost of Tsushima, y en su nuevo anime los mongoles ya no son el mayor peligro",
+      "titular": "Crunchyroll tendrá Ghost of Tsushima: Legends hasta 2028",
+      "facebook_id": "122103252693573128",
+      "fecha": "2026-12-09 16:39 UTC",
+      "instagram_id": "18100638461127903"
     }
   ],
   "comentarios_vistos": [
@@ -3184,6 +3208,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796830763
+    },
+    "2026-12-09 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796834430
     }
   },
   "memes": [
