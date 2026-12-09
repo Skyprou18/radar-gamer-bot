@@ -2627,6 +2627,23 @@
       "titular": "Bewitching llega al nivel 25 y regresa con todo",
       "facebook_id": "122102409915573128",
       "fecha": "2026-12-08 22:41 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "geek",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796809801,
+      "hora_utc": 9,
+      "id": "yt:Wxp4qix5Kzc",
+      "url": "https://www.youtube.com/watch?v=Wxp4qix5Kzc",
+      "fuente": "IGN",
+      "titulo_original": "Marvel Rivals - Official Dracula Character Reveal Trailer",
+      "titular": "Marvel Rivals revela al vampiro Dracula en nuevo tráiler",
+      "facebook_id": "122102857575573128",
+      "fecha": "2026-12-09 09:50 UTC",
+      "instagram_id": "18093379406262658"
     }
   ],
   "comentarios_vistos": [
@@ -3611,6 +3628,10 @@
     {
       "id": "1BWuT7sNto658OsGcpu9WEhtslS9HxPxY",
       "ts": 1796762707
+    },
+    {
+      "id": "1vOhCCk50Y7ASL3UzJRSvMC19NnGjGAMJ",
+      "ts": 1796809801
     }
   ],
   "conversacion": [
