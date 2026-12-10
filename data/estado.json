@@ -2929,6 +2929,22 @@
       "facebook_id": "122104176597573128",
       "fecha": "2026-12-10 14:39 UTC",
       "instagram_id": "18152597410497021"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796917100,
+      "hora_utc": 15,
+      "id": "vandal/noticias/2026343028",
+      "url": "https://vandal.elespanol.com/noticia/2026343028/gta-6-para-pc-en-the-game-awards-un-extrano-movimiento-de-rockstar-en-steam-dispara-los-rumores/",
+      "fuente": "Vandal",
+      "titulo_original": "¿GTA 6 para PC en The Game Awards? Un extraño movimiento de Rockstar en Steam dispara los rumores",
+      "titular": "Más de 30 entradas de Rockstar en Steam apuntan a GTA 6 para PC",
+      "facebook_id": "1469416036253963_122104224939573128",
+      "fecha": "2026-12-10 15:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3501,6 +3517,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796913633
+    },
+    "2026-12-10 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796917137
     }
   },
   "memes": [
