@@ -2944,7 +2944,30 @@
       "titulo_original": "¿GTA 6 para PC en The Game Awards? Un extraño movimiento de Rockstar en Steam dispara los rumores",
       "titular": "Más de 30 entradas de Rockstar en Steam apuntan a GTA 6 para PC",
       "facebook_id": "1469416036253963_122104224939573128",
-      "fecha": "2026-12-10 15:38 UTC"
+      "fecha": "2026-12-10 15:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796918625
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "gancho_tipo": null,
+      "ts": 1796918711,
+      "hora_utc": 16,
+      "id": "yt:LyjqWH9sMHU",
+      "url": "https://www.youtube.com/watch?v=LyjqWH9sMHU",
+      "fuente": "IGN",
+      "titulo_original": "Fortnite x Kung Fu Panda - Official Trailer",
+      "titular": "FORTNITE lanza trailer oficial con Kung Fu Panda",
+      "facebook_id": "1469416036253963_122104246011573128",
+      "fecha": "2026-12-10 16:05 UTC"
     }
   ],
   "comentarios_vistos": [
