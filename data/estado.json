@@ -2951,7 +2951,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796918625
+      "medido_ts": 1796933025
     },
     {
       "tema": "fortnite",
@@ -2974,7 +2974,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796920665
+      "medido_ts": 1796933025
     },
     {
       "tema": null,
@@ -3044,7 +3044,30 @@
       "titulo_original": "Ofertas del día",
       "titular": "Ofertas del día",
       "facebook_id": "1469416036253963_122104421571573128",
-      "fecha": "2026-12-10 19:38 UTC"
+      "fecha": "2026-12-10 19:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796933025
+    },
+    {
+      "tema": "minecraft",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 5,
+      "gancho_tipo": null,
+      "ts": 1796933102,
+      "hora_utc": 20,
+      "id": "yt:UWBpaCuAodo",
+      "url": "https://www.youtube.com/watch?v=UWBpaCuAodo",
+      "fuente": "IGN",
+      "titulo_original": "Minecraft x Shrek - Official DLC Trailer",
+      "titular": "Minecraft x Shrek: el nuevo DLC oficial ya tiene tráiler",
+      "facebook_id": "1469416036253963_122104439139573128",
+      "fecha": "2026-12-10 20:05 UTC"
     }
   ],
   "comentarios_vistos": [
