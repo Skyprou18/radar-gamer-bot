@@ -2992,6 +2992,22 @@
       "facebook_id": "122104277985573128",
       "fecha": "2026-12-10 16:41 UTC",
       "instagram_id": "18348615481262239"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796924334,
+      "hora_utc": 17,
+      "id": "vandal/noticias/2026344040",
+      "url": "https://vandal.elespanol.com/noticia/2026344040/marvel-y-xbox-se-alian-para-crear-la-espectacular-doombox-una-xbox-series-x-inspirada-por-vengadores-doomsday/",
+      "fuente": "Vandal",
+      "titulo_original": "Marvel y XBOX se alían para crear la espectacular DOOMBOX, una XBOX Series X inspirada por Vengadores: Doomsday",
+      "titular": "Xbox Series X DOOMBOX se lanza con diseño de Doctor Muerte",
+      "facebook_id": "1469416036253963_122104321233573128",
+      "fecha": "2026-12-10 17:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3574,6 +3590,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796920946
+    },
+    "2026-12-10 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796924371
     }
   },
   "memes": [
