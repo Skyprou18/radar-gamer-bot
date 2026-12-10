@@ -2875,6 +2875,19 @@
       "facebook_id": "122103654603573128",
       "fecha": "2026-12-10 02:39 UTC",
       "instagram_id": "18110498039338863"
+    },
+    {
+      "formato": "conversacion:nostalgia",
+      "tema": "nostalgia",
+      "ts": 1796873863,
+      "hora_utc": 3,
+      "id": "conversacion:nostalgia:Pokémon Rojo y Azul",
+      "url": "https://es.wikipedia.org/wiki/Pok%C3%A9mon_rojo_y_Pok%C3%A9mon_azul",
+      "fuente": "Wikipedia",
+      "titulo_original": "Pokémon rojo y Pokémon azul",
+      "titular": "¿TE ACUERDAS DE POKÉMON ROJO Y AZUL?",
+      "facebook_id": "1469416036253963_122103691299573128",
+      "fecha": "2026-12-10 03:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3432,6 +3445,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796870414
+    },
+    "2026-12-10 03:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796873863
     }
   },
   "memes": [
@@ -3980,6 +3998,11 @@
       "formato": "ofertas",
       "id": "gp:3869",
       "ts": 1796845090
+    },
+    {
+      "formato": "nostalgia",
+      "id": "Pokémon Rojo y Azul",
+      "ts": 1796873863
     }
   ]
 }
