@@ -2967,7 +2967,31 @@
       "titulo_original": "Fortnite x Kung Fu Panda - Official Trailer",
       "titular": "FORTNITE lanza trailer oficial con Kung Fu Panda",
       "facebook_id": "1469416036253963_122104246011573128",
-      "fecha": "2026-12-10 16:05 UTC"
+      "fecha": "2026-12-10 16:05 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796920665
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796920915,
+      "hora_utc": 16,
+      "id": "twitch:DignifiedImportantEchidnaBuddhaBar-NWfvIMwGKNHgFSgD",
+      "url": "https://www.twitch.tv/clutch_fii/clip/DignifiedImportantEchidnaBuddhaBar-NWfvIMwGKNHgFSgD",
+      "fuente": "Twitch (clutch_fii)",
+      "titulo_original": "ローレンチーム編成を見た反応",
+      "titular": "Reacción de clutch_fii al equipo de Lauren",
+      "facebook_id": "122104277985573128",
+      "fecha": "2026-12-10 16:41 UTC",
+      "instagram_id": "18348615481262239"
     }
   ],
   "comentarios_vistos": [
@@ -3545,6 +3569,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796917137
+    },
+    "2026-12-10 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796920946
     }
   },
   "memes": [
@@ -4005,6 +4034,11 @@
       "tipo": "twitch",
       "id": "ToughBreakableDumplingsFrankerZ-AgrWWpTeK-kKNYdc",
       "ts": 1796863343
+    },
+    {
+      "tipo": "twitch",
+      "id": "DignifiedImportantEchidnaBuddhaBar-NWfvIMwGKNHgFSgD",
+      "ts": 1796920946
     }
   ],
   "huellas_imagenes": [
