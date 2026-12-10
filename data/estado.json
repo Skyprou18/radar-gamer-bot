@@ -3067,7 +3067,30 @@
       "titulo_original": "Minecraft x Shrek - Official DLC Trailer",
       "titular": "Minecraft x Shrek: el nuevo DLC oficial ya tiene tráiler",
       "facebook_id": "1469416036253963_122104439139573128",
-      "fecha": "2026-12-10 20:05 UTC"
+      "fecha": "2026-12-10 20:05 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796935063
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796935410,
+      "hora_utc": 20,
+      "id": "twitch:ColorfulSavageOctopusAMPTropPunch-uTfvmZdsYgLeX6rS",
+      "url": "https://www.twitch.tv/pira_real/clip/ColorfulSavageOctopusAMPTropPunch-uTfvmZdsYgLeX6rS",
+      "fuente": "Twitch (PIRA_real)",
+      "titulo_original": "ウェスカー「うち来い、お前」",
+      "titular": "PIRA_real lanza Wesker y dice: \"¡Uchii, owae!\"",
+      "facebook_id": "122104466751573128",
+      "fecha": "2026-12-10 20:43 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3665,6 +3688,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796931504
+    },
+    "2026-12-10 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796935451
     }
   },
   "memes": [
@@ -4130,6 +4158,11 @@
       "tipo": "twitch",
       "id": "DignifiedImportantEchidnaBuddhaBar-NWfvIMwGKNHgFSgD",
       "ts": 1796920946
+    },
+    {
+      "tipo": "twitch",
+      "id": "ColorfulSavageOctopusAMPTropPunch-uTfvmZdsYgLeX6rS",
+      "ts": 1796935451
     }
   ],
   "huellas_imagenes": [
