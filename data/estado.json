@@ -3106,7 +3106,31 @@
       "titulo_original": "GTA 6 se desploma en Japón y Dragon Quest Monsters: El Reino Marchito se convierte en el nuevo rey de las ventas",
       "titular": "Dragon Quest Monsters: El Reino Marchito lidera ventas en Japón",
       "facebook_id": "1469416036253963_122104504329573128",
-      "fecha": "2026-12-10 21:38 UTC"
+      "fecha": "2026-12-10 21:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796942252
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796942516,
+      "hora_utc": 22,
+      "id": "https://www.nintendolife.com/#article-210407",
+      "url": "https://www.nintendolife.com/news/2026/12/bioshock-collection-receives-surprise-update-now-enhanced-on-switch-2",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Bioshock Collection Receives Surprise Update, Now Enhanced On Switch 2",
+      "titular": "BioShock Legacy Collection llega gratis con 60 fps en Switch 2",
+      "facebook_id": "122104546377573128",
+      "fecha": "2026-12-10 22:41 UTC",
+      "instagram_id": "17913315312598338"
     }
   ],
   "comentarios_vistos": [
@@ -3714,6 +3738,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796938760
+    },
+    "2026-12-10 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796942547
     }
   },
   "memes": [
@@ -4217,6 +4246,14 @@
       "ts": 1796928026,
       "h": [
         "584831588554063614",
+        "8138269478764298816"
+      ]
+    },
+    {
+      "ts": 1796942516,
+      "h": [
+        "4394628987768602880",
+        "8138284901179965504",
         "8138269478764298816"
       ]
     }
