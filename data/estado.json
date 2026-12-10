@@ -1804,7 +1804,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": "gta",
@@ -1858,7 +1858,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": null,
@@ -1912,7 +1912,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": "ninja",
@@ -1950,7 +1950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": null,
@@ -2020,7 +2020,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": null,
@@ -2058,7 +2058,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": null,
@@ -2096,7 +2096,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": null,
@@ -2133,7 +2133,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "id": "historia:986835314216909",
@@ -2200,7 +2200,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": "overwatch",
@@ -2240,7 +2240,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": null,
@@ -2297,7 +2297,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": null,
@@ -2368,7 +2368,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": "fortnite",
@@ -2442,7 +2442,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": "minecraft",
@@ -2516,7 +2516,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": "cyberpunk",
@@ -2570,7 +2570,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": "sonic",
@@ -2610,7 +2610,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": null,
@@ -2683,7 +2683,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": "ninja",
@@ -2760,7 +2760,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796863050
+      "medido_ts": 1796877456
     },
     {
       "tema": null,
@@ -2887,7 +2887,31 @@
       "titulo_original": "Pokémon rojo y Pokémon azul",
       "titular": "¿TE ACUERDAS DE POKÉMON ROJO Y AZUL?",
       "facebook_id": "1469416036253963_122103691299573128",
-      "fecha": "2026-12-10 03:37 UTC"
+      "fecha": "2026-12-10 03:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796877456
+    },
+    {
+      "tema": "street fighter",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796877591,
+      "hora_utc": 4,
+      "id": "https://www.gematsu.com/?p=1091886",
+      "url": "https://www.gematsu.com/2026/12/street-fighter-6-sales-top-eight-million",
+      "fuente": "Gematsu",
+      "titulo_original": "Street Fighter 6 sales top eight million",
+      "titular": "Street Fighter 6 supera ocho millones de copias vendidas",
+      "facebook_id": "122103728955573128",
+      "fecha": "2026-12-10 04:39 UTC",
+      "instagram_id": "18117835496028726"
     }
   ],
   "comentarios_vistos": [
@@ -3450,6 +3474,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796873863
+    },
+    "2026-12-10 04:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796877620
     }
   },
   "memes": [
@@ -3910,6 +3939,16 @@
         "8583329976187905",
         "17671892090848020480"
       ]
+    },
+    {
+      "ts": 1796877591,
+      "h": [
+        "2323431296303641660",
+        "9331884504230388735",
+        "5764717736943840",
+        "9403991821593213439",
+        "72484083818820471"
+      ]
     }
   ],
   "clips_drive": [
@@ -3956,6 +3995,10 @@
     {
       "id": "18k0HDV8VWKlCAKtiKJrk1rfcMbPxZYzo",
       "ts": 1796870382
+    },
+    {
+      "id": "1Qq0a43zwesp3tklV3LTcYsquoUARzdFA",
+      "ts": 1796877591
     }
   ],
   "conversacion": [
