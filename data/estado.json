@@ -3032,6 +3032,19 @@
       "facebook_id": "122104367751573128",
       "fecha": "2026-12-10 18:40 UTC",
       "instagram_id": "18655280545060962"
+    },
+    {
+      "formato": "conversacion:ofertas",
+      "tema": "ofertas",
+      "ts": 1796931504,
+      "hora_utc": 19,
+      "id": "conversacion:ofertas:2026-12-10",
+      "url": "https://store.steampowered.com/specials",
+      "fuente": "Steam",
+      "titulo_original": "Ofertas del día",
+      "titular": "Ofertas del día",
+      "facebook_id": "1469416036253963_122104421571573128",
+      "fecha": "2026-12-10 19:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -3624,6 +3637,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796928069
+    },
+    "2026-12-10 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796931504
     }
   },
   "memes": [
@@ -4212,6 +4230,16 @@
       "formato": "nostalgia",
       "id": "Pokémon Rojo y Azul",
       "ts": 1796873863
+    },
+    {
+      "formato": "ofertas",
+      "id": "3768760",
+      "ts": 1796931504
+    },
+    {
+      "formato": "ofertas",
+      "id": "gp:3879",
+      "ts": 1796931504
     }
   ]
 }
