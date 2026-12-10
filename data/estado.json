@@ -2723,7 +2723,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796855858
+      "medido_ts": 1796870253
     },
     {
       "tema": null,
@@ -2800,7 +2800,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796855858
+      "medido_ts": 1796870253
     },
     {
       "tema": null,
@@ -2850,7 +2850,31 @@
       "titulo_original": "PlayStation Plus suma Astro Bot, Mass Effect y más juegazos en diciembre",
       "titular": "PlayStation Plus suma Astro Bot y Mass Effect Legendary Edition",
       "facebook_id": "1469416036253963_122103621387573128",
-      "fecha": "2026-12-10 01:39 UTC"
+      "fecha": "2026-12-10 01:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796870253
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796870382,
+      "hora_utc": 2,
+      "id": "0eb429bd-ed9b-4b03-a321-f078584aaf78",
+      "url": "https://www.ign.com/articles/a-wasteland-full-of-cats-is-an-official-fallout-hidden-object-game-promoting-the-adoption-and-rescue-of-cats-and-its-out-now-on-steam",
+      "fuente": "IGN",
+      "titulo_original": "A Wasteland Full of Cats Is an Official Fallout Hidden-Object Game Promoting the Adoption and Rescue of Cats — and It's Out Now on Steam",
+      "titular": "OFICIAL: Bethesda lanza un nuevo juego de Fallout de buscar gatos",
+      "facebook_id": "122103654603573128",
+      "fecha": "2026-12-10 02:39 UTC",
+      "instagram_id": "18110498039338863"
     }
   ],
   "comentarios_vistos": [
@@ -3403,6 +3427,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796866836
+    },
+    "2026-12-10 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796870414
     }
   },
   "memes": [
@@ -3896,6 +3925,10 @@
     {
       "id": "1dseDtWrUqmQyoncUajRDPU_8hFFyBlVw",
       "ts": 1796848775
+    },
+    {
+      "id": "18k0HDV8VWKlCAKtiKJrk1rfcMbPxZYzo",
+      "ts": 1796870382
     }
   ],
   "conversacion": [
