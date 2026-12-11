@@ -141,4 +141,4 @@ jobs:
           git config user.name "gaming-news-bot"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/estado.json
-          git diff --cached --quiet || (git commit -m "Actualizar estado del bot" && git pull --rebase --autostash && git push)
+          git diff --cached --quiet || (git commit -m "Actualizar estado del bot" && for i in 1 2 3 4; do git pull --rebase --autostash && git push && break; sleep 7; done)
