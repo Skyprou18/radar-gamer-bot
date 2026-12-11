@@ -3163,7 +3163,31 @@
       "titulo_original": "Stage Tour - Official 'Next Big Thing' Trailer",
       "titular": "Stage Tour lanza su trailer oficial y ya está disponible",
       "facebook_id": "1469416036253963_122104604367573128",
-      "fecha": "2026-12-11 00:18 UTC"
+      "fecha": "2026-12-11 00:18 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796948587
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796948732,
+      "hora_utc": 0,
+      "id": "yt:LRvFZYpdKiY",
+      "url": "https://www.youtube.com/watch?v=LRvFZYpdKiY",
+      "fuente": "IGN",
+      "titulo_original": "Stage Tour - Official 'Next Big Thing' Trailer",
+      "titular": "Stage Tour arrasa con su nuevo tráiler",
+      "facebook_id": "122104607103573128",
+      "fecha": "2026-12-11 00:25 UTC",
+      "instagram_id": "17882916729561186"
     }
   ],
   "comentarios_vistos": [
@@ -4352,6 +4376,10 @@
     {
       "id": "1qiDA2jKhUPVYfs5HhTpD1U8FHQLzgyKz",
       "ts": 1796947958
+    },
+    {
+      "id": "1N0iAZLMTOadgldWjUGpwrWhGOeGxUU-o",
+      "ts": 1796948732
     }
   ],
   "conversacion": [
