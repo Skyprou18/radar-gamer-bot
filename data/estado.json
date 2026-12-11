@@ -4920,7 +4920,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796964094
+      "medido_ts": 1796975138
     },
     {
       "tema": null,
@@ -5718,6 +5718,23 @@
       "facebook_id": "122104898031573128",
       "fecha": "2026-12-11 07:44 UTC",
       "instagram_id": "18177866743462020"
+    },
+    {
+      "tema": "the witcher",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796975263,
+      "hora_utc": 7,
+      "id": "yt:3nsmiAHU6aI",
+      "url": "https://www.youtube.com/watch?v=3nsmiAHU6aI",
+      "fuente": "thegameawards",
+      "titulo_original": "The Witcher 3: Wild Hunt Wins Best Ongoing Game at The Game Awards 2026",
+      "titular": "The Witcher 3: Wild Hunt gana Mejor Juego Continuo en los Game Awards 2026",
+      "facebook_id": "122104899363573128",
+      "fecha": "2026-12-11 07:47 UTC",
+      "instagram_id": "18133560688871917"
     }
   ],
   "comentarios_vistos": [
@@ -7209,6 +7226,10 @@
     {
       "id": "1d2c0NpUdiEvaCircIx0InUZlmrNyiREM",
       "ts": 1796975078
+    },
+    {
+      "id": "1jQT8YXFLWGyUrbWgzbuORccTbcxCKmY9",
+      "ts": 1796975263
     }
   ],
   "conversacion": [
