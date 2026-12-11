@@ -3641,6 +3641,23 @@
       "facebook_id": "122104658289573128",
       "fecha": "2026-12-11 01:41 UTC",
       "instagram_id": "18180481828454476"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796953526,
+      "hora_utc": 1,
+      "id": "yt:pA_lpKJlVVg",
+      "url": "https://www.youtube.com/watch?v=pA_lpKJlVVg",
+      "fuente": "IGN",
+      "titulo_original": "Ovates of the Wheel - Official Reveal Trailer | The Game Awards 2026",
+      "titular": "OVATES OF THE WHEEL: Nuevo trailer revela mundo low‑poly de Sea of Stars",
+      "facebook_id": "122104660971573128",
+      "fecha": "2026-12-11 01:45 UTC",
+      "instagram_id": "18150915202574213"
     }
   ],
   "comentarios_vistos": [
@@ -4864,6 +4881,10 @@
     {
       "id": "1WKt4FJvkj5AoY6z2MS5QZyjsdZLqBEaM",
       "ts": 1796952902
+    },
+    {
+      "id": "1F3nzOH294FWBFzDYHo8HTJ-r_wTXCS4B",
+      "ts": 1796953526
     }
   ],
   "conversacion": [
