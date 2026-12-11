@@ -3312,7 +3312,30 @@
       "titulo_original": "Best Esports Game, Athlete, and Team at The Game Awards 2026",
       "titular": "GOTTA: Geoff Keighley anuncia los ganadores de Esports en los Game Awards 2026",
       "facebook_id": "1469416036253963_122104630959573128",
-      "fecha": "2026-12-11 01:02 UTC"
+      "fecha": "2026-12-11 01:02 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796950992
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796951076,
+      "hora_utc": 1,
+      "id": "yt:ukqihTOAn8w",
+      "url": "https://www.youtube.com/watch?v=ukqihTOAn8w",
+      "fuente": "thegameawards",
+      "titulo_original": "Veera World Premiere Trailer from The Game Awards 2026",
+      "titular": "VEERA revela su tráiler mundial en The Game Awards 2026",
+      "facebook_id": "1469416036253963_122104632051573128",
+      "fecha": "2026-12-11 01:04 UTC"
     }
   ],
   "comentarios_vistos": [
