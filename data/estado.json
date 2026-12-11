@@ -3358,7 +3358,30 @@
       "titulo_original": "Monster Hunter Wilds: Ascendance - Open Beta Test Trailer | The Game Awards 2026",
       "titular": "Monster Hunter Wilds: Ascendance abre su beta en diciembre",
       "facebook_id": "1469416036253963_122104635477573128",
-      "fecha": "2026-12-11 01:07 UTC"
+      "fecha": "2026-12-11 01:07 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796951260
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796951329,
+      "hora_utc": 1,
+      "id": "yt:9VOAa7pCdGs",
+      "url": "https://www.youtube.com/watch?v=9VOAa7pCdGs",
+      "fuente": "thegameawards",
+      "titulo_original": "Orbitals Wins Best Debut Indie Game at The Game Awards 2026",
+      "titular": "Orbitals gana el premio a Mejor Debut Indie en The Game Awards 2026",
+      "facebook_id": "1469416036253963_122104636629573128",
+      "fecha": "2026-12-11 01:08 UTC"
     }
   ],
   "comentarios_vistos": [
