@@ -3203,7 +3203,30 @@
       "titulo_original": "C2135 World Premiere Trailer from The Game Awards 2026",
       "titular": "C2135 revela su trailer oficial en The Game Awards 2026",
       "facebook_id": "1469416036253963_122104618047573128",
-      "fecha": "2026-12-11 00:42 UTC"
+      "fecha": "2026-12-11 00:42 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796950012
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 3,
+      "gancho_tipo": null,
+      "ts": 1796950130,
+      "hora_utc": 0,
+      "id": "yt:vhi6TO5SnIc",
+      "url": "https://www.youtube.com/watch?v=vhi6TO5SnIc",
+      "fuente": "thegameawards",
+      "titulo_original": "Star Wars: Galactic Racer Wins Best Sports / Racing Game at The Game Awards 2026",
+      "titular": "Star Wars: Galactic Racer gana Mejor juego de carreras en The Game Awards 2026",
+      "facebook_id": "1469416036253963_122104622817573128",
+      "fecha": "2026-12-11 00:48 UTC"
     }
   ],
   "comentarios_vistos": [
