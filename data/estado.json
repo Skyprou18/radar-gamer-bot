@@ -4519,7 +4519,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796961269
+      "medido_ts": 1796972109
     },
     {
       "tema": null,
@@ -5548,6 +5548,23 @@
       "facebook_id": "122104858869573128",
       "fecha": "2026-12-11 06:53 UTC",
       "instagram_id": "18101891363661254"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796972261,
+      "hora_utc": 6,
+      "id": "yt:uovCuQaV6Xo",
+      "url": "https://www.youtube.com/watch?v=uovCuQaV6Xo",
+      "fuente": "Xbox",
+      "titulo_original": "LUFONA: Lior's Nocturne - Reveal Trailer",
+      "titular": "Xbox presenta por sorpresa el nuevo LUFONA: Lior's Nocturne",
+      "facebook_id": "122104861545573128",
+      "fecha": "2026-12-11 06:57 UTC",
+      "instagram_id": "17913979683605499"
     }
   ],
   "comentarios_vistos": [
@@ -6999,6 +7016,10 @@
     {
       "id": "1jqM-p-SLGESE4oCMyN3N4lBym4cUUqCE",
       "ts": 1796971994
+    },
+    {
+      "id": "1NyXbAcsHM2Q7TeanX1idkvItOGMy7GAT",
+      "ts": 1796972261
     }
   ],
   "conversacion": [
