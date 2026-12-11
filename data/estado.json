@@ -4413,6 +4413,19 @@
       "titular": "CLUTCH confirma su fecha de lanzamiento para el 2027",
       "facebook_id": "1469416036253963_122104737105573128",
       "fecha": "2026-12-11 03:38 UTC"
+    },
+    {
+      "formato": "conversacion:debate",
+      "tema": "debate",
+      "ts": 1796960377,
+      "hora_utc": 3,
+      "id": "conversacion:debate:https://www.youtube.com/watch?v=itkgXt-6bJs",
+      "url": "https://www.youtube.com/watch?v=itkgXt-6bJs",
+      "fuente": "thegameawards",
+      "titulo_original": "Fortnite and Final Fantasy VII World Premiere Trailer from The Game Awards 2026",
+      "titular": "¿Qué opinas de la colaboración entre Fortnite y Final Fantasy VII?",
+      "facebook_id": "1469416036253963_122104737507573128",
+      "fecha": "2026-12-11 03:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -5042,6 +5055,11 @@
       "ok": true,
       "ts": 1796956787,
       "detalle": "sustituida por un reel de hace 13 min"
+    },
+    "2026-12-11 03:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796960377
     }
   },
   "memes": [
@@ -5769,6 +5787,11 @@
       "formato": "ofertas",
       "id": "gp:3879",
       "ts": 1796931504
+    },
+    {
+      "formato": "debate",
+      "id": "https://www.youtube.com/watch?v=itkgXt-6bJs",
+      "ts": 1796960377
     }
   ]
 }
