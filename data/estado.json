@@ -3226,7 +3226,30 @@
       "titulo_original": "Star Wars: Galactic Racer Wins Best Sports / Racing Game at The Game Awards 2026",
       "titular": "Star Wars: Galactic Racer gana Mejor juego de carreras en The Game Awards 2026",
       "facebook_id": "1469416036253963_122104622817573128",
-      "fecha": "2026-12-11 00:48 UTC"
+      "fecha": "2026-12-11 00:48 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796950164
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1796950266,
+      "hora_utc": 0,
+      "id": "yt:asNwEogA8YU",
+      "url": "https://www.youtube.com/watch?v=asNwEogA8YU",
+      "fuente": "thegameawards",
+      "titulo_original": "Besiege Together World Premiere Trailer from The Game Awards 2026",
+      "titular": "Besiege Together lanza su trailer oficial en The Game Awards 2026",
+      "facebook_id": "1469416036253963_122104624323573128",
+      "fecha": "2026-12-11 00:51 UTC"
     }
   ],
   "comentarios_vistos": [
