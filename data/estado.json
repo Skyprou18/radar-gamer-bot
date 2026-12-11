@@ -3576,7 +3576,31 @@
       "titulo_original": "Best User Creation, Content Creator Of The Year, and VR/AR at The Game Awards 2026",
       "titular": "Geoff Keighley anuncia los ganadores de The Game Awards 2026",
       "facebook_id": "1469416036253963_122104650591573128",
-      "fecha": "2026-12-11 01:29 UTC"
+      "fecha": "2026-12-11 01:29 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796952621
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1796952705,
+      "hora_utc": 1,
+      "id": "yt:Ogp9ZqSFBOE",
+      "url": "https://www.youtube.com/watch?v=Ogp9ZqSFBOE",
+      "fuente": "IGN",
+      "titulo_original": "C2135 - Official Reveal Trailer | The Game Awards 2026",
+      "titular": "C2135: Kill God 17 revela su primer trailer en The Game Awards",
+      "facebook_id": "122104651887573128",
+      "fecha": "2026-12-11 01:31 UTC",
+      "instagram_id": "17898746865683926"
     }
   ],
   "comentarios_vistos": [
@@ -4787,6 +4811,10 @@
     {
       "id": "1YGYLEYCtD4zOxQFQ_ffnnGrZ3uDMoh1H",
       "ts": 1796952403
+    },
+    {
+      "id": "1U4fgQOCOUuV8wsf13pL4oA1UC50s4JYn",
+      "ts": 1796952705
     }
   ],
   "conversacion": [
