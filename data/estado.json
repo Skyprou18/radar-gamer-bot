@@ -3616,7 +3616,14 @@
       "titulo_original": "Street Fighter 6 with Tifa World Premiere Trailer from The Game Awards 2026",
       "titular": "Street Fighter 6 presenta a Tifa en su estreno mundial",
       "facebook_id": "1469416036253963_122104653495573128",
-      "fecha": "2026-12-11 01:35 UTC"
+      "fecha": "2026-12-11 01:35 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796952944
     }
   ],
   "comentarios_vistos": [
