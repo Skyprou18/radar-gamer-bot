@@ -5327,6 +5327,23 @@
       "facebook_id": "122104809141573128",
       "fecha": "2026-12-11 05:32 UTC",
       "instagram_id": "18123282461085225"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796967309,
+      "hora_utc": 5,
+      "id": "yt:Y4EFMfI3DG0",
+      "url": "https://www.youtube.com/watch?v=Y4EFMfI3DG0",
+      "fuente": "thegameawards",
+      "titulo_original": "Sundown World Premiere Trailer from The Game Awards 2026",
+      "titular": "Sundown se muestra por primera vez en The Game Awards 2026",
+      "facebook_id": "122104810017573128",
+      "fecha": "2026-12-11 05:35 UTC",
+      "instagram_id": "18151099729599337"
     }
   ],
   "comentarios_vistos": [
@@ -6716,6 +6733,10 @@
     {
       "id": "1vV2E9CTmgpG9Nadvvdsy2KlGSG9CQIp9",
       "ts": 1796967131
+    },
+    {
+      "id": "1zu9Y3j2z6Su5vVqZVVU3lxjD-71lS8a-",
+      "ts": 1796967309
     }
   ],
   "conversacion": [
