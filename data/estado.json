@@ -4366,7 +4366,30 @@
       "titulo_original": "EXODUS - Who Lives Forever | The Game Awards Trailer",
       "titular": "EXODUS confirma su lanzamiento y ya tiene demo jugable",
       "facebook_id": "1469416036253963_122104731813573128",
-      "fecha": "2026-12-11 03:32 UTC"
+      "fecha": "2026-12-11 03:32 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796960003
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796960080,
+      "hora_utc": 3,
+      "id": "yt:34MQ0CIpquM",
+      "url": "https://www.youtube.com/watch?v=34MQ0CIpquM",
+      "fuente": "GameSpot",
+      "titulo_original": "The Duskbloods Release Date Trailer | The Game Awards 2026",
+      "titular": "The Duskbloods ya tiene fecha en Nintendo Switch 2",
+      "facebook_id": "1469416036253963_122104734777573128",
+      "fecha": "2026-12-11 03:34 UTC"
     }
   ],
   "comentarios_vistos": [
