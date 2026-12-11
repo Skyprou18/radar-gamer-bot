@@ -4160,7 +4160,30 @@
       "titulo_original": "Kingdom Hearts IV World Premiere Trailer from The Game Awards 2026",
       "titular": "Kingdom Hearts 4 se luce por sorpresa con su nuevo tráiler",
       "facebook_id": "1469416036253963_122104710489573128",
-      "fecha": "2026-12-11 03:04 UTC"
+      "fecha": "2026-12-11 03:04 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796958307
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 4,
+      "gancho_tipo": null,
+      "ts": 1796958413,
+      "hora_utc": 3,
+      "id": "yt:k0Mys7ki55I",
+      "url": "https://www.youtube.com/watch?v=k0Mys7ki55I",
+      "fuente": "GameSpot",
+      "titulo_original": "Project Sanguis - Official Cinematic Teaser Trailer",
+      "titular": "Project Sanguis lanza su teaser cinematográfico oficial",
+      "facebook_id": "1469416036253963_122104712031573128",
+      "fecha": "2026-12-11 03:06 UTC"
     }
   ],
   "comentarios_vistos": [
