@@ -5205,7 +5205,31 @@
       "titulo_original": "Best Community Support, Mobile Game, Family Game, and Narrative at The Game Awards 2026",
       "titular": "THE Game Awards 2026 ya tiene a sus primeros ganadores",
       "facebook_id": "1469416036253963_122104800885573128",
-      "fecha": "2026-12-11 05:14 UTC"
+      "fecha": "2026-12-11 05:14 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796966130
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796966247,
+      "hora_utc": 5,
+      "id": "yt:EF2UR_b4-dI",
+      "url": "https://www.youtube.com/watch?v=EF2UR_b4-dI",
+      "fuente": "GameSpot",
+      "titulo_original": "Persona 30th Anniversary Musical Performance with Persona 6 Teaser | The Game Awards 2026",
+      "titular": "PERSONA 6 confirma su primer avance oficial en The Game Awards",
+      "facebook_id": "122104802367573128",
+      "fecha": "2026-12-11 05:17 UTC",
+      "instagram_id": "18029735996868713"
     }
   ],
   "comentarios_vistos": [
@@ -6579,6 +6603,10 @@
     {
       "id": "1n1bGmFNDV5Npga-5Lbb2axa0UQiJSS9N",
       "ts": 1796965928
+    },
+    {
+      "id": "1qLozIA_c_6b_PiWDszNmH97mAZ1xz9Ed",
+      "ts": 1796966247
     }
   ],
   "conversacion": [
