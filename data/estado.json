@@ -3148,6 +3148,22 @@
       "facebook_id": "122104597689573128",
       "fecha": "2026-12-11 00:12 UTC",
       "instagram_id": "18036484022913549"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1796948330,
+      "hora_utc": 0,
+      "id": "yt:LRvFZYpdKiY",
+      "url": "https://www.youtube.com/watch?v=LRvFZYpdKiY",
+      "fuente": "IGN",
+      "titulo_original": "Stage Tour - Official 'Next Big Thing' Trailer",
+      "titular": "Stage Tour lanza su trailer oficial y ya está disponible",
+      "facebook_id": "1469416036253963_122104604367573128",
+      "fecha": "2026-12-11 00:18 UTC"
     }
   ],
   "comentarios_vistos": [
