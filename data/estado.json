@@ -3830,6 +3830,22 @@
       "facebook_id": "122104678641573128",
       "fecha": "2026-12-11 02:11 UTC",
       "instagram_id": "18642359614003156"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796955284,
+      "hora_utc": 2,
+      "id": "yt:LkzfLflLJGk",
+      "url": "https://www.youtube.com/watch?v=LkzfLflLJGk",
+      "fuente": "thegameawards",
+      "titulo_original": "Bioshock Memento Mori World Premiere Trailer from The Game Awards 2026",
+      "titular": "Bioshock Memento Mori revela su tráiler de estreno",
+      "facebook_id": "1469416036253963_122104680501573128",
+      "fecha": "2026-12-11 02:14 UTC"
     }
   ],
   "comentarios_vistos": [
