@@ -3601,6 +3601,22 @@
       "facebook_id": "122104651887573128",
       "fecha": "2026-12-11 01:31 UTC",
       "instagram_id": "17898746865683926"
+    },
+    {
+      "tema": "street fighter",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796952902,
+      "hora_utc": 1,
+      "id": "yt:_b7W8tkOnKM",
+      "url": "https://www.youtube.com/watch?v=_b7W8tkOnKM",
+      "fuente": "thegameawards",
+      "titulo_original": "Street Fighter 6 with Tifa World Premiere Trailer from The Game Awards 2026",
+      "titular": "Street Fighter 6 presenta a Tifa en su estreno mundial",
+      "facebook_id": "1469416036253963_122104653495573128",
+      "fecha": "2026-12-11 01:35 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -4815,6 +4831,10 @@
     {
       "id": "1U4fgQOCOUuV8wsf13pL4oA1UC50s4JYn",
       "ts": 1796952705
+    },
+    {
+      "id": "1WKt4FJvkj5AoY6z2MS5QZyjsdZLqBEaM",
+      "ts": 1796952902
     }
   ],
   "conversacion": [
