@@ -5616,6 +5616,23 @@
       "facebook_id": "122104877283573128",
       "fecha": "2026-12-11 07:14 UTC",
       "instagram_id": "18122162045069494"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796973486,
+      "hora_utc": 7,
+      "id": "yt:2rB675svEGA",
+      "url": "https://www.youtube.com/watch?v=2rB675svEGA",
+      "fuente": "Fortnite",
+      "titulo_original": "IT’S DESTINED. FINAL FANTASY VII Remake Series is coming to Fortnite.",
+      "titular": "FINAL FANTASY VII llegará a Fortnite en dos mil veintisiete",
+      "facebook_id": "122104882821573128",
+      "fecha": "2026-12-11 07:18 UTC",
+      "instagram_id": "18106019702453149"
     }
   ],
   "comentarios_vistos": [
@@ -7083,6 +7100,10 @@
     {
       "id": "1atA2tBvaoapfzMYqRYt3ZKAlbV8-Fokd",
       "ts": 1796973280
+    },
+    {
+      "id": "1f3Z69VFHEjk9SeWWQvxGSrraxS4CML6y",
+      "ts": 1796973486
     }
   ],
   "conversacion": [
