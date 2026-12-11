@@ -4920,7 +4920,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -4960,7 +4960,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -5000,7 +5000,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -5023,7 +5023,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -5063,7 +5063,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -5086,7 +5086,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -5109,7 +5109,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -5132,7 +5132,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -5172,7 +5172,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": "resident evil",
@@ -5212,7 +5212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -5252,7 +5252,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": null,
@@ -5292,7 +5292,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797010651
+      "medido_ts": 1797025059
     },
     {
       "tema": "cyberpunk",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797014248
+      "medido_ts": 1797025059
     },
     {
       "tema": "hollow knight",
@@ -6004,6 +6004,22 @@
       "facebook_id": "122105479773573128",
       "fecha": "2026-12-11 20:41 UTC",
       "instagram_id": "18012094337991183"
+    },
+    {
+      "tema": "twitch",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1797025136,
+      "hora_utc": 21,
+      "id": "https://www.dexerto.com/twitch/vtuber-goes-viral-explaining-her-rare-disease-after-twitch-partner-mocks-her-voice-3436128/",
+      "url": "https://www.dexerto.com/twitch/vtuber-goes-viral-explaining-her-rare-disease-after-twitch-partner-mocks-her-voice-3436128/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "VTuber goes viral explaining her rare disease after Twitch Partner mocks her voice",
+      "titular": "VTuber Novi gana viralidad tras denunciar burla por su voz",
+      "facebook_id": "1469416036253963_122105517501573128",
+      "fecha": "2026-12-11 21:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -6674,6 +6690,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797021701
+    },
+    "2026-12-11 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797025173
     }
   },
   "memes": [
