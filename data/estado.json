@@ -5125,7 +5125,31 @@
       "titulo_original": "Injustice 3 | Official Reveal Trailer",
       "titular": "OFICIAL: Injustice 3 anuncia su fecha de lanzamiento para 2027",
       "facebook_id": "1469416036253963_122104794597573128",
-      "fecha": "2026-12-11 05:04 UTC"
+      "fecha": "2026-12-11 05:04 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796965481
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1796965614,
+      "hora_utc": 5,
+      "id": "yt:j57hNzOItYE",
+      "url": "https://www.youtube.com/watch?v=j57hNzOItYE",
+      "fuente": "thegameawards",
+      "titulo_original": "Back 4 Blood 2 World Premiere Trailer from The Game Awards 2026",
+      "titular": "ANUNCIADO OFICIALMENTE Back 4 Blood 2 con su primer tráiler",
+      "facebook_id": "122104796865573128",
+      "fecha": "2026-12-11 05:06 UTC",
+      "instagram_id": "18137891668706727"
     }
   ],
   "comentarios_vistos": [
