@@ -3536,7 +3536,31 @@
       "titulo_original": "Ovates of the Wheel - Official Reveal Trailer | The Game Awards 2026",
       "titular": "OVATES OF THE WHEEL: el nuevo low‑poly que promete aventuras épicas",
       "facebook_id": "1469416036253963_122104647345573128",
-      "fecha": "2026-12-11 01:24 UTC"
+      "fecha": "2026-12-11 01:24 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796952311
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796952403,
+      "hora_utc": 1,
+      "id": "yt:sQHCPyrf2WM",
+      "url": "https://www.youtube.com/watch?v=sQHCPyrf2WM",
+      "fuente": "thegameawards",
+      "titulo_original": "Marvel’s Wolverine Wins Innovation In Accessibility at The Game Awards 2026",
+      "titular": "MARVEL’S WOLVERINE gana Premio Innovación en Accesibilidad",
+      "facebook_id": "122104648263573128",
+      "fecha": "2026-12-11 01:26 UTC",
+      "instagram_id": "18121778821814524"
     }
   ],
   "comentarios_vistos": [
@@ -4743,6 +4767,10 @@
     {
       "id": "1gYjciqcePz1aTCzmWxLnff-NeBQ6-Znf",
       "ts": 1796952147
+    },
+    {
+      "id": "1YGYLEYCtD4zOxQFQ_ffnnGrZ3uDMoh1H",
+      "ts": 1796952403
     }
   ],
   "conversacion": [
