@@ -3719,7 +3719,31 @@
       "titulo_original": "Tales of the Abyss: Reprise - Official Reveal Trailer | The Game Awards 2026",
       "titular": "Tales of the Abyss Reprise: Nuevo tráiler oficial en The Game Awards 2026",
       "facebook_id": "1469416036253963_122104665741573128",
-      "fecha": "2026-12-11 01:53 UTC"
+      "fecha": "2026-12-11 01:53 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796954032
+    },
+    {
+      "tema": "zelda",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1796954163,
+      "hora_utc": 1,
+      "id": "yt:3AkEjKaObm8",
+      "url": "https://www.youtube.com/watch?v=3AkEjKaObm8",
+      "fuente": "thegameawards",
+      "titulo_original": "The Legend of Zelda: Ocarina of Time Wins Best Art Direction at The Game Awards 2026",
+      "titular": "ZELDA: OCARINA DE TIEMPO GANA EL MEJOR DISEÑO ARTÍSTICO EN LOS GAME AWARDS 2026",
+      "facebook_id": "122104667565573128",
+      "fecha": "2026-12-11 01:56 UTC",
+      "instagram_id": "17868515751692619"
     }
   ],
   "comentarios_vistos": [
@@ -4947,6 +4971,10 @@
     {
       "id": "1F3nzOH294FWBFzDYHo8HTJ-r_wTXCS4B",
       "ts": 1796953526
+    },
+    {
+      "id": "1RhkP-d4Zy5cFibvpCFKl54Bi8c2wLhzb",
+      "ts": 1796954163
     }
   ],
   "conversacion": [
