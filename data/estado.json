@@ -2951,7 +2951,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796933025
+      "medido_ts": 1796947876
     },
     {
       "tema": "fortnite",
@@ -2974,7 +2974,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796933025
+      "medido_ts": 1796947876
     },
     {
       "tema": null,
@@ -3051,7 +3051,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796933025
+      "medido_ts": 1796947876
     },
     {
       "tema": "minecraft",
@@ -3074,7 +3074,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796935063
+      "medido_ts": 1796947876
     },
     {
       "tema": null,
@@ -3131,6 +3131,23 @@
       "facebook_id": "122104546377573128",
       "fecha": "2026-12-10 22:41 UTC",
       "instagram_id": "17913315312598338"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796947958,
+      "hora_utc": 0,
+      "id": "yt:LyjqWH9sMHU",
+      "url": "https://www.youtube.com/watch?v=LyjqWH9sMHU",
+      "fuente": "IGN",
+      "titulo_original": "Fortnite x Kung Fu Panda - Official Trailer",
+      "titular": "Fortnite trae a Kung Fu Panda en nuevo tráiler oficial",
+      "facebook_id": "122104597689573128",
+      "fecha": "2026-12-11 00:12 UTC",
+      "instagram_id": "18036484022913549"
     }
   ],
   "comentarios_vistos": [
@@ -4315,6 +4332,10 @@
     {
       "id": "1Qq0a43zwesp3tklV3LTcYsquoUARzdFA",
       "ts": 1796877591
+    },
+    {
+      "id": "1qiDA2jKhUPVYfs5HhTpD1U8FHQLzgyKz",
+      "ts": 1796947958
     }
   ],
   "conversacion": [
