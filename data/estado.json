@@ -4850,7 +4850,30 @@
       "titulo_original": "The Simpsons: Hit & Run Remasdter World Premiere Trailer from The Game Awards 2026",
       "titular": "ANUNCIAN oficialmente el remake de The Simpsons Hit & Run",
       "facebook_id": "1469416036253963_122104775589573128",
-      "fecha": "2026-12-11 04:34 UTC"
+      "fecha": "2026-12-11 04:34 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796963681
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796963770,
+      "hora_utc": 4,
+      "id": "yt:xQZlDxKUIdI",
+      "url": "https://www.youtube.com/watch?v=xQZlDxKUIdI",
+      "fuente": "GameSpot",
+      "titulo_original": "ARMORED CORE PRISONER'S VIGIL | Announcement Trailer",
+      "titular": "ARMORED CORE PRISONERS VIGIL anuncia su llegada para 2027",
+      "facebook_id": "1469416036253963_122104776315573128",
+      "fecha": "2026-12-11 04:36 UTC"
     }
   ],
   "comentarios_vistos": [
