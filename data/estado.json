@@ -3845,7 +3845,31 @@
       "titulo_original": "Bioshock Memento Mori World Premiere Trailer from The Game Awards 2026",
       "titular": "Bioshock Memento Mori revela su tráiler de estreno",
       "facebook_id": "1469416036253963_122104680501573128",
-      "fecha": "2026-12-11 02:14 UTC"
+      "fecha": "2026-12-11 02:14 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796955327
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796955486,
+      "hora_utc": 2,
+      "id": "yt:4oXN-vDRIR8",
+      "url": "https://www.youtube.com/watch?v=4oXN-vDRIR8",
+      "fuente": "GameSpot",
+      "titulo_original": "GTA Musical Performance | The Game Awards (The Weeknd and Michael McDonald)",
+      "titular": "GTA 6 arranca The Game Awards con The Weeknd en directo",
+      "facebook_id": "122104682241573128",
+      "fecha": "2026-12-11 02:18 UTC",
+      "instagram_id": "18148844854514418"
     }
   ],
   "comentarios_vistos": [
@@ -5086,6 +5110,10 @@
     {
       "id": "11mhUixw0FdjPIM9ftFyIHBFk41Szm0la",
       "ts": 1796954539
+    },
+    {
+      "id": "1ICcfO9KxC7B3Qukg3vXpubXEELC0-Wwh",
+      "ts": 1796955486
     }
   ],
   "conversacion": [
