@@ -3805,7 +3805,31 @@
       "titulo_original": "BioShock Memento Mori - Official Reveal Trailer | The Game Awards 2026",
       "titular": "BioShock Memento Mori revela su nuevo tráiler en los Game Awards 2026",
       "facebook_id": "1469416036253963_122104673139573128",
-      "fecha": "2026-12-11 02:05 UTC"
+      "fecha": "2026-12-11 02:05 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796954738
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796955107,
+      "hora_utc": 2,
+      "id": "steam:996580:2026-12-11",
+      "url": "https://store.steampowered.com/app/996580/",
+      "fuente": "Steam",
+      "titulo_original": "Spyro™ Reignited Trilogy",
+      "titular": "Spyro™ Reignited Trilogy con -90 % en Steam",
+      "facebook_id": "122104678641573128",
+      "fecha": "2026-12-11 02:11 UTC",
+      "instagram_id": "18642359614003156"
     }
   ],
   "comentarios_vistos": [
@@ -4917,16 +4941,14 @@
       "tipo": "twitch",
       "id": "ColorfulSavageOctopusAMPTropPunch-uTfvmZdsYgLeX6rS",
       "ts": 1796935451
+    },
+    {
+      "tipo": "steam",
+      "id": "996580",
+      "ts": 1796955139
     }
   ],
   "huellas_imagenes": [
-    {
-      "ts": 1796856137,
-      "h": [
-        "8583329976187905",
-        "17671892090848020480"
-      ]
-    },
     {
       "ts": 1796877591,
       "h": [
@@ -4950,6 +4972,13 @@
         "4394628987768602880",
         "8138284901179965504",
         "8138269478764298816"
+      ]
+    },
+    {
+      "ts": 1796955107,
+      "h": [
+        "9055767755505200",
+        "25275504301924384"
       ]
     }
   ],
