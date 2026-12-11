@@ -5252,7 +5252,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796966461
+      "medido_ts": 1796977438
     },
     {
       "tema": null,
@@ -5854,6 +5854,23 @@
       "facebook_id": "122104923555573128",
       "fecha": "2026-12-11 08:22 UTC",
       "instagram_id": "17917925202590166"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796977550,
+      "hora_utc": 8,
+      "id": "yt:asNwEogA8YU",
+      "url": "https://www.youtube.com/watch?v=asNwEogA8YU",
+      "fuente": "thegameawards",
+      "titulo_original": "Besiege Together World Premiere Trailer from The Game Awards 2026",
+      "titular": "ANUNCIADO Besiege Together con caos cooperativo",
+      "facebook_id": "122104925913573128",
+      "fecha": "2026-12-11 08:25 UTC",
+      "instagram_id": "17915134311576259"
     }
   ],
   "comentarios_vistos": [
@@ -7377,6 +7394,10 @@
     {
       "id": "1gX69DZqgf1bsxDplmAgWgIDtNlkgahq9",
       "ts": 1796977373
+    },
+    {
+      "id": "1xn8fzcyca4jVAOC-nXmRW8JDM-c__QI3",
+      "ts": 1796977550
     }
   ],
   "conversacion": [
