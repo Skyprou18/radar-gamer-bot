@@ -5361,6 +5361,23 @@
       "facebook_id": "122104812183573128",
       "fecha": "2026-12-11 05:40 UTC",
       "instagram_id": "18130648042681547"
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796967954,
+      "hora_utc": 5,
+      "id": "twitch:ScrumptiousRudeBasenjiNotATK-Rn8UNCI8yMRgNxcn",
+      "url": "https://www.twitch.tv/rprx/clip/ScrumptiousRudeBasenjiNotATK-Rn8UNCI8yMRgNxcn",
+      "fuente": "Twitch (rprx)",
+      "titulo_original": "うらぴ一人に殲滅されるGC",
+      "titular": "rpr y la masacre de urapi que sorprende a todos",
+      "facebook_id": "122104814133573128",
+      "fecha": "2026-12-11 05:45 UTC",
+      "instagram_id": "18107164043344460"
     }
   ],
   "comentarios_vistos": [
@@ -6506,6 +6523,11 @@
       "tipo": "steam",
       "id": "996580",
       "ts": 1796955139
+    },
+    {
+      "tipo": "twitch",
+      "id": "ScrumptiousRudeBasenjiNotATK-Rn8UNCI8yMRgNxcn",
+      "ts": 1796967995
     }
   ],
   "huellas_imagenes": [
