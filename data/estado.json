@@ -3051,7 +3051,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796947876
+      "medido_ts": 1796958793
     },
     {
       "tema": "minecraft",
@@ -3074,7 +3074,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796947876
+      "medido_ts": 1796958793
     },
     {
       "tema": null,
@@ -4223,7 +4223,30 @@
       "titulo_original": "LUFONA: Lior's Nocturne - Reveal Trailer",
       "titular": "LUFONA: Lior's Nocturne revela su trailer exclusivo",
       "facebook_id": "1469416036253963_122104716513573128",
-      "fecha": "2026-12-11 03:12 UTC"
+      "fecha": "2026-12-11 03:12 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796958793
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 4,
+      "gancho_tipo": null,
+      "ts": 1796959019,
+      "hora_utc": 3,
+      "id": "yt:1QWTtN3F8eI",
+      "url": "https://www.youtube.com/watch?v=1QWTtN3F8eI",
+      "fuente": "thegameawards",
+      "titulo_original": "Project Sanguis World Premiere Trailer from The Game Awards 2026",
+      "titular": "OFICIAL: Project Sanguis estrena su primer tráiler en The Game Awards",
+      "facebook_id": "1469416036253963_122104720581573128",
+      "fecha": "2026-12-11 03:16 UTC"
     }
   ],
   "comentarios_vistos": [
