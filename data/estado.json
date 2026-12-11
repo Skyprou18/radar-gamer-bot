@@ -4183,7 +4183,31 @@
       "titulo_original": "Project Sanguis - Official Cinematic Teaser Trailer",
       "titular": "Project Sanguis lanza su teaser cinematográfico oficial",
       "facebook_id": "1469416036253963_122104712031573128",
-      "fecha": "2026-12-11 03:06 UTC"
+      "fecha": "2026-12-11 03:06 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796958448
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796958588,
+      "hora_utc": 3,
+      "id": "yt:PelSVv6bUNw",
+      "url": "https://www.youtube.com/watch?v=PelSVv6bUNw",
+      "fuente": "GameSpot",
+      "titulo_original": "FINAL FANTASY VII REVELATION | Battle for the Planet Trailer",
+      "titular": "Final Fantasy VII Revelation estrena su TRÁILER oficial",
+      "facebook_id": "122104714377573128",
+      "fecha": "2026-12-11 03:09 UTC",
+      "instagram_id": "18647612050040593"
     }
   ],
   "comentarios_vistos": [
