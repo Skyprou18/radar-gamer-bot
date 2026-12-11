@@ -4535,7 +4535,30 @@
       "titulo_original": "The Lord of the Rings: Legolas World Premiere Trailer from The Game Awards 2026",
       "titular": "The Lord of the Rings: Legolas muestra su primer TRÁILER",
       "facebook_id": "1469416036253963_122104749957573128",
-      "fecha": "2026-12-11 03:56 UTC"
+      "fecha": "2026-12-11 03:56 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796961421
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796961491,
+      "hora_utc": 3,
+      "id": "yt:gSL6qnptf6U",
+      "url": "https://www.youtube.com/watch?v=gSL6qnptf6U",
+      "fuente": "Xbox",
+      "titulo_original": "The Simpsons: Hit & Run | Announce Trailer",
+      "titular": "ANUNCIAN el regreso de The Simpsons: Hit & Run",
+      "facebook_id": "1469416036253963_122104750917573128",
+      "fecha": "2026-12-11 03:58 UTC"
     }
   ],
   "comentarios_vistos": [
