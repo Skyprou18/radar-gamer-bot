@@ -3948,7 +3948,30 @@
       "titulo_original": "Dead Rising: Wreckoning World Premiere Trailer from The Game Awards 2026",
       "titular": "ANUNCIADO Dead Rising Wreckoning con su primer avance oficial",
       "facebook_id": "1469416036253963_122104691811573128",
-      "fecha": "2026-12-11 02:35 UTC"
+      "fecha": "2026-12-11 02:35 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796956599
+    },
+    {
+      "tema": "the witcher",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796956745,
+      "hora_utc": 2,
+      "id": "yt:KcqjP8Nb1XI",
+      "url": "https://www.youtube.com/watch?v=KcqjP8Nb1XI",
+      "fuente": "GameSpot",
+      "titulo_original": "The Witcher 4 — World on the Brink Cinematic Trailer",
+      "titular": "TRÁILER: Witcher 4 promete un mundo al borde del colapso",
+      "facebook_id": "1469416036253963_122104694301573128",
+      "fecha": "2026-12-11 02:39 UTC"
     }
   ],
   "comentarios_vistos": [
