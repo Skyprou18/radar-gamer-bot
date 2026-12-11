@@ -5446,6 +5446,23 @@
       "facebook_id": "122104828911573128",
       "fecha": "2026-12-11 06:06 UTC",
       "instagram_id": "17956034520048856"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796969470,
+      "hora_utc": 6,
+      "id": "steam:1888160:2026-12-11",
+      "url": "https://store.steampowered.com/app/1888160/",
+      "fuente": "Steam",
+      "titulo_original": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "titular": "ARMORED CORE VI con 50 % de descuento",
+      "facebook_id": "122104831893573128",
+      "fecha": "2026-12-11 06:11 UTC",
+      "instagram_id": "18107576813374077"
     }
   ],
   "comentarios_vistos": [
@@ -6601,6 +6618,11 @@
       "tipo": "steam",
       "id": "361420",
       "ts": 1796969206
+    },
+    {
+      "tipo": "steam",
+      "id": "1888160",
+      "ts": 1796969500
     }
   ],
   "huellas_imagenes": [
@@ -6633,6 +6655,14 @@
         "114787549666047",
         "9119792076120003",
         "1953185460506411008"
+      ]
+    },
+    {
+      "ts": 1796969470,
+      "h": [
+        "1087932804221583131",
+        "1091690183734034275",
+        "18140964388154171393"
       ]
     }
   ],
