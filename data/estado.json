@@ -4960,7 +4960,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796964461
+      "medido_ts": 1796975405
     },
     {
       "tema": null,
@@ -5735,6 +5735,23 @@
       "facebook_id": "122104899363573128",
       "fecha": "2026-12-11 07:47 UTC",
       "instagram_id": "18133560688871917"
+    },
+    {
+      "tema": "street fighter",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796975653,
+      "hora_utc": 7,
+      "id": "yt:_b7W8tkOnKM",
+      "url": "https://www.youtube.com/watch?v=_b7W8tkOnKM",
+      "fuente": "thegameawards",
+      "titulo_original": "Street Fighter 6 with Tifa World Premiere Trailer from The Game Awards 2026",
+      "titular": "Street Fighter 6 estrena tráiler con Tifa en The Game Awards",
+      "facebook_id": "122104902927573128",
+      "fecha": "2026-12-11 07:54 UTC",
+      "instagram_id": "17914560099668782"
     }
   ],
   "comentarios_vistos": [
@@ -7230,6 +7247,10 @@
     {
       "id": "1jQT8YXFLWGyUrbWgzbuORccTbcxCKmY9",
       "ts": 1796975263
+    },
+    {
+      "id": "1daG0k88QSWNf2xohTAC5XJObKkEXEKvF",
+      "ts": 1796975653
     }
   ],
   "conversacion": [
