@@ -5086,7 +5086,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796965278
+      "medido_ts": 1796976246
     },
     {
       "tema": null,
@@ -5109,7 +5109,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796965379
+      "medido_ts": 1796976246
     },
     {
       "tema": null,
@@ -5786,6 +5786,23 @@
       "facebook_id": "122104911339573128",
       "fecha": "2026-12-11 08:02 UTC",
       "instagram_id": "18102517184658154"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796976507,
+      "hora_utc": 8,
+      "id": "yt:9VOAa7pCdGs",
+      "url": "https://www.youtube.com/watch?v=9VOAa7pCdGs",
+      "fuente": "thegameawards",
+      "titulo_original": "Orbitals Wins Best Debut Indie Game at The Game Awards 2026",
+      "titular": "Orbitals arrasa y gana el premio a mejor juego debut indie",
+      "facebook_id": "122104915101573128",
+      "fecha": "2026-12-11 08:08 UTC",
+      "instagram_id": "18003659571019814"
     }
   ],
   "comentarios_vistos": [
@@ -7293,6 +7310,10 @@
     {
       "id": "1B8SdJYfgMvZ_XQiqNRh2RaHsJv09gVdW",
       "ts": 1796976164
+    },
+    {
+      "id": "17ty9Bfm6CJzbXN-Cm2LHtkG8oS6lVRHb",
+      "ts": 1796976507
     }
   ],
   "conversacion": [
