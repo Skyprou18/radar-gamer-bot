@@ -5056,7 +5056,30 @@
       "titulo_original": "Resident Evil Veronica - Release Window Trailer",
       "titular": "OFICIAL: Resident Evil Veronica muestra su nuevo trailer",
       "facebook_id": "1469416036253963_122104790097573128",
-      "fecha": "2026-12-11 04:59 UTC"
+      "fecha": "2026-12-11 04:59 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796965171
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1796965250,
+      "hora_utc": 5,
+      "id": "yt:j57hNzOItYE",
+      "url": "https://www.youtube.com/watch?v=j57hNzOItYE",
+      "fuente": "thegameawards",
+      "titulo_original": "Back 4 Blood 2 World Premiere Trailer from The Game Awards 2026",
+      "titular": "Back 4 Blood 2 muestra su nuevo trailer en The Game Awards",
+      "facebook_id": "1469416036253963_122104791333573128",
+      "fecha": "2026-12-11 05:00 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -6413,6 +6436,10 @@
     {
       "id": "1oWfJeRhf3-bpzw-JZR48VfmsbjlUZ7Nz",
       "ts": 1796965143
+    },
+    {
+      "id": "1NvMQj4ircIx06a66RUuGg-Ouv3xx7qvQ",
+      "ts": 1796965250
     }
   ],
   "conversacion": [
