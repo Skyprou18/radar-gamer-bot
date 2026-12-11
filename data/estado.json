@@ -5967,6 +5967,19 @@
       "titular": "Sea of Sorrow abre antes de vencer al jefe final",
       "facebook_id": "122105399667573128",
       "fecha": "2026-12-11 18:40 UTC"
+    },
+    {
+      "formato": "conversacion:ofertas",
+      "tema": "ofertas",
+      "ts": 1797017902,
+      "hora_utc": 19,
+      "id": "conversacion:ofertas:2026-12-11",
+      "url": "https://store.steampowered.com/specials",
+      "fuente": "Steam",
+      "titulo_original": "Ofertas del día",
+      "titular": "Ofertas del día",
+      "facebook_id": "1469416036253963_122105445399573128",
+      "fecha": "2026-12-11 19:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -6627,6 +6640,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797014444
+    },
+    "2026-12-11 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797017902
     }
   },
   "memes": [
@@ -7593,6 +7611,26 @@
       "formato": "debate",
       "id": "https://www.youtube.com/watch?v=itkgXt-6bJs",
       "ts": 1796960377
+    },
+    {
+      "formato": "ofertas",
+      "id": "996580",
+      "ts": 1797017902
+    },
+    {
+      "formato": "ofertas",
+      "id": "361420",
+      "ts": 1797017902
+    },
+    {
+      "formato": "ofertas",
+      "id": "1888160",
+      "ts": 1797017902
+    },
+    {
+      "formato": "ofertas",
+      "id": "2288340",
+      "ts": 1797017902
     }
   ]
 }
