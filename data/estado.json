@@ -4913,7 +4913,31 @@
       "titulo_original": "Cyberpunk Night City Stories Reveal Trailer with Keanu Reeves | The Game Awards 2026",
       "titular": "Netflix anuncia CYBERPUNK Night City Stories con Keanu Reeves",
       "facebook_id": "1469416036253963_122104777917573128",
-      "fecha": "2026-12-11 04:40 UTC"
+      "fecha": "2026-12-11 04:40 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796964094
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796964238,
+      "hora_utc": 4,
+      "id": "yt:6zCWujRE2ZM",
+      "url": "https://www.youtube.com/watch?v=6zCWujRE2ZM",
+      "fuente": "GameSpot",
+      "titulo_original": "Back 4 Blood 2 - Official Announcement Trailer",
+      "titular": "OFICIAL: Anuncian Back 4 Blood 2 con su primer tráiler",
+      "facebook_id": "122104779483573128",
+      "fecha": "2026-12-11 04:43 UTC",
+      "instagram_id": "18127453286485931"
     }
   ],
   "comentarios_vistos": [
@@ -6254,6 +6278,10 @@
     {
       "id": "1ss0GWMc6fy_NXzr6K-u1vbDibnqmQALB",
       "ts": 1796963889
+    },
+    {
+      "id": "1mAT8GM8Qo3QZLtcbVNQVnS1Us94seb16",
+      "ts": 1796964238
     }
   ],
   "conversacion": [
