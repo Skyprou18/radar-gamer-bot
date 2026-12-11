@@ -2096,7 +2096,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": null,
@@ -2133,7 +2133,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "id": "historia:986835314216909",
@@ -2200,7 +2200,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": "overwatch",
@@ -2240,7 +2240,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": null,
@@ -2297,7 +2297,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": null,
@@ -2368,7 +2368,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": "fortnite",
@@ -2442,7 +2442,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": "minecraft",
@@ -2516,7 +2516,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": "cyberpunk",
@@ -2570,7 +2570,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": "sonic",
@@ -2610,7 +2610,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": null,
@@ -2683,7 +2683,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": "ninja",
@@ -2723,7 +2723,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": null,
@@ -2760,7 +2760,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": null,
@@ -2800,7 +2800,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": null,
@@ -2857,7 +2857,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": null,
@@ -2894,7 +2894,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": "street fighter",
@@ -3014,7 +3014,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796938653
+      "medido_ts": 1796949676
     },
     {
       "tema": null,
@@ -3188,6 +3188,22 @@
       "facebook_id": "122104607103573128",
       "fecha": "2026-12-11 00:25 UTC",
       "instagram_id": "17882916729561186"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796949769,
+      "hora_utc": 0,
+      "id": "yt:SFhnKr1djWI",
+      "url": "https://www.youtube.com/watch?v=SFhnKr1djWI",
+      "fuente": "thegameawards",
+      "titulo_original": "C2135 World Premiere Trailer from The Game Awards 2026",
+      "titular": "C2135 revela su trailer oficial en The Game Awards 2026",
+      "facebook_id": "1469416036253963_122104618047573128",
+      "fecha": "2026-12-11 00:42 UTC"
     }
   ],
   "comentarios_vistos": [
