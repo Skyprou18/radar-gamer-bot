@@ -3256,7 +3256,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796950299
+      "medido_ts": 1796961154
     },
     {
       "tema": null,
@@ -4497,6 +4497,22 @@
       "facebook_id": "122104745715573128",
       "fecha": "2026-12-11 03:50 UTC",
       "instagram_id": "18135675148905226"
+    },
+    {
+      "tema": "god of war",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796961225,
+      "hora_utc": 3,
+      "id": "yt:wtjGNj3tBtg",
+      "url": "https://www.youtube.com/watch?v=wtjGNj3tBtg",
+      "fuente": "PlayStation",
+      "titulo_original": "God of War Laufey - Story Trailer | PS5 Games",
+      "titular": "GOD OF WAR LAUFAY: nuevo tráiler muestra a Faye enfrentándose al Everywhen",
+      "facebook_id": "1469416036253963_122104747047573128",
+      "fecha": "2026-12-11 03:53 UTC"
     }
   ],
   "comentarios_vistos": [
