@@ -110,8 +110,10 @@ def main() -> int:
     hace24 = time.time() - 86400
     hoy = [a for a in avisos if str(a.get("title", "")).startswith(PREFIJO)
            and datetime.fromisoformat(a["created_at"].replace("Z", "+00:00")).timestamp() >= hace24]
-    if len(hoy) >= int(v.get("max_dia", 3)):
-        print(f"[info] Ya van {len(hoy)} ÚLTIMA HORA hoy (máximo {v.get('max_dia', 3)}).")
+    fecha_mx = (datetime.now(timezone.utc) - timedelta(hours=6)).strftime("%Y-%m-%d")
+    tope = int((v.get("max_dia_fechas") or {}).get(fecha_mx, v.get("max_dia", 3)))
+    if len(hoy) >= tope:
+        print(f"[info] Ya van {len(hoy)} ÚLTIMA HORA hoy (máximo {tope}).")
         return 0
     hace6 = time.time() - 6 * 3600
     ya = [x for x in lista if x["id"] in cuerpos or any(
