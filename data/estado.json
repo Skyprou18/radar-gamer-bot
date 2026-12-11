@@ -5514,6 +5514,23 @@
       "facebook_id": "122104853631573128",
       "fecha": "2026-12-11 06:46 UTC",
       "instagram_id": "17956563837347955"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796971808,
+      "hora_utc": 6,
+      "id": "yt:34MQ0CIpquM",
+      "url": "https://www.youtube.com/watch?v=34MQ0CIpquM",
+      "fuente": "GameSpot",
+      "titulo_original": "The Duskbloods Release Date Trailer | The Game Awards 2026",
+      "titular": "The Duskbloods anuncia su fecha de lanzamiento oficial",
+      "facebook_id": "122104855257573128",
+      "fecha": "2026-12-11 06:50 UTC",
+      "instagram_id": "18009176433001901"
     }
   ],
   "comentarios_vistos": [
@@ -6957,6 +6974,10 @@
     {
       "id": "19qNPX2qoOHMC0EdUVlnyMSdLSeW4o0_b",
       "ts": 1796971607
+    },
+    {
+      "id": "1u2QwF-Fw_X4sOIjpCGULMej8NnsuTaHV",
+      "ts": 1796971808
     }
   ],
   "conversacion": [
