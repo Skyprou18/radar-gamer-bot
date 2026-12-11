@@ -4604,7 +4604,30 @@
       "titulo_original": "Resident Evil Requiem Echoes of Spencer Reveal Trailer | The Game Awards 2026",
       "titular": "RESIDENT EVIL presenta el tráiler oficial del nuevo DLC Echoes of Spencer",
       "facebook_id": "1469416036253963_122104752957573128",
-      "fecha": "2026-12-11 04:01 UTC"
+      "fecha": "2026-12-11 04:01 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796961739
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796961812,
+      "hora_utc": 4,
+      "id": "yt:KglbzrTRUMU",
+      "url": "https://www.youtube.com/watch?v=KglbzrTRUMU",
+      "fuente": "Xbox",
+      "titulo_original": "Tomb Raider Legacy of Atlantis Story Trailer",
+      "titular": "OFICIAL: Tomb Raider muestra tráiler de Legacy of Atlantis",
+      "facebook_id": "1469416036253963_122104754193573128",
+      "fecha": "2026-12-11 04:03 UTC"
     }
   ],
   "comentarios_vistos": [
