@@ -3170,7 +3170,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796948587
+      "medido_ts": 1796959407
     },
     {
       "tema": null,
@@ -4288,6 +4288,22 @@
       "facebook_id": "122104724217573128",
       "fecha": "2026-12-11 03:22 UTC",
       "instagram_id": "18084000872721275"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796959500,
+      "hora_utc": 3,
+      "id": "yt:9yy3Q15WVZ8",
+      "url": "https://www.youtube.com/watch?v=9yy3Q15WVZ8",
+      "fuente": "Xbox",
+      "titulo_original": "METRO 2039 | The Game Awards Trailer",
+      "titular": "METRO 2039 se luce con un impresionante tráiler cinemático",
+      "facebook_id": "1469416036253963_122104726683573128",
+      "fecha": "2026-12-11 03:25 UTC"
     }
   ],
   "comentarios_vistos": [
