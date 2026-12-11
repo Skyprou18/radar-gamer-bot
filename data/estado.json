@@ -3543,7 +3543,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796952311
+      "medido_ts": 1796963116
     },
     {
       "tema": null,
@@ -4772,6 +4772,22 @@
       "facebook_id": "122104770327573128",
       "fecha": "2026-12-11 04:24 UTC",
       "instagram_id": "17870382531676717"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1796963202,
+      "hora_utc": 4,
+      "id": "yt:6zCWujRE2ZM",
+      "url": "https://www.youtube.com/watch?v=6zCWujRE2ZM",
+      "fuente": "GameSpot",
+      "titulo_original": "Back 4 Blood 2 - Official Announcement Trailer",
+      "titular": "OFICIAL: Back 4 Blood 2 se anuncia con un primer tráiler de acción",
+      "facebook_id": "1469416036253963_122104771491573128",
+      "fecha": "2026-12-11 04:26 UTC"
     }
   ],
   "comentarios_vistos": [
