@@ -5903,7 +5903,31 @@
       "titulo_original": "Poll: So, How Would You Rate The Game Awards 2026?",
       "titular": "GTA 6 gana ocho premios en los Game Awards 2026",
       "facebook_id": "1469416036253963_122105257353573128",
-      "fecha": "2026-12-11 15:40 UTC"
+      "fecha": "2026-12-11 15:40 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797007055
+    },
+    {
+      "tema": "xqc",
+      "formato": "reel con voz + clip de Twitch · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797007202,
+      "hora_utc": 16,
+      "id": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
+      "url": "https://www.dexerto.com/twitch/xqc-is-building-a-roblox-game-with-claude-and-his-ai-workers-already-took-a-break-to-play-it-3436077/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "xQc is building a Roblox game with Claude and his AI workers already ‘took a break’ to play it",
+      "titular": "xQc multiplica la IA y crea su juego Roblox",
+      "facebook_id": "122105304141573128",
+      "fecha": "2026-12-11 16:40 UTC",
+      "instagram_id": "17959714176321342"
     }
   ],
   "comentarios_vistos": [
@@ -6548,6 +6572,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797003654
+    },
+    "2026-12-11 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797007234
     }
   },
   "memes": [
