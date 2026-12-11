@@ -21,7 +21,7 @@ concurrency:
 jobs:
   vigia:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 12   # modo evento: el vigía da vueltas 8 min
     steps:
       - uses: actions/checkout@v4
         with:
