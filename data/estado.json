@@ -5016,7 +5016,31 @@
       "titulo_original": "Warframe | Official Tau Launch Trailer - Available Now",
       "titular": "Warframe estrena tras 13 años el sistema Tau con su mayor actualización",
       "facebook_id": "1469416036253963_122104785453573128",
-      "fecha": "2026-12-11 04:53 UTC"
+      "fecha": "2026-12-11 04:53 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796964861
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796964994,
+      "hora_utc": 4,
+      "id": "yt:aZV97gH6NQw",
+      "url": "https://www.youtube.com/watch?v=aZV97gH6NQw",
+      "fuente": "GameSpot",
+      "titulo_original": "GUILTY GEAR STRIVE - Official Ragna The Bloodedge Character Gameplay Reveal Trailer",
+      "titular": "Guilty Gear Strive muestra el primer gameplay de Ragna the Bloodedge",
+      "facebook_id": "122104787529573128",
+      "fecha": "2026-12-11 04:56 UTC",
+      "instagram_id": "18126814525939674"
     }
   ],
   "comentarios_vistos": [
@@ -6365,6 +6389,10 @@
     {
       "id": "1cZ6BR_MFA0V7y_qDMtBnUMfPH6y93gKW",
       "ts": 1796964558
+    },
+    {
+      "id": "1mM5KH-EJolceBHIKgnjKYGC9TzleXUpc",
+      "ts": 1796964994
     }
   ],
   "conversacion": [
