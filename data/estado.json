@@ -4303,7 +4303,31 @@
       "titulo_original": "METRO 2039 | The Game Awards Trailer",
       "titular": "METRO 2039 se luce con un impresionante tráiler cinemático",
       "facebook_id": "1469416036253963_122104726683573128",
-      "fecha": "2026-12-11 03:25 UTC"
+      "fecha": "2026-12-11 03:25 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796959533
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796959633,
+      "hora_utc": 3,
+      "id": "yt:bVBYD2yJukk",
+      "url": "https://www.youtube.com/watch?v=bVBYD2yJukk",
+      "fuente": "thegameawards",
+      "titulo_original": "Phantom Blade Zero Wins Best Action Game at The Game Awards 2026",
+      "titular": "Phantom Blade Zero se lleva el premio al Mejor Juego de Acción 2026",
+      "facebook_id": "122104727847573128",
+      "fecha": "2026-12-11 03:27 UTC",
+      "instagram_id": "17962073166305897"
     }
   ],
   "comentarios_vistos": [
@@ -5595,6 +5619,10 @@
     {
       "id": "1TMkxll37g4FfkNSIHUzK_h9MmJ-zsPw3",
       "ts": 1796959340
+    },
+    {
+      "id": "1Pl1IvSneNjpwgOMwz7_6ZtZm9V8hLUOW",
+      "ts": 1796959633
     }
   ],
   "conversacion": [
