@@ -5285,7 +5285,31 @@
       "titulo_original": "Sundown World Premiere Trailer from The Game Awards 2026",
       "titular": "Sundown muestra su trailer mundial en The Game Awards 2026",
       "facebook_id": "1469416036253963_122104805607573128",
-      "fecha": "2026-12-11 05:25 UTC"
+      "fecha": "2026-12-11 05:25 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796966751
+    },
+    {
+      "tema": "cyberpunk",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796966835,
+      "hora_utc": 5,
+      "id": "yt:LD-JwIFaghQ",
+      "url": "https://www.youtube.com/watch?v=LD-JwIFaghQ",
+      "fuente": "GameSpot",
+      "titulo_original": "Cyberpunk Night City Stories Reveal Trailer with Keanu Reeves | The Game Awards 2026",
+      "titular": "Keanu Reeves regresa a Night City con NUEVO tráiler de Cyberpunk",
+      "facebook_id": "122104806783573128",
+      "fecha": "2026-12-11 05:27 UTC",
+      "instagram_id": "18105559589178962"
     }
   ],
   "comentarios_vistos": [
@@ -6667,6 +6691,10 @@
     {
       "id": "1UZ8uCwdlEPSazweI11swVkv11vko03Fl",
       "ts": 1796966581
+    },
+    {
+      "id": "1dNTZvjZreqyQjn7zzHvOntViu-Wd8y6g",
+      "ts": 1796966835
     }
   ],
   "conversacion": [
