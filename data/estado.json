@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797007055
+      "medido_ts": 1797021448
     },
     {
       "tema": "xqc",
@@ -5979,7 +5979,31 @@
       "titulo_original": "Ofertas del día",
       "titular": "Ofertas del día",
       "facebook_id": "1469416036253963_122105445399573128",
-      "fecha": "2026-12-11 19:38 UTC"
+      "fecha": "2026-12-11 19:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797021448
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797021674,
+      "hora_utc": 20,
+      "id": "https://www.hobbyconsolas.com/videojuegos/persona-6-ha-revolucionado-the-game-awards-2026-con-primer-fugaz-vistazo-su-protagonista_7072509_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/persona-6-ha-revolucionado-the-game-awards-2026-con-primer-fugaz-vistazo-su-protagonista_7072509_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Persona 6 ha revolucionado The Game Awards 2026 con el primer y fugaz vistazo a su protagonista",
+      "titular": "Persona 6 revela al protagonista con pelo rubio y ojos verdes",
+      "facebook_id": "122105479773573128",
+      "fecha": "2026-12-11 20:41 UTC",
+      "instagram_id": "18012094337991183"
     }
   ],
   "comentarios_vistos": [
@@ -6645,6 +6669,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797017902
+    },
+    "2026-12-11 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797021701
     }
   },
   "memes": [
@@ -7184,13 +7213,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1796928026,
-      "h": [
-        "584831588554063614",
-        "8138269478764298816"
-      ]
-    },
-    {
       "ts": 1796942516,
       "h": [
         "4394628987768602880",
@@ -7227,6 +7249,15 @@
       "h": [
         "9259419236684003270",
         "37168503214043135"
+      ]
+    },
+    {
+      "ts": 1797021674,
+      "h": [
+        "8968984855983441950",
+        "7079738089382902783",
+        "605278995087360",
+        "176211268343381766"
       ]
     }
   ],
