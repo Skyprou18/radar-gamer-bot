@@ -5395,6 +5395,23 @@
       "facebook_id": "122104816179573128",
       "fecha": "2026-12-11 05:49 UTC",
       "instagram_id": "17984553462136441"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796968430,
+      "hora_utc": 5,
+      "id": "yt:XmnQYNSPHFg",
+      "url": "https://www.youtube.com/watch?v=XmnQYNSPHFg",
+      "fuente": "GameSpot",
+      "titulo_original": "Injustice 3 | Official Reveal Trailer",
+      "titular": "OFICIAL: Injustice 3 llega en 2027 con tráiler",
+      "facebook_id": "122104818585573128",
+      "fecha": "2026-12-11 05:53 UTC",
+      "instagram_id": "17999616506844552"
     }
   ],
   "comentarios_vistos": [
@@ -6801,6 +6818,10 @@
     {
       "id": "1tTO6r5_hn6ycinlmX2aTASIlbt_jl21b",
       "ts": 1796968186
+    },
+    {
+      "id": "187c0tWKtNalovKKWGGyIMJVVulqsiRqF",
+      "ts": 1796968430
     }
   ],
   "conversacion": [
