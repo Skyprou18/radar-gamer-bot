@@ -4097,7 +4097,31 @@
       "titulo_original": "Fortnite and Final Fantasy VII World Premiere Trailer from The Game Awards 2026",
       "titular": "Fortnite anuncia colaboración oficial con Final Fantasy VII",
       "facebook_id": "1469416036253963_122104704483573128",
-      "fecha": "2026-12-11 02:56 UTC"
+      "fecha": "2026-12-11 02:56 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796957854
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796957983,
+      "hora_utc": 2,
+      "id": "yt:-6rk9hgErMQ",
+      "url": "https://www.youtube.com/watch?v=-6rk9hgErMQ",
+      "fuente": "thegameawards",
+      "titulo_original": "Bioshock Remake World Premiere Trailer from The Game Awards 2026",
+      "titular": "OFICIAL: Bioshock Remake estrena su tráiler",
+      "facebook_id": "122104706475573128",
+      "fecha": "2026-12-11 02:59 UTC",
+      "instagram_id": "18050731997820926"
     }
   ],
   "comentarios_vistos": [
@@ -5373,6 +5397,10 @@
     {
       "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
       "ts": 1796957812
+    },
+    {
+      "id": "1qGPF54Ks-rhn1TV4vk7CMIPSYVB9wf9b",
+      "ts": 1796957983
     }
   ],
   "conversacion": [
