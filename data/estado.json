@@ -5310,6 +5310,23 @@
       "facebook_id": "122104806783573128",
       "fecha": "2026-12-11 05:27 UTC",
       "instagram_id": "18105559589178962"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796967131,
+      "hora_utc": 5,
+      "id": "yt:V9khN5oR1Ew",
+      "url": "https://www.youtube.com/watch?v=V9khN5oR1Ew",
+      "fuente": "GameSpot",
+      "titulo_original": "Judas – Official Friend or Foe Trailer | The Game Awards 2026",
+      "titular": "Judas estrena TRÁILER oficial y confirma su lanzamiento en 2027",
+      "facebook_id": "122104809141573128",
+      "fecha": "2026-12-11 05:32 UTC",
+      "instagram_id": "18123282461085225"
     }
   ],
   "comentarios_vistos": [
@@ -6695,6 +6712,10 @@
     {
       "id": "1dNTZvjZreqyQjn7zzHvOntViu-Wd8y6g",
       "ts": 1796966835
+    },
+    {
+      "id": "1vV2E9CTmgpG9Nadvvdsy2KlGSG9CQIp9",
+      "ts": 1796967131
     }
   ],
   "conversacion": [
