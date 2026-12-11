@@ -197,6 +197,9 @@ def clip_de_twitch(config: dict, estado: dict, prueba: bool) -> bool:
         except Exception:
             continue
     clips = [c for c in clips if c["id"] not in usados and 8 <= float(c.get("duration") or 0) <= 60]
+    # Consejo 10/12: clips en japonés/ruso salían con títulos inventados ("¡Uchii, owae!"). Solo español
+    # o inglés; si no hay, se pasa al juego del momento de Steam (tráiler oficial + datos reales).
+    clips = [c for c in clips if str(c.get("language") or "").lower() in ("es", "en")]
     # Solo clips que de verdad gustaron (con 582 vistas salió una streamer mirando el navegador). En español
     # primero, luego los más vistos; si ninguno llega al mínimo, se pasa al juego del momento de Steam.
     minimo = 3000
