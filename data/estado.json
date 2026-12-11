@@ -3696,7 +3696,30 @@
       "titulo_original": "Tales of the Abyss Reprise World Premiere Trailer from The Game Awards 2026",
       "titular": "TRÁILER: Tales of the Abyss Reprise debuta en los Game Awards 2026",
       "facebook_id": "1469416036253963_122104664061573128",
-      "fecha": "2026-12-11 01:51 UTC"
+      "fecha": "2026-12-11 01:51 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796953904
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796953995,
+      "hora_utc": 1,
+      "id": "yt:zliiYM2fbp0",
+      "url": "https://www.youtube.com/watch?v=zliiYM2fbp0",
+      "fuente": "IGN",
+      "titulo_original": "Tales of the Abyss: Reprise - Official Reveal Trailer | The Game Awards 2026",
+      "titular": "Tales of the Abyss Reprise: Nuevo tráiler oficial en The Game Awards 2026",
+      "facebook_id": "1469416036253963_122104665741573128",
+      "fecha": "2026-12-11 01:53 UTC"
     }
   ],
   "comentarios_vistos": [
