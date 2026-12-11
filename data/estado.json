@@ -4857,7 +4857,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -4880,7 +4880,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -4920,7 +4920,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -4960,7 +4960,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -5000,7 +5000,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -5023,7 +5023,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -5063,7 +5063,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -5086,7 +5086,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -5109,7 +5109,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -5132,7 +5132,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -5172,7 +5172,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": "resident evil",
@@ -5212,7 +5212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -5252,7 +5252,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": null,
@@ -5292,7 +5292,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796999849
+      "medido_ts": 1797010651
     },
     {
       "tema": "cyberpunk",
@@ -6577,6 +6577,12 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797007234
+    },
+    "2026-12-11 17:37|post": {
+      "intentos": 1,
+      "ok": false,
+      "ts": 1797010703,
+      "detalle": "sin publicar (código 0)"
     }
   },
   "memes": [
