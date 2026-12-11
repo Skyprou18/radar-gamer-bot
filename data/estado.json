@@ -4747,7 +4747,31 @@
       "titulo_original": "Spyro: A Realm Beyond | Gameplay Reveal Trailer",
       "titular": "Spyro: A Realm Beyond revela su nuevo trailer de gameplay",
       "facebook_id": "1469416036253963_122104768527573128",
-      "fecha": "2026-12-11 04:21 UTC"
+      "fecha": "2026-12-11 04:21 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796962931
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796963054,
+      "hora_utc": 4,
+      "id": "yt:Cvl9X8VTEBI",
+      "url": "https://www.youtube.com/watch?v=Cvl9X8VTEBI",
+      "fuente": "thegameawards",
+      "titulo_original": "The Duskbloods World Premiere Trailer from The Game Awards 2026",
+      "titular": "THE Duskbloods se muestra por primera vez en The Game Awards",
+      "facebook_id": "122104770327573128",
+      "fecha": "2026-12-11 04:24 UTC",
+      "instagram_id": "17870382531676717"
     }
   ],
   "comentarios_vistos": [
@@ -6076,6 +6100,10 @@
     {
       "id": "1t9qQEU8EO825Es4etSMznTgmkqrRJkvR",
       "ts": 1796962560
+    },
+    {
+      "id": "1QzUiFZzSiEI3kQhG4Ob9z3Ttpfhjrfne",
+      "ts": 1796963054
     }
   ],
   "conversacion": [
