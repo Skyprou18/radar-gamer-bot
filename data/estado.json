@@ -4082,6 +4082,22 @@
       "facebook_id": "122104702395573128",
       "fecha": "2026-12-11 02:53 UTC",
       "instagram_id": "18120849881522650"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1796957812,
+      "hora_utc": 2,
+      "id": "yt:itkgXt-6bJs",
+      "url": "https://www.youtube.com/watch?v=itkgXt-6bJs",
+      "fuente": "thegameawards",
+      "titulo_original": "Fortnite and Final Fantasy VII World Premiere Trailer from The Game Awards 2026",
+      "titular": "Fortnite anuncia colaboración oficial con Final Fantasy VII",
+      "facebook_id": "1469416036253963_122104704483573128",
+      "fecha": "2026-12-11 02:56 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -5353,6 +5369,10 @@
     {
       "id": "1EGD5QSPBbGhECI27QEYvIWEKBK_K7tsh",
       "ts": 1796957623
+    },
+    {
+      "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
+      "ts": 1796957812
     }
   ],
   "conversacion": [
