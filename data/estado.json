@@ -4634,7 +4634,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796961847
+      "medido_ts": 1796972845
     },
     {
       "tema": null,
@@ -5582,6 +5582,23 @@
       "facebook_id": "122104866225573128",
       "fecha": "2026-12-11 07:05 UTC",
       "instagram_id": "18136127465306446"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796973080,
+      "hora_utc": 7,
+      "id": "yt:l_HJrT2ZUMM",
+      "url": "https://www.youtube.com/watch?v=l_HJrT2ZUMM",
+      "fuente": "thegameawards",
+      "titulo_original": "Kingdom Hearts IV World Premiere Trailer from The Game Awards 2026",
+      "titular": "NUEVO tráiler oficial de Kingdom Hearts 4 en The Game Awards",
+      "facebook_id": "122104870473573128",
+      "fecha": "2026-12-11 07:11 UTC",
+      "instagram_id": "17971147815205606"
     }
   ],
   "comentarios_vistos": [
@@ -7041,6 +7058,10 @@
     {
       "id": "1APn7fsg6SEwa0wJFBEhSSbXgSt4TIgjs",
       "ts": 1796972718
+    },
+    {
+      "id": "15P6o6aE_VZ2GOVROjjp-0swVNmfgjua4",
+      "ts": 1796973080
     }
   ],
   "conversacion": [
