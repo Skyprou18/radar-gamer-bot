@@ -5378,6 +5378,23 @@
       "facebook_id": "122104814133573128",
       "fecha": "2026-12-11 05:45 UTC",
       "instagram_id": "18107164043344460"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796968186,
+      "hora_utc": 5,
+      "id": "yt:xz_uOFpkRWw",
+      "url": "https://www.youtube.com/watch?v=xz_uOFpkRWw",
+      "fuente": "thegameawards",
+      "titulo_original": "Spyro: A Realm Beyond World Premiere Trailer from The Game Awards 2026",
+      "titular": "OFICIAL: Spyro regresa por todo lo alto con un nuevo juego",
+      "facebook_id": "122104816179573128",
+      "fecha": "2026-12-11 05:49 UTC",
+      "instagram_id": "17984553462136441"
     }
   ],
   "comentarios_vistos": [
@@ -6780,6 +6797,10 @@
     {
       "id": "1LWThtA6LAqVKcGTlgGLu9RathQylrZr-",
       "ts": 1796967608
+    },
+    {
+      "id": "1tTO6r5_hn6ycinlmX2aTASIlbt_jl21b",
+      "ts": 1796968186
     }
   ],
   "conversacion": [
