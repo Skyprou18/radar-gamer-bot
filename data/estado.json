@@ -5079,7 +5079,30 @@
       "titulo_original": "Back 4 Blood 2 World Premiere Trailer from The Game Awards 2026",
       "titular": "Back 4 Blood 2 muestra su nuevo trailer en The Game Awards",
       "facebook_id": "1469416036253963_122104791333573128",
-      "fecha": "2026-12-11 05:00 UTC"
+      "fecha": "2026-12-11 05:00 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796965278
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1796965350,
+      "hora_utc": 5,
+      "id": "yt:oMlqYB-AEZ4",
+      "url": "https://www.youtube.com/watch?v=oMlqYB-AEZ4",
+      "fuente": "thegameawards",
+      "titulo_original": "Warrants: A Ready Or Not Story World Premiere Trailer from The Game Awards 2026",
+      "titular": "ANUNCIAN Warrants: A Ready Or Not Story con su primer tráiler",
+      "facebook_id": "1469416036253963_122104793721573128",
+      "fecha": "2026-12-11 05:02 UTC"
     }
   ],
   "comentarios_vistos": [
