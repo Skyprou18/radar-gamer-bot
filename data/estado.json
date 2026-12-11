@@ -4419,7 +4419,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796960408
+      "medido_ts": 1796971276
     },
     {
       "formato": "conversacion:debate",
@@ -4439,7 +4439,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796960408
+      "medido_ts": 1796971276
     },
     {
       "tema": null,
@@ -5480,6 +5480,23 @@
       "facebook_id": "122104848303573128",
       "fecha": "2026-12-11 06:40 UTC",
       "instagram_id": "18112715543211138"
+    },
+    {
+      "tema": "resident evil",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796971397,
+      "hora_utc": 6,
+      "id": "yt:MGRzHWPP10Q",
+      "url": "https://www.youtube.com/watch?v=MGRzHWPP10Q",
+      "fuente": "GameSpot",
+      "titulo_original": "Resident Evil Requiem Echoes of Spencer Reveal Trailer | The Game Awards 2026",
+      "titular": "Resident Evil Requiem: el nuevo trailer de Spencer revela su oscuro destino",
+      "facebook_id": "122104850739573128",
+      "fecha": "2026-12-11 06:43 UTC",
+      "instagram_id": "18232430890326745"
     }
   ],
   "comentarios_vistos": [
@@ -6915,6 +6932,10 @@
     {
       "id": "1OwjQSCrW5VAv_ENN8fe1KVLIiL-N_-l0",
       "ts": 1796971214
+    },
+    {
+      "id": "1tpz7WR7X9voBRiOgDlPyvVqCykpHDmWP",
+      "ts": 1796971397
     }
   ],
   "conversacion": [
