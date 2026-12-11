@@ -4412,7 +4412,14 @@
       "titulo_original": "CLUTCH - Release Date Trailer | The Game Awards 2026",
       "titular": "CLUTCH confirma su fecha de lanzamiento para el 2027",
       "facebook_id": "1469416036253963_122104737105573128",
-      "fecha": "2026-12-11 03:38 UTC"
+      "fecha": "2026-12-11 03:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796960408
     },
     {
       "formato": "conversacion:debate",
@@ -4425,7 +4432,31 @@
       "titulo_original": "Fortnite and Final Fantasy VII World Premiere Trailer from The Game Awards 2026",
       "titular": "¿Qué opinas de la colaboración entre Fortnite y Final Fantasy VII?",
       "facebook_id": "1469416036253963_122104737507573128",
-      "fecha": "2026-12-11 03:39 UTC"
+      "fecha": "2026-12-11 03:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796960408
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796960656,
+      "hora_utc": 3,
+      "id": "yt:ZxuloebVrQU",
+      "url": "https://www.youtube.com/watch?v=ZxuloebVrQU",
+      "fuente": "GameSpot",
+      "titulo_original": "007 First Light – Crown of Aleph Reveal Trailer (Ft. Doja Cat)",
+      "titular": "007 First Light sorprende con un tráiler protagonizado por Doja Cat",
+      "facebook_id": "122104741413573128",
+      "fecha": "2026-12-11 03:44 UTC",
+      "instagram_id": "18147529375623096"
     }
   ],
   "comentarios_vistos": [
@@ -5730,6 +5761,10 @@
     {
       "id": "1uTo4FWKqB0p3G0gzgJ1SgNeJB5nr9Ob8",
       "ts": 1796959970
+    },
+    {
+      "id": "1T00U0QqWEJDEIBiOaGIvXV351tYLl3dj",
+      "ts": 1796960656
     }
   ],
   "conversacion": [
