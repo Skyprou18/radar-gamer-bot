@@ -4034,7 +4034,30 @@
       "titulo_original": "Phantom Blade Zero Wins Best Action Game at The Game Awards 2026",
       "titular": "Phantom Blade Zero arrasa y gana el premio a mejor juego de acción",
       "facebook_id": "1469416036253963_122104698837573128",
-      "fecha": "2026-12-11 02:46 UTC"
+      "fecha": "2026-12-11 02:46 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796957247
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "gancho_tipo": null,
+      "ts": 1796957467,
+      "hora_utc": 2,
+      "id": "yt:IJo8cwH2hYA",
+      "url": "https://www.youtube.com/watch?v=IJo8cwH2hYA",
+      "fuente": "Square Enix",
+      "titulo_original": "KINGDOM HEARTS IV | TGA 2026 トレーラー",
+      "titular": "KINGDOM HEARTS 4 confirma mundos de Disney y Final Fantasy",
+      "facebook_id": "1469416036253963_122104701327573128",
+      "fecha": "2026-12-11 02:51 UTC"
     }
   ],
   "comentarios_vistos": [
