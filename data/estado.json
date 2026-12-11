@@ -3473,7 +3473,30 @@
       "titulo_original": "Veera - Official Reveal Trailer | The Game Awards 2026",
       "titular": "VEERA: el nuevo juego que te hace matar a Dios y cambiar la cámara",
       "facebook_id": "1469416036253963_122104642155573128",
-      "fecha": "2026-12-11 01:16 UTC"
+      "fecha": "2026-12-11 01:16 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796951835
+    },
+    {
+      "tema": "zelda",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 3,
+      "gancho_tipo": null,
+      "ts": 1796951947,
+      "hora_utc": 1,
+      "id": "yt:3AkEjKaObm8",
+      "url": "https://www.youtube.com/watch?v=3AkEjKaObm8",
+      "fuente": "thegameawards",
+      "titulo_original": "The Legend of Zelda: Ocarina of Time Wins Best Art Direction at The Game Awards 2026",
+      "titular": "The Legend of Zelda: Ocarina of Time gana Mejor Dirección de Arte en The Game Awards 2026",
+      "facebook_id": "1469416036253963_122104644015573128",
+      "fecha": "2026-12-11 01:19 UTC"
     }
   ],
   "comentarios_vistos": [
