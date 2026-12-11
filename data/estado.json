@@ -5943,7 +5943,30 @@
       "titulo_original": "Amazon vuelve a los cortos de videojuegos con Secret Level: Halo y Warcraft protagonizarán la segunda temporada de Prime Video",
       "titular": "Secret Level sumará Halo y Warcraft en su segunda temporada",
       "facebook_id": "1469416036253963_122105351223573128",
-      "fecha": "2026-12-11 17:40 UTC"
+      "fecha": "2026-12-11 17:40 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797014248
+    },
+    {
+      "tema": "hollow knight",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797014410,
+      "hora_utc": 18,
+      "id": "https://www.hobbyconsolas.com/videojuegos/como-empezar-dlc-hollow-knight-silksong-requisitos-que-debes-hacer-para-comenzar-sea-of-sorrow_7072248_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/como-empezar-dlc-hollow-knight-silksong-requisitos-que-debes-hacer-para-comenzar-sea-of-sorrow_7072248_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Cómo empezar el DLC de Hollow Knight Silksong: requisitos y qué debes hacer para comenzar Sea of Sorrow",
+      "titular": "Sea of Sorrow abre antes de vencer al jefe final",
+      "facebook_id": "122105399667573128",
+      "fecha": "2026-12-11 18:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -6599,6 +6622,11 @@
       "ok": true,
       "ts": 1797010885,
       "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-11 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797014444
     }
   },
   "memes": [
@@ -7499,6 +7527,10 @@
     {
       "id": "1xn8fzcyca4jVAOC-nXmRW8JDM-c__QI3",
       "ts": 1796977550
+    },
+    {
+      "id": "14EfHFMgpRM8Mlrfe6aO89Tn6nXW6VoT9",
+      "ts": 1797014410
     }
   ],
   "conversacion": [
