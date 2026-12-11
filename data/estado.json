@@ -4246,7 +4246,31 @@
       "titulo_original": "Project Sanguis World Premiere Trailer from The Game Awards 2026",
       "titular": "OFICIAL: Project Sanguis estrena su primer tráiler en The Game Awards",
       "facebook_id": "1469416036253963_122104720581573128",
-      "fecha": "2026-12-11 03:16 UTC"
+      "fecha": "2026-12-11 03:16 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796959051
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796959159,
+      "hora_utc": 3,
+      "id": "yt:itkgXt-6bJs",
+      "url": "https://www.youtube.com/watch?v=itkgXt-6bJs",
+      "fuente": "thegameawards",
+      "titulo_original": "Fortnite and Final Fantasy VII World Premiere Trailer from The Game Awards 2026",
+      "titular": "Fortnite anuncia una brutal colaboración con Final Fantasy VII",
+      "facebook_id": "122104722531573128",
+      "fecha": "2026-12-11 03:19 UTC",
+      "instagram_id": "18150623071565051"
     }
   ],
   "comentarios_vistos": [
@@ -5530,6 +5554,10 @@
     {
       "id": "1eK7ecYSCOc-9qK6MWo9fkU31wqeRNs7I",
       "ts": 1796958145
+    },
+    {
+      "id": "14po1itZgAxNwQOkKLGiZRgY_GE9ClzLy",
+      "ts": 1796959159
     }
   ],
   "conversacion": [
