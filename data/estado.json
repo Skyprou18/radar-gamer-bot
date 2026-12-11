@@ -4724,7 +4724,30 @@
       "titulo_original": "GUILTY GEAR STRIVE - Official Ragna The Bloodedge Character Gameplay Reveal Trailer",
       "titular": "Ragna de BlazBlue aterriza por sorpresa en Guilty Gear Strive",
       "facebook_id": "1469416036253963_122104766115573128",
-      "fecha": "2026-12-11 04:18 UTC"
+      "fecha": "2026-12-11 04:18 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796962774
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796962886,
+      "hora_utc": 4,
+      "id": "yt:b1KnVnosMNc",
+      "url": "https://www.youtube.com/watch?v=b1KnVnosMNc",
+      "fuente": "Xbox",
+      "titulo_original": "Spyro: A Realm Beyond | Gameplay Reveal Trailer",
+      "titular": "Spyro: A Realm Beyond revela su nuevo trailer de gameplay",
+      "facebook_id": "1469416036253963_122104768527573128",
+      "fecha": "2026-12-11 04:21 UTC"
     }
   ],
   "comentarios_vistos": [
