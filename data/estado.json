@@ -3404,7 +3404,30 @@
       "titulo_original": "Humankind 2 - Official 'Mother Nature' Gameplay Trailer | The Game Awards 2026",
       "titular": "Humankind 2 revela su nuevo sistema Mother Nature",
       "facebook_id": "1469416036253963_122104637409573128",
-      "fecha": "2026-12-11 01:10 UTC"
+      "fecha": "2026-12-11 01:10 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796951459
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1796951561,
+      "hora_utc": 1,
+      "id": "yt:Aw3-z7VISD0",
+      "url": "https://www.youtube.com/watch?v=Aw3-z7VISD0",
+      "fuente": "thegameawards",
+      "titulo_original": "Ovates of the Wheel World Premiere Trailer from The Game Awards 2026",
+      "titular": "Ovates of the Wheel lanza su trailer en los Game Awards",
+      "facebook_id": "1469416036253963_122104638717573128",
+      "fecha": "2026-12-11 01:12 UTC"
     }
   ],
   "comentarios_vistos": [
