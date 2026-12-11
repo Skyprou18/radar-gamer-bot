@@ -3782,7 +3782,30 @@
       "titulo_original": "Manni L. Perez for Grand Theft Auto VI Wins Best Performance at The Game Awards 2026",
       "titular": "GTA VI arrasa en The Game Awards 2026 con mejor actuación",
       "facebook_id": "1469416036253963_122104671909573128",
-      "fecha": "2026-12-11 02:02 UTC"
+      "fecha": "2026-12-11 02:02 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796954585
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796954703,
+      "hora_utc": 2,
+      "id": "yt:VkqRvtt_RzA",
+      "url": "https://www.youtube.com/watch?v=VkqRvtt_RzA",
+      "fuente": "IGN",
+      "titulo_original": "BioShock Memento Mori - Official Reveal Trailer | The Game Awards 2026",
+      "titular": "BioShock Memento Mori revela su nuevo tráiler en los Game Awards 2026",
+      "facebook_id": "1469416036253963_122104673139573128",
+      "fecha": "2026-12-11 02:05 UTC"
     }
   ],
   "comentarios_vistos": [
