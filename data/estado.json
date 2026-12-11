@@ -4057,7 +4057,31 @@
       "titulo_original": "KINGDOM HEARTS IV | TGA 2026 トレーラー",
       "titular": "KINGDOM HEARTS 4 confirma mundos de Disney y Final Fantasy",
       "facebook_id": "1469416036253963_122104701327573128",
-      "fecha": "2026-12-11 02:51 UTC"
+      "fecha": "2026-12-11 02:51 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796957501
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796957623,
+      "hora_utc": 2,
+      "id": "yt:TEj4Hi1PXcg",
+      "url": "https://www.youtube.com/watch?v=TEj4Hi1PXcg",
+      "fuente": "GameSpot",
+      "titulo_original": "BioShock - Official Announce Trailer",
+      "titular": "BioShock presenta su TRÁILER oficial de anuncio",
+      "facebook_id": "122104702395573128",
+      "fecha": "2026-12-11 02:53 UTC",
+      "instagram_id": "18120849881522650"
     }
   ],
   "comentarios_vistos": [
@@ -5325,6 +5349,10 @@
     {
       "id": "10Zb0W7BKLkinJyeWtUwCFDpDpeDjGs4m",
       "ts": 1796957063
+    },
+    {
+      "id": "1EGD5QSPBbGhECI27QEYvIWEKBK_K7tsh",
+      "ts": 1796957623
     }
   ],
   "conversacion": [
