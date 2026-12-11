@@ -4472,7 +4472,31 @@
       "titulo_original": "Grand Theft Auto VI Wins Best Score & Music at The Game Awards 2026",
       "titular": "OFICIAL: GTA 6 gana el premio a Mejor Banda Sonora en The Game Awards",
       "facebook_id": "1469416036253963_122104744689573128",
-      "fecha": "2026-12-11 03:48 UTC"
+      "fecha": "2026-12-11 03:48 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796960928
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796961029,
+      "hora_utc": 3,
+      "id": "yt:K8rLdRm3n2o",
+      "url": "https://www.youtube.com/watch?v=K8rLdRm3n2o",
+      "fuente": "thegameawards",
+      "titulo_original": "Lufona Lior's Nocturne World Premiere Trailer from The Game Awards 2026",
+      "titular": "Lufona Lior's Nocturne se luce en su nuevo tráiler oficial",
+      "facebook_id": "122104745715573128",
+      "fecha": "2026-12-11 03:50 UTC",
+      "instagram_id": "18135675148905226"
     }
   ],
   "comentarios_vistos": [
@@ -5781,6 +5805,10 @@
     {
       "id": "1T00U0QqWEJDEIBiOaGIvXV351tYLl3dj",
       "ts": 1796960656
+    },
+    {
+      "id": "1H1oUjmFXte_5zkgAU9-YpwtXH7J5dlt7",
+      "ts": 1796961029
     }
   ],
   "conversacion": [
