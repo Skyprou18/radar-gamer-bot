@@ -3971,7 +3971,30 @@
       "titulo_original": "The Witcher 4 — World on the Brink Cinematic Trailer",
       "titular": "TRÁILER: Witcher 4 promete un mundo al borde del colapso",
       "facebook_id": "1469416036253963_122104694301573128",
-      "fecha": "2026-12-11 02:39 UTC"
+      "fecha": "2026-12-11 02:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796956823
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796956927,
+      "hora_utc": 2,
+      "id": "yt:E_iku4tMmro",
+      "url": "https://www.youtube.com/watch?v=E_iku4tMmro",
+      "fuente": "GameSpot",
+      "titulo_original": "Dead Rising Wreckoning - Official Reveal Trailer",
+      "titular": "OFICIAL: Capcom anuncia Dead Rising Wreckoning con tráiler",
+      "facebook_id": "1469416036253963_122104695789573128",
+      "fecha": "2026-12-11 02:42 UTC"
     }
   ],
   "comentarios_vistos": [
