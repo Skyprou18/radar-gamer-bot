@@ -247,6 +247,19 @@ vigia:
   max_dia_fechas:          # días de evento (fecha de México): tope más alto solo ese día
     "2026-12-10": 8        # The Game Awards 2026 (18:30 México); consejo 10/12
     "2026-12-11": 8
+  evento:                  # MODO EVENTO (pedido del usuario 10/12: "publicar todas y cada una" de los Game Awards)
+    activo: true
+    nombre: "The Game Awards 2026"
+    desde: "2026-12-11T00:00:00Z"   # 18:00 México del 10/12
+    hasta: "2026-12-11T07:00:00Z"   # 01:00 México
+    max: 80                # avisos en 24 h
+    ventana_min: 150       # los anuncios esperan turno en la cola sin caducar
+    bucle_min: 8           # cada ejecución del vigía da vueltas 8 min (una cada ~45 s)
+    que_publicar: "Solo noticia"    # lo más rápido: un anuncio tras otro
+    palabras: ["world premiere", "the game awards", "tga", "announce", "reveal", "teaser", "dlc", "expansion",
+               "expansión", "release date", "fecha de lanzamiento", "launch", "remake", "remaster"]
+    canales:
+      - { nombre: "The Game Awards", id: "UCqDS7KWjAPKv-7ZSlro9OiQ" }
   separacion_min: 20       # nunca a menos de esto de otra pieza
   bajar_video: true        # el PC baja el tráiler oficial para el reel (decisión del usuario 08/12); false = apagado
   horas_mexico: [8, 23]    # de 8:00 a 23:59
