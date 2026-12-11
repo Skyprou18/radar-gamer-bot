@@ -3925,7 +3925,30 @@
       "titulo_original": "BioShock - Official Announce Trailer",
       "titular": "BioShock anuncia su nuevo tráiler oficial",
       "facebook_id": "1469416036253963_122104688139573128",
-      "fecha": "2026-12-11 02:30 UTC"
+      "fecha": "2026-12-11 02:30 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796956348
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796956557,
+      "hora_utc": 2,
+      "id": "yt:_1V5KWylgHY",
+      "url": "https://www.youtube.com/watch?v=_1V5KWylgHY",
+      "fuente": "thegameawards",
+      "titulo_original": "Dead Rising: Wreckoning World Premiere Trailer from The Game Awards 2026",
+      "titular": "ANUNCIADO Dead Rising Wreckoning con su primer avance oficial",
+      "facebook_id": "1469416036253963_122104691811573128",
+      "fecha": "2026-12-11 02:35 UTC"
     }
   ],
   "comentarios_vistos": [
