@@ -3289,7 +3289,14 @@
       "titulo_original": "Besiege Together - Official Reveal Trailer | The Game Awards 2026",
       "titular": "Besiege Together revela su tráiler oficial en The Game Awards 2026",
       "facebook_id": "1469416036253963_122104628505573128",
-      "fecha": "2026-12-11 00:59 UTC"
+      "fecha": "2026-12-11 00:59 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796950781
     }
   ],
   "comentarios_vistos": [
