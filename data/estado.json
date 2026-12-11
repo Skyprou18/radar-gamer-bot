@@ -4857,7 +4857,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796963681
+      "medido_ts": 1796974665
     },
     {
       "tema": null,
@@ -4880,7 +4880,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796963799
+      "medido_ts": 1796974665
     },
     {
       "tema": null,
@@ -5684,6 +5684,23 @@
       "facebook_id": "122104893129573128",
       "fecha": "2026-12-11 07:36 UTC",
       "instagram_id": "18382114030242649"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796974799,
+      "hora_utc": 7,
+      "id": "yt:VkqRvtt_RzA",
+      "url": "https://www.youtube.com/watch?v=VkqRvtt_RzA",
+      "fuente": "IGN",
+      "titulo_original": "BioShock Memento Mori - Official Reveal Trailer | The Game Awards 2026",
+      "titular": "OFICIAL: Anuncian BioShock Memento Mori con un tráiler brutal",
+      "facebook_id": "122104895427573128",
+      "fecha": "2026-12-11 07:39 UTC",
+      "instagram_id": "18052131188821428"
     }
   ],
   "comentarios_vistos": [
@@ -7167,6 +7184,10 @@
     {
       "id": "16siHWsD_mxrsXvknVvzwYz4_I8EzdisC",
       "ts": 1796974594
+    },
+    {
+      "id": "1uJu5UkqZA1XJPup7jF3R1JH0L1vIkyHa",
+      "ts": 1796974799
     }
   ],
   "conversacion": [
