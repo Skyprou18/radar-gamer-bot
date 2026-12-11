@@ -6704,9 +6704,9 @@
       "ts": 1797025173
     },
     "2026-12-11 22:37|reel": {
-      "intentos": 1,
+      "intentos": 2,
       "ok": false,
-      "ts": 1797028710,
+      "ts": 1797028766,
       "detalle": "sin publicar (código 0)"
     }
   },
