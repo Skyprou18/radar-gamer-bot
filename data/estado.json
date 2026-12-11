@@ -5928,6 +5928,22 @@
       "facebook_id": "122105304141573128",
       "fecha": "2026-12-11 16:40 UTC",
       "instagram_id": "17959714176321342"
+    },
+    {
+      "tema": "halo",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797010849,
+      "hora_utc": 17,
+      "id": "https://www.vidaextra.com/series/amazon-vuelve-a-cortos-videojuegos-secret-level-halo-warcraft-protagonizaran-segunda-temporada-prime-video",
+      "url": "https://www.vidaextra.com/series/amazon-vuelve-a-cortos-videojuegos-secret-level-halo-warcraft-protagonizaran-segunda-temporada-prime-video",
+      "fuente": "VidaExtra",
+      "titulo_original": "Amazon vuelve a los cortos de videojuegos con Secret Level: Halo y Warcraft protagonizarán la segunda temporada de Prime Video",
+      "titular": "Secret Level sumará Halo y Warcraft en su segunda temporada",
+      "facebook_id": "1469416036253963_122105351223573128",
+      "fecha": "2026-12-11 17:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -6579,9 +6595,9 @@
       "ts": 1797007234
     },
     "2026-12-11 17:37|post": {
-      "intentos": 1,
-      "ok": false,
-      "ts": 1797010703,
+      "intentos": 2,
+      "ok": true,
+      "ts": 1797010885,
       "detalle": "sin publicar (código 0)"
     }
   },
