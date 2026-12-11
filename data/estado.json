@@ -4953,7 +4953,31 @@
       "titulo_original": "Dawnfire Announce Trailer",
       "titular": "Dawnfire se anuncia para Xbox con su primer TRÁILER",
       "facebook_id": "1469416036253963_122104781451573128",
-      "fecha": "2026-12-11 04:47 UTC"
+      "fecha": "2026-12-11 04:47 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796964461
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796964558,
+      "hora_utc": 4,
+      "id": "yt:b1KnVnosMNc",
+      "url": "https://www.youtube.com/watch?v=b1KnVnosMNc",
+      "fuente": "Xbox",
+      "titulo_original": "Spyro: A Realm Beyond | Gameplay Reveal Trailer",
+      "titular": "OFICIAL: Anuncian Spyro: A Realm Beyond con su primer gameplay",
+      "facebook_id": "122104782525573128",
+      "fecha": "2026-12-11 04:49 UTC",
+      "instagram_id": "18079396829751927"
     }
   ],
   "comentarios_vistos": [
@@ -6298,6 +6322,10 @@
     {
       "id": "1mAT8GM8Qo3QZLtcbVNQVnS1Us94seb16",
       "ts": 1796964238
+    },
+    {
+      "id": "1cZ6BR_MFA0V7y_qDMtBnUMfPH6y93gKW",
+      "ts": 1796964558
     }
   ],
   "conversacion": [
