@@ -4137,7 +4137,30 @@
       "titulo_original": "FINAL FANTASY VII REVELATION | Battle for the Planet Trailer",
       "titular": "NUEVO tráiler oficial de Final Fantasy VII Revelation",
       "facebook_id": "1469416036253963_122104708977573128",
-      "fecha": "2026-12-11 03:02 UTC"
+      "fecha": "2026-12-11 03:02 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796958178
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796958276,
+      "hora_utc": 3,
+      "id": "yt:l_HJrT2ZUMM",
+      "url": "https://www.youtube.com/watch?v=l_HJrT2ZUMM",
+      "fuente": "thegameawards",
+      "titulo_original": "Kingdom Hearts IV World Premiere Trailer from The Game Awards 2026",
+      "titular": "Kingdom Hearts 4 se luce por sorpresa con su nuevo tráiler",
+      "facebook_id": "1469416036253963_122104710489573128",
+      "fecha": "2026-12-11 03:04 UTC"
     }
   ],
   "comentarios_vistos": [
