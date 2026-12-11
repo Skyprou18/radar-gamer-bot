@@ -3113,7 +3113,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796942252
+      "medido_ts": 1796953089
     },
     {
       "tema": null,
@@ -3624,6 +3624,23 @@
       },
       "puntos": 0,
       "medido_ts": 1796952944
+    },
+    {
+      "tema": "the witcher",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": "dato",
+      "ts": 1796953300,
+      "hora_utc": 1,
+      "id": "https://www.polygon.com/the-witcher-4-the-game-awards-2026/",
+      "url": "https://www.polygon.com/the-witcher-4-the-game-awards-2026/",
+      "fuente": "Polygon",
+      "titulo_original": "Geralt Returns And Lady Gaga Arrives In The Witcher 4",
+      "titular": "Geralt regresa y Lady Gaga es la villana de The Witcher 4",
+      "facebook_id": "122104658289573128",
+      "fecha": "2026-12-11 01:41 UTC",
+      "instagram_id": "18180481828454476"
     }
   ],
   "comentarios_vistos": [
@@ -4242,6 +4259,11 @@
       "ok": true,
       "ts": 1796949460,
       "detalle": "sustituida por un reel de hace 12 min"
+    },
+    "2026-12-11 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1796953368
     }
   },
   "memes": [
