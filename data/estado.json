@@ -4627,7 +4627,31 @@
       "titulo_original": "Tomb Raider Legacy of Atlantis Story Trailer",
       "titular": "OFICIAL: Tomb Raider muestra tráiler de Legacy of Atlantis",
       "facebook_id": "1469416036253963_122104754193573128",
-      "fecha": "2026-12-11 04:03 UTC"
+      "fecha": "2026-12-11 04:03 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796961847
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1796961960,
+      "hora_utc": 4,
+      "id": "yt:D05XrZta04o",
+      "url": "https://www.youtube.com/watch?v=D05XrZta04o",
+      "fuente": "thegameawards",
+      "titulo_original": "Exodus World Premiere Trailer from The Game Awards 2026",
+      "titular": "OFICIAL: Exodus tendrá tráiler mundial en The Game Awards 2026",
+      "facebook_id": "122104755411573128",
+      "fecha": "2026-12-11 04:06 UTC",
+      "instagram_id": "18173463235468419"
     }
   ],
   "comentarios_vistos": [
