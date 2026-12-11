@@ -4674,7 +4674,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796962141
+      "medido_ts": 1796973151
     },
     {
       "tema": null,
@@ -5599,6 +5599,23 @@
       "facebook_id": "122104870473573128",
       "fecha": "2026-12-11 07:11 UTC",
       "instagram_id": "17971147815205606"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796973280,
+      "hora_utc": 7,
+      "id": "yt:E_iku4tMmro",
+      "url": "https://www.youtube.com/watch?v=E_iku4tMmro",
+      "fuente": "GameSpot",
+      "titulo_original": "Dead Rising Wreckoning - Official Reveal Trailer",
+      "titular": "SE FILTRA Dead Rising Wreckoning con su primer tráiler oficial",
+      "facebook_id": "122104877283573128",
+      "fecha": "2026-12-11 07:14 UTC",
+      "instagram_id": "18122162045069494"
     }
   ],
   "comentarios_vistos": [
@@ -7062,6 +7079,10 @@
     {
       "id": "15P6o6aE_VZ2GOVROjjp-0swVNmfgjua4",
       "ts": 1796973080
+    },
+    {
+      "id": "1atA2tBvaoapfzMYqRYt3ZKAlbV8-Fokd",
+      "ts": 1796973280
     }
   ],
   "conversacion": [
