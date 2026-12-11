@@ -3994,7 +3994,31 @@
       "titulo_original": "Dead Rising Wreckoning - Official Reveal Trailer",
       "titular": "OFICIAL: Capcom anuncia Dead Rising Wreckoning con tráiler",
       "facebook_id": "1469416036253963_122104695789573128",
-      "fecha": "2026-12-11 02:42 UTC"
+      "fecha": "2026-12-11 02:42 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796956957
+    },
+    {
+      "tema": "the witcher",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796957063,
+      "hora_utc": 2,
+      "id": "yt:ep9S983_0yk",
+      "url": "https://www.youtube.com/watch?v=ep9S983_0yk",
+      "fuente": "thegameawards",
+      "titulo_original": "The Witcher IV World Premiere Trailer with Lady Gaga from The Game Awards 2026",
+      "titular": "The Witcher IV estrena TRÁILER oficial con Lady Gaga",
+      "facebook_id": "122104698075573128",
+      "fecha": "2026-12-11 02:44 UTC",
+      "instagram_id": "18126046738977321"
     }
   ],
   "comentarios_vistos": [
@@ -5249,6 +5273,10 @@
     {
       "id": "1SNqHm7GAuAL49H3ZQoZMZq2U3tr8RBGT",
       "ts": 1796956000
+    },
+    {
+      "id": "10Zb0W7BKLkinJyeWtUwCFDpDpeDjGs4m",
+      "ts": 1796957063
     }
   ],
   "conversacion": [
