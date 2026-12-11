@@ -5429,6 +5429,23 @@
       "facebook_id": "122104823733573128",
       "fecha": "2026-12-11 05:57 UTC",
       "instagram_id": "17925096426242238"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1796969176,
+      "hora_utc": 6,
+      "id": "steam:361420:2026-12-11",
+      "url": "https://store.steampowered.com/app/361420/",
+      "fuente": "Steam",
+      "titulo_original": "ASTRONEER",
+      "titular": "Astroneer con 90 por ciento de descuento en Steam",
+      "facebook_id": "122104828911573128",
+      "fecha": "2026-12-11 06:06 UTC",
+      "instagram_id": "17956034520048856"
     }
   ],
   "comentarios_vistos": [
@@ -6579,19 +6596,14 @@
       "tipo": "twitch",
       "id": "ScrumptiousRudeBasenjiNotATK-Rn8UNCI8yMRgNxcn",
       "ts": 1796967995
+    },
+    {
+      "tipo": "steam",
+      "id": "361420",
+      "ts": 1796969206
     }
   ],
   "huellas_imagenes": [
-    {
-      "ts": 1796877591,
-      "h": [
-        "2323431296303641660",
-        "9331884504230388735",
-        "5764717736943840",
-        "9403991821593213439",
-        "72484083818820471"
-      ]
-    },
     {
       "ts": 1796928026,
       "h": [
@@ -6612,6 +6624,15 @@
       "h": [
         "9055767755505200",
         "25275504301924384"
+      ]
+    },
+    {
+      "ts": 1796969176,
+      "h": [
+        "2025560161279294464",
+        "114787549666047",
+        "9119792076120003",
+        "1953185460506411008"
       ]
     }
   ],
