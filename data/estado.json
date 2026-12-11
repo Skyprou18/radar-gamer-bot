@@ -4993,7 +4993,30 @@
       "titulo_original": "Persona 30th Anniversary Musical Performance with Persona 6 Teaser | The Game Awards 2026",
       "titular": "SE FILTRA el primer adelanto de Persona 6 en los Game Awards",
       "facebook_id": "1469416036253963_122104784031573128",
-      "fecha": "2026-12-11 04:51 UTC"
+      "fecha": "2026-12-11 04:51 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796964730
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "gancho_tipo": null,
+      "ts": 1796964830,
+      "hora_utc": 4,
+      "id": "yt:b38NiSW_eRQ",
+      "url": "https://www.youtube.com/watch?v=b38NiSW_eRQ",
+      "fuente": "Xbox",
+      "titulo_original": "Warframe | Official Tau Launch Trailer - Available Now",
+      "titular": "Warframe estrena tras 13 años el sistema Tau con su mayor actualización",
+      "facebook_id": "1469416036253963_122104785453573128",
+      "fecha": "2026-12-11 04:53 UTC"
     }
   ],
   "comentarios_vistos": [
