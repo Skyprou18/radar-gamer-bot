@@ -4794,7 +4794,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796974379
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -4817,7 +4817,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796974379
+      "medido_ts": 1796999849
     },
     {
       "tema": "gta",
@@ -4857,7 +4857,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796974665
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -4880,7 +4880,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796974665
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -4920,7 +4920,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796975138
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -4960,7 +4960,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796975405
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -5000,7 +5000,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796975733
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -5023,7 +5023,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796975733
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -5063,7 +5063,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796976058
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -5086,7 +5086,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796976246
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -5109,7 +5109,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796976246
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -5132,7 +5132,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796976570
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -5172,7 +5172,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796976923
+      "medido_ts": 1796999849
     },
     {
       "tema": "resident evil",
@@ -5212,7 +5212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796977170
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -5252,7 +5252,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796977438
+      "medido_ts": 1796999849
     },
     {
       "tema": null,
@@ -5292,7 +5292,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796966751
+      "medido_ts": 1796999849
     },
     {
       "tema": "cyberpunk",
@@ -5871,6 +5871,23 @@
       "facebook_id": "122104925913573128",
       "fecha": "2026-12-11 08:25 UTC",
       "instagram_id": "17915134311576259"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796999991,
+      "hora_utc": 14,
+      "id": "513085c0-2927-464b-8195-ed10ab183916",
+      "url": "https://www.ign.com/articles/microsoft-issues-statement-in-response-to-big-walk-devs-xbox-boycott-speech-at-the-game-awards",
+      "fuente": "IGN",
+      "titulo_original": "Microsoft Issues Statement in Response to Big Walk Dev's Xbox Boycott Speech at The Game Awards",
+      "titular": "Big Walk no llega a Xbox tras llamado a boicot en The Game Awards",
+      "facebook_id": "122105210355573128",
+      "fecha": "2026-12-11 14:39 UTC",
+      "instagram_id": "17983140834152843"
     }
   ],
   "comentarios_vistos": [
@@ -6505,6 +6522,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1796960377
+    },
+    "2026-12-11 14:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797000021
     }
   },
   "memes": [
@@ -7071,6 +7093,13 @@
         "1087932804221583131",
         "1091690183734034275",
         "18140964388154171393"
+      ]
+    },
+    {
+      "ts": 1796999991,
+      "h": [
+        "9259419236684003270",
+        "37168503214043135"
       ]
     }
   ],
