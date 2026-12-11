@@ -775,6 +775,16 @@ def _construir(config: dict, datos: dict, noticia: Noticia) -> dict | None:
     if not titular or not cuerpo:
         print("[aviso] La IA devolvió un titular o texto vacío; se salta esta ejecución.")
         return None
+    # Candado de rumores (consejo 10/12): el 10/12 salieron "Game Pass recibe el remake de KOTOR" y
+    # "Kingdom Hearts 4 revela su tráiler" cuando la fuente hablaba de una FILTRACIÓN. Si la fuente lo
+    # marca como no confirmado, la etiqueta y el titular lo dicen sí o sí.
+    fuente_txt = f"{noticia.titulo} {noticia.resumen or ''}".lower()
+    if _RUMOR_FUENTE.search(fuente_txt) and not _RUMOR_TITULAR.search(titular.lower()):
+        filtracion = re.search(r"leak|filtra", fuente_txt)
+        datos = dict(datos, etiqueta="FILTRACIÓN" if filtracion else "RUMOR")
+        titular = f"{'FILTRACIÓN' if filtracion else 'RUMOR'}: {titular}"
+        cuerpo = f"⚠️ Aún no está confirmado oficialmente.\n\n{cuerpo}"
+        print(f"[info] Candado de rumores: la fuente no lo confirma → «{titular}»")
 
     hashtags = []
     for h in list(datos["hashtags"]) + config["publicacion"].get("hashtags_fijos", []):
@@ -813,6 +823,12 @@ def _construir(config: dict, datos: dict, noticia: Noticia) -> dict | None:
         "guion": " ".join(str(datos.get("guion") or "").replace("*", "").split()),
         "_datos": datos,
     }
+
+
+_RUMOR_FUENTE = re.compile(
+    r"\b(leak|leaks|leaked|leaker|reportedly|rumou?r|rumou?rs|rumou?red|allegedly|seemingly|appears to|"
+    r"insider|unconfirmed|datamine|dataminer|filtra\w*|rumor\w*|supuestamente|sin confirmar)\b")
+_RUMOR_TITULAR = re.compile(r"rumor|filtra|según|sin confirmar|podría|apunta|supuest|¿")
 
 
 def _limpiar_linea(texto) -> str:
