@@ -4810,7 +4810,31 @@
       "titulo_original": "Until Dawn 2 - Yoona's Nightmare Cinematic Trailer",
       "titular": "ANUNCIAN Until Dawn 2 con un terrorífico tráiler cinemático",
       "facebook_id": "1469416036253963_122104772283573128",
-      "fecha": "2026-12-11 04:28 UTC"
+      "fecha": "2026-12-11 04:28 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796963351
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1796963469,
+      "hora_utc": 4,
+      "id": "yt:GEphVmi2Bjo",
+      "url": "https://www.youtube.com/watch?v=GEphVmi2Bjo",
+      "fuente": "thegameawards",
+      "titulo_original": "Grand Theft Auto VI Wins Best Score & Music at The Game Awards 2026",
+      "titular": "GTA VI se lleva el premio a Mejor Banda Sonora en The Game Awards 2026",
+      "facebook_id": "122104774347573128",
+      "fecha": "2026-12-11 04:31 UTC",
+      "instagram_id": "18115393694617938"
     }
   ],
   "comentarios_vistos": [
@@ -6143,6 +6167,10 @@
     {
       "id": "1QzUiFZzSiEI3kQhG4Ob9z3Ttpfhjrfne",
       "ts": 1796963054
+    },
+    {
+      "id": "1ZYx_jdqDXtMXmr3RnRl08z2tN_zaKG7F",
+      "ts": 1796963469
     }
   ],
   "conversacion": [
