@@ -5132,7 +5132,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796965481
+      "medido_ts": 1796976570
     },
     {
       "tema": null,
@@ -5803,6 +5803,23 @@
       "facebook_id": "122104915101573128",
       "fecha": "2026-12-11 08:08 UTC",
       "instagram_id": "18003659571019814"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796976854,
+      "hora_utc": 8,
+      "id": "yt:zb5GOoHSfJg",
+      "url": "https://www.youtube.com/watch?v=zb5GOoHSfJg",
+      "fuente": "IGN",
+      "titulo_original": "Monster Hunter Wilds: Ascendance - Open Beta Test Trailer | The Game Awards 2026",
+      "titular": "Monster Hunter Wilds lanza nuevo TRÁILER de su beta abierta",
+      "facebook_id": "122104918269573128",
+      "fecha": "2026-12-11 08:14 UTC",
+      "instagram_id": "17954939919056585"
     }
   ],
   "comentarios_vistos": [
@@ -7314,6 +7331,10 @@
     {
       "id": "17ty9Bfm6CJzbXN-Cm2LHtkG8oS6lVRHb",
       "ts": 1796976507
+    },
+    {
+      "id": "1Rux-uaqSxpN3-YMJaQyl2Zkqj79pGd_f",
+      "ts": 1796976854
     }
   ],
   "conversacion": [
