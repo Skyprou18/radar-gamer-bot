@@ -4787,7 +4787,30 @@
       "titulo_original": "Back 4 Blood 2 - Official Announcement Trailer",
       "titular": "OFICIAL: Back 4 Blood 2 se anuncia con un primer tráiler de acción",
       "facebook_id": "1469416036253963_122104771491573128",
-      "fecha": "2026-12-11 04:26 UTC"
+      "fecha": "2026-12-11 04:26 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796963230
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1796963319,
+      "hora_utc": 4,
+      "id": "yt:ES_JsvBbkZU",
+      "url": "https://www.youtube.com/watch?v=ES_JsvBbkZU",
+      "fuente": "GameSpot",
+      "titulo_original": "Until Dawn 2 - Yoona's Nightmare Cinematic Trailer",
+      "titular": "ANUNCIAN Until Dawn 2 con un terrorífico tráiler cinemático",
+      "facebook_id": "1469416036253963_122104772283573128",
+      "fecha": "2026-12-11 04:28 UTC"
     }
   ],
   "comentarios_vistos": [
