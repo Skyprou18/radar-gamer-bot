@@ -244,6 +244,9 @@ vigia:
   activo: true
   ventana_min: 45          # solo vídeos subidos hace menos de esto
   max_dia: 3               # máximo de ÚLTIMA HORA al día
+  max_dia_fechas:          # días de evento (fecha de México): tope más alto solo ese día
+    "2026-12-10": 8        # The Game Awards 2026 (18:30 México); consejo 10/12
+    "2026-12-11": 8
   separacion_min: 20       # nunca a menos de esto de otra pieza
   bajar_video: true        # el PC baja el tráiler oficial para el reel (decisión del usuario 08/12); false = apagado
   horas_mexico: [8, 23]    # de 8:00 a 23:59
