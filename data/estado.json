@@ -6019,7 +6019,14 @@
       "titulo_original": "VTuber goes viral explaining her rare disease after Twitch Partner mocks her voice",
       "titular": "VTuber Novi gana viralidad tras denunciar burla por su voz",
       "facebook_id": "1469416036253963_122105517501573128",
-      "fecha": "2026-12-11 21:38 UTC"
+      "fecha": "2026-12-11 21:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797028662
     }
   ],
   "comentarios_vistos": [
@@ -6695,6 +6702,12 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797025173
+    },
+    "2026-12-11 22:37|reel": {
+      "intentos": 1,
+      "ok": false,
+      "ts": 1797028710,
+      "detalle": "sin publicar (código 0)"
     }
   },
   "memes": [
