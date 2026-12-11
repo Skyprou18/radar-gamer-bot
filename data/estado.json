@@ -3759,7 +3759,30 @@
       "titulo_original": "GTA Musical Performance | The Game Awards (The Weeknd and Michael McDonald)",
       "titular": "GTA 6 presenta su primer show musical en The Game Awards",
       "facebook_id": "1469416036253963_122104669875573128",
-      "fecha": "2026-12-11 01:59 UTC"
+      "fecha": "2026-12-11 01:59 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796954397
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1796954539,
+      "hora_utc": 2,
+      "id": "yt:ZZ_xCGV4sYg",
+      "url": "https://www.youtube.com/watch?v=ZZ_xCGV4sYg",
+      "fuente": "thegameawards",
+      "titulo_original": "Manni L. Perez for Grand Theft Auto VI Wins Best Performance at The Game Awards 2026",
+      "titular": "GTA VI arrasa en The Game Awards 2026 con mejor actuación",
+      "facebook_id": "1469416036253963_122104671909573128",
+      "fecha": "2026-12-11 02:02 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -4991,6 +5014,10 @@
     {
       "id": "1RhkP-d4Zy5cFibvpCFKl54Bi8c2wLhzb",
       "ts": 1796954163
+    },
+    {
+      "id": "11mhUixw0FdjPIM9ftFyIHBFk41Szm0la",
+      "ts": 1796954539
     }
   ],
   "conversacion": [
