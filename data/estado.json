@@ -4731,7 +4731,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1796962774
+      "medido_ts": 1796973622
     },
     {
       "tema": null,
@@ -5633,6 +5633,23 @@
       "facebook_id": "122104882821573128",
       "fecha": "2026-12-11 07:18 UTC",
       "instagram_id": "18106019702453149"
+    },
+    {
+      "tema": "the witcher",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1796973738,
+      "hora_utc": 7,
+      "id": "yt:KcqjP8Nb1XI",
+      "url": "https://www.youtube.com/watch?v=KcqjP8Nb1XI",
+      "fuente": "GameSpot",
+      "titulo_original": "The Witcher 4 — World on the Brink Cinematic Trailer",
+      "titular": "OFICIAL: The Witcher 4 muestra su primer tráiler cinemático",
+      "facebook_id": "122104884615573128",
+      "fecha": "2026-12-11 07:22 UTC",
+      "instagram_id": "18364156996223109"
     }
   ],
   "comentarios_vistos": [
@@ -7104,6 +7121,10 @@
     {
       "id": "1f3Z69VFHEjk9SeWWQvxGSrraxS4CML6y",
       "ts": 1796973486
+    },
+    {
+      "id": "1jb-_k2yQc2Cbu2oKrhaTbWOnAoj1wUYq",
+      "ts": 1796973738
     }
   ],
   "conversacion": [
