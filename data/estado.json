@@ -4343,7 +4343,30 @@
       "titulo_original": "007 First Light – Crown of Aleph Reveal Trailer (Ft. Doja Cat)",
       "titular": "007 First Light ficha a Doja Cat y estrena TRÁILER",
       "facebook_id": "1469416036253963_122104730565573128",
-      "fecha": "2026-12-11 03:30 UTC"
+      "fecha": "2026-12-11 03:30 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1796959870
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1796959970,
+      "hora_utc": 3,
+      "id": "yt:wKzkKHInhHM",
+      "url": "https://www.youtube.com/watch?v=wKzkKHInhHM",
+      "fuente": "Xbox",
+      "titulo_original": "EXODUS - Who Lives Forever | The Game Awards Trailer",
+      "titular": "EXODUS confirma su lanzamiento y ya tiene demo jugable",
+      "facebook_id": "1469416036253963_122104731813573128",
+      "fecha": "2026-12-11 03:32 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -5639,6 +5662,10 @@
     {
       "id": "1Pl1IvSneNjpwgOMwz7_6ZtZm9V8hLUOW",
       "ts": 1796959633
+    },
+    {
+      "id": "1uTo4FWKqB0p3G0gzgJ1SgNeJB5nr9Ob8",
+      "ts": 1796959970
     }
   ],
   "conversacion": [
