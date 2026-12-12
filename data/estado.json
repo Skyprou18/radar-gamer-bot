@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797086255
+      "medido_ts": 1797100654
     },
     {
       "tema": "fortnite",
@@ -6210,7 +6210,31 @@
       "titulo_original": "High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6'",
       "titular": "$10.000 en cartas Pokémon robadas en Anaheim",
       "facebook_id": "1469416036253963_122106389745573128",
-      "fecha": "2026-12-12 17:38 UTC"
+      "fecha": "2026-12-12 17:38 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1797100654
+    },
+    {
+      "tema": "resident evil",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797100894,
+      "hora_utc": 18,
+      "id": "https://www.polygon.com/resident-evil-fragments-turning-around-zombie-origin-capcom-2027/",
+      "url": "https://www.polygon.com/resident-evil-fragments-turning-around-zombie-origin-capcom-2027/",
+      "fuente": "Polygon",
+      "titulo_original": "Resident Evil's Most Iconic Zombie Is Getting an Official Origin Story in 2027",
+      "titular": "Resident Evil Fragments cuenta el origen del zombie icónico en 2027",
+      "facebook_id": "122106429423573128",
+      "fecha": "2026-12-12 18:41 UTC",
+      "instagram_id": "18081745832727717"
     }
   ],
   "comentarios_vistos": [
@@ -6938,6 +6962,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797097138
+    },
+    "2026-12-12 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797100923
     }
   },
   "memes": [
@@ -7509,30 +7538,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1796969176,
-      "h": [
-        "2025560161279294464",
-        "114787549666047",
-        "9119792076120003",
-        "1953185460506411008"
-      ]
-    },
-    {
-      "ts": 1796969470,
-      "h": [
-        "1087932804221583131",
-        "1091690183734034275",
-        "18140964388154171393"
-      ]
-    },
-    {
-      "ts": 1796999991,
-      "h": [
-        "9259419236684003270",
-        "37168503214043135"
-      ]
-    },
-    {
       "ts": 1797021674,
       "h": [
         "8968984855983441950",
@@ -7556,6 +7561,16 @@
         "4846120000605272576",
         "13265370536067210521",
         "17309611659561015324"
+      ]
+    },
+    {
+      "ts": 1797100894,
+      "h": [
+        "14970230008940723967",
+        "826796669951",
+        "2179247677642784310",
+        "14539818411553062912",
+        "505250907534387174"
       ]
     }
   ],
