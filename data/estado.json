@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797100654
+      "medido_ts": 1797115050
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797100654
+      "medido_ts": 1797115050
     },
     {
       "tema": "resident evil",
@@ -6307,7 +6307,31 @@
       "titulo_original": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
       "titular": "GTA 6 no es GTA 5: la clave está en Red Dead 2",
       "facebook_id": "1469416036253963_122106537099573128",
-      "fecha": "2026-12-12 21:38 UTC"
+      "fecha": "2026-12-12 21:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797115050
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797115246,
+      "hora_utc": 22,
+      "id": "https://tierragamer.com/?p=767379",
+      "url": "https://tierragamer.com/noticias/videojuegos/digimon-story-time-stranger-la-nueva-expansion-tiene-avance-y-revela-su-historia/",
+      "fuente": "TierraGamer",
+      "titulo_original": "Digimon Story: Time Stranger – La nueva expansión tiene avance y revela su historia",
+      "titular": "Digimon Story: expansión A Hero’s Eternal Legacy llega en 2027",
+      "facebook_id": "122106570627573128",
+      "fecha": "2026-12-12 22:40 UTC",
+      "instagram_id": "18133279588647306"
     }
   ],
   "comentarios_vistos": [
@@ -7055,6 +7079,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797111550
+    },
+    "2026-12-12 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797115280
     }
   },
   "memes": [
