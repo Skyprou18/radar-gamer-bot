@@ -6061,6 +6061,23 @@
       "facebook_id": "122105669457573128",
       "fecha": "2026-12-12 01:40 UTC",
       "instagram_id": "18102090308671836"
+    },
+    {
+      "tema": "pokemon",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797043179,
+      "hora_utc": 2,
+      "id": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
+      "url": "https://www.polygon.com/palworld-free-weekend-steam-december-2026/",
+      "fuente": "Polygon",
+      "titulo_original": "Brilliant 'Pokémon With Guns' Game Is Completely Free to Play for a Limited Time",
+      "titular": "Palworld gratis del 10 al 14 de diciembre",
+      "facebook_id": "122105705055573128",
+      "fecha": "2026-12-12 02:39 UTC",
+      "instagram_id": "17942073318409741"
     }
   ],
   "comentarios_vistos": [
@@ -6752,6 +6769,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797039706
+    },
+    "2026-12-12 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797043214
     }
   },
   "memes": [
