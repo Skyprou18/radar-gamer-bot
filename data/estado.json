@@ -5023,7 +5023,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": null,
@@ -5063,7 +5063,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": null,
@@ -5086,7 +5086,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": null,
@@ -5109,7 +5109,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": null,
@@ -5132,7 +5132,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": null,
@@ -5172,7 +5172,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": "resident evil",
@@ -5212,7 +5212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": null,
@@ -5252,7 +5252,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": null,
@@ -5292,7 +5292,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": "cyberpunk",
@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797035860
+      "medido_ts": 1797050250
     },
     {
       "tema": null,
@@ -6090,7 +6090,31 @@
       "titulo_original": "Medal of Honor: Frontline",
       "titular": "¿TE ACUERDAS DE MEDAL OF HONOR: FRONTLINE?",
       "facebook_id": "1469416036253963_122105730987573128",
-      "fecha": "2026-12-12 03:37 UTC"
+      "fecha": "2026-12-12 03:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797050250
+    },
+    {
+      "tema": "the witcher",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "pregunta",
+      "ts": 1797050536,
+      "hora_utc": 4,
+      "id": "845f1816-4262-4cde-abb6-0f5cdc242dbf",
+      "url": "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
+      "fuente": "IGN",
+      "titulo_original": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
+      "titular": "Lady Gaga ficha por The Witcher 4 como la gobernadora Aurelia",
+      "facebook_id": "122105767713573128",
+      "fecha": "2026-12-12 04:42 UTC",
+      "instagram_id": "18114965708282946"
     }
   ],
   "comentarios_vistos": [
@@ -6131,7 +6155,8 @@
     "122099041935573128_1627256328721195",
     "122099018835573128_1879053583521452",
     "122099012211573128_1827204655198332",
-    "122098989885573128_1699707261496638"
+    "122098989885573128_1699707261496638",
+    "18199183219397148"
   ],
   "franjas": {
     "2026-12-02 20:37|reel": {
@@ -6792,6 +6817,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797046657
+    },
+    "2026-12-12 04:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797050570
     }
   },
   "memes": [
@@ -7363,13 +7393,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1796955107,
-      "h": [
-        "9055767755505200",
-        "25275504301924384"
-      ]
-    },
-    {
       "ts": 1796969176,
       "h": [
         "2025560161279294464",
@@ -7406,6 +7429,17 @@
       "ts": 1797036151,
       "h": [
         "65283472414895622"
+      ]
+    },
+    {
+      "ts": 1797050536,
+      "h": [
+        "3101576079823862984",
+        "1733691584014673508",
+        "13878001338274298936",
+        "4846120000605272576",
+        "13265370536067210521",
+        "17309611659561015324"
       ]
     }
   ],
