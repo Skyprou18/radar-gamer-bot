@@ -4960,7 +4960,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -5000,7 +5000,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -5023,7 +5023,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -5063,7 +5063,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -5086,7 +5086,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -5109,7 +5109,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -5132,7 +5132,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -5172,7 +5172,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": "resident evil",
@@ -5212,7 +5212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -5252,7 +5252,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -5292,7 +5292,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": "cyberpunk",
@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797021448
+      "medido_ts": 1797035860
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797025059
+      "medido_ts": 1797035860
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797021448
+      "medido_ts": 1797035860
     },
     {
       "tema": null,
@@ -6027,6 +6027,23 @@
       },
       "puntos": 0,
       "medido_ts": 1797028662
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797036151,
+      "hora_utc": 0,
+      "id": "steam:2288340:2026-12-12",
+      "url": "https://store.steampowered.com/app/2288340/",
+      "fuente": "Steam",
+      "titulo_original": "ACE COMBAT 8: WINGS OF THEVE",
+      "titular": "ACE COMBAT 8: WINGS OF THEVE con -30 % en Steam",
+      "facebook_id": "122105631885573128",
+      "fecha": "2026-12-12 00:42 UTC",
+      "instagram_id": "17876600739643425"
     }
   ],
   "comentarios_vistos": [
@@ -6708,6 +6725,11 @@
       "ok": false,
       "ts": 1797028766,
       "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-12 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797036181
     }
   },
   "memes": [
@@ -7252,17 +7274,14 @@
       "tipo": "steam",
       "id": "1888160",
       "ts": 1796969500
+    },
+    {
+      "tipo": "steam",
+      "id": "2288340",
+      "ts": 1797036181
     }
   ],
   "huellas_imagenes": [
-    {
-      "ts": 1796942516,
-      "h": [
-        "4394628987768602880",
-        "8138284901179965504",
-        "8138269478764298816"
-      ]
-    },
     {
       "ts": 1796955107,
       "h": [
@@ -7301,6 +7320,12 @@
         "7079738089382902783",
         "605278995087360",
         "176211268343381766"
+      ]
+    },
+    {
+      "ts": 1797036151,
+      "h": [
+        "65283472414895622"
       ]
     }
   ],
