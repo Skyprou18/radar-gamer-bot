@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797093446
+      "medido_ts": 1797104254
     },
     {
       "tema": "fortnite",
@@ -6235,6 +6235,22 @@
       "facebook_id": "122106429423573128",
       "fecha": "2026-12-12 18:41 UTC",
       "instagram_id": "18081745832727717"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797104309,
+      "hora_utc": 19,
+      "id": "https://www.dexerto.com/gta/miami-mayor-pardons-two-christmas-pigs-named-after-gta-6s-jason-and-lucia-3436190/",
+      "url": "https://www.dexerto.com/gta/miami-mayor-pardons-two-christmas-pigs-named-after-gta-6s-jason-and-lucia-3436190/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Miami mayor pardons two Christmas pigs named after GTA 6’s Jason and Lucia",
+      "titular": "Miami perdona a los cerdos Jason y Lucia",
+      "facebook_id": "1469416036253963_122106466155573128",
+      "fecha": "2026-12-12 19:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -6967,6 +6983,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797100923
+    },
+    "2026-12-12 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797104346
     }
   },
   "memes": [
