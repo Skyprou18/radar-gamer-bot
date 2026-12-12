@@ -5132,7 +5132,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": null,
@@ -5172,7 +5172,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": "resident evil",
@@ -5212,7 +5212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": null,
@@ -5252,7 +5252,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": null,
@@ -5292,7 +5292,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": "cyberpunk",
@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797084818
+      "medido_ts": 1797097054
     },
     {
       "tema": "the witcher",
@@ -6195,6 +6195,22 @@
       "facebook_id": "122106352773573128",
       "fecha": "2026-12-12 16:39 UTC",
       "instagram_id": "17918931354503796"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797097102,
+      "hora_utc": 17,
+      "id": "https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/",
+      "url": "https://www.polygon.com/pokemon-tcg-anaheim-car-chase-burglary-aerial-video-upc-30th/",
+      "fuente": "Polygon",
+      "titulo_original": "High Stakes 'Pokémon' Card Burglary Sounds Straight Out Of 'GTA 6'",
+      "titular": "$10.000 en cartas Pokémon robadas en Anaheim",
+      "facebook_id": "1469416036253963_122106389745573128",
+      "fecha": "2026-12-12 17:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -6917,6 +6933,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797093617
+    },
+    "2026-12-12 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797097138
     }
   },
   "memes": [
