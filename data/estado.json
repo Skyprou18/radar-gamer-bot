@@ -6170,7 +6170,31 @@
       "titulo_original": "Reservas abiertas para el pack de periféricos de Rubius: Un combo de teclado y ratón con un diseño translúcido",
       "titular": "Rubius abre reservas para teclado y ratón translúcido",
       "facebook_id": "1469416036253963_122106307839573128",
-      "fecha": "2026-12-12 15:38 UTC"
+      "fecha": "2026-12-12 15:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797093446
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797093583,
+      "hora_utc": 16,
+      "id": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+      "url": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+      "fuente": "Polygon",
+      "titulo_original": "Fortnite Officially Reveals Big Plans for the Future",
+      "titular": "Fortnite anuncia renovación visual y UI para su 10.º aniversario",
+      "facebook_id": "122106352773573128",
+      "fecha": "2026-12-12 16:39 UTC",
+      "instagram_id": "17918931354503796"
     }
   ],
   "comentarios_vistos": [
@@ -6888,6 +6912,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797089927
+    },
+    "2026-12-12 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797093617
     }
   },
   "memes": [
