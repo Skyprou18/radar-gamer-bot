@@ -6275,6 +6275,23 @@
       "facebook_id": "122106505479573128",
       "fecha": "2026-12-12 20:44 UTC",
       "instagram_id": "17923112292544301"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797110757,
+      "hora_utc": 21,
+      "id": "yt:c-cwALLuNqs",
+      "url": "https://www.youtube.com/watch?v=c-cwALLuNqs",
+      "fuente": "Fortnite",
+      "titulo_original": "Fortnite x Sony Pictures Animation | Winterfest 2026 Cinematic Trailer",
+      "titular": "Fortnite lanza el tráiler cinematográfico de Winterfest 2026",
+      "facebook_id": "122106532335573128",
+      "fecha": "2026-12-12 21:25 UTC",
+      "instagram_id": "18124475819281498"
     }
   ],
   "comentarios_vistos": [
@@ -7970,6 +7987,10 @@
     {
       "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
       "ts": 1797084913
+    },
+    {
+      "id": "13z2CCgDQrD-swMQH7X-T-ten9v-V_bf1",
+      "ts": 1797110757
     }
   ],
   "conversacion": [
