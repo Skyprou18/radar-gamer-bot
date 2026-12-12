@@ -5212,7 +5212,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797097054
+      "medido_ts": 1797107862
     },
     {
       "tema": null,
@@ -5252,7 +5252,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797097054
+      "medido_ts": 1797107862
     },
     {
       "tema": null,
@@ -5292,7 +5292,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797097054
+      "medido_ts": 1797107862
     },
     {
       "tema": "cyberpunk",
@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797097054
+      "medido_ts": 1797107862
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797097054
+      "medido_ts": 1797107862
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797097054
+      "medido_ts": 1797107862
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797097054
+      "medido_ts": 1797107862
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797097054
+      "medido_ts": 1797107862
     },
     {
       "tema": "the witcher",
@@ -6250,7 +6250,31 @@
       "titulo_original": "Miami mayor pardons two Christmas pigs named after GTA 6’s Jason and Lucia",
       "titular": "Miami perdona a los cerdos Jason y Lucia",
       "facebook_id": "1469416036253963_122106466155573128",
-      "fecha": "2026-12-12 19:38 UTC"
+      "fecha": "2026-12-12 19:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797107862
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797108247,
+      "hora_utc": 20,
+      "id": "twitch:AffluentSpotlessCrabsKevinTurtle-3KpdGQsvR3BdPolI",
+      "url": "https://www.twitch.tv/redbull/clip/AffluentSpotlessCrabsKevinTurtle-3KpdGQsvR3BdPolI",
+      "fuente": "Twitch (RedBull)",
+      "titulo_original": "CORT WHAT????",
+      "titular": "RedBull: ¡CORT WHAT?????",
+      "facebook_id": "122106505479573128",
+      "fecha": "2026-12-12 20:44 UTC",
+      "instagram_id": "17923112292544301"
     }
   ],
   "comentarios_vistos": [
@@ -6988,6 +7012,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797104346
+    },
+    "2026-12-12 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797108282
     }
   },
   "memes": [
@@ -7564,6 +7593,11 @@
       "tipo": "steam",
       "id": "2288340",
       "ts": 1797036181
+    },
+    {
+      "tipo": "twitch",
+      "id": "AffluentSpotlessCrabsKevinTurtle-3KpdGQsvR3BdPolI",
+      "ts": 1797108282
     }
   ],
   "huellas_imagenes": [
