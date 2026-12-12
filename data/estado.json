@@ -6078,6 +6078,19 @@
       "facebook_id": "122105705055573128",
       "fecha": "2026-12-12 02:39 UTC",
       "instagram_id": "17942073318409741"
+    },
+    {
+      "formato": "conversacion:nostalgia",
+      "tema": "nostalgia",
+      "ts": 1797046657,
+      "hora_utc": 3,
+      "id": "conversacion:nostalgia:Medal of Honor: Frontline",
+      "url": "https://es.wikipedia.org/wiki/Medal_of_Honor%3A_Frontline",
+      "fuente": "Wikipedia",
+      "titulo_original": "Medal of Honor: Frontline",
+      "titular": "¿TE ACUERDAS DE MEDAL OF HONOR: FRONTLINE?",
+      "facebook_id": "1469416036253963_122105730987573128",
+      "fecha": "2026-12-12 03:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -6774,6 +6787,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797043214
+    },
+    "2026-12-12 03:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797046657
     }
   },
   "memes": [
@@ -7801,6 +7819,11 @@
       "formato": "ofertas",
       "id": "2288340",
       "ts": 1797017902
+    },
+    {
+      "formato": "nostalgia",
+      "id": "Medal of Honor: Frontline",
+      "ts": 1797046657
     }
   ]
 }
