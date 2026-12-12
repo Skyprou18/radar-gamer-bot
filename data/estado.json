@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797028662
+      "medido_ts": 1797039466
     },
     {
       "tema": null,
@@ -6044,6 +6044,23 @@
       "facebook_id": "122105631885573128",
       "fecha": "2026-12-12 00:42 UTC",
       "instagram_id": "17876600739643425"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": "dato",
+      "ts": 1797039632,
+      "hora_utc": 1,
+      "id": "https://tierragamer.com/?p=767275",
+      "url": "https://tierragamer.com/noticias/videojuegos/concierto-de-clair-obscur-expedition-33/",
+      "fuente": "TierraGamer",
+      "titulo_original": "Concierto de Clair Obscur: Expedition 33 promete ser el concierto de videojuegos más grande de todos",
+      "titular": "Clair Obscur: concierto de 80 000 fans en el Stade de France",
+      "facebook_id": "122105669457573128",
+      "fecha": "2026-12-12 01:40 UTC",
+      "instagram_id": "18102090308671836"
     }
   ],
   "comentarios_vistos": [
@@ -6730,6 +6747,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797036181
+    },
+    "2026-12-12 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797039706
     }
   },
   "memes": [
