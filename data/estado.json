@@ -6364,7 +6364,31 @@
       "titulo_original": "Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through",
       "titular": "Kai Cenat pierde 15 Marvel films en maratón tras quedarse dormido",
       "facebook_id": "1469416036253963_122106699927573128",
-      "fecha": "2026-12-13 01:38 UTC"
+      "fecha": "2026-12-13 01:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797129452
+    },
+    {
+      "tema": "halo",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797129597,
+      "hora_utc": 2,
+      "id": "https://news.xbox.com/en-us/?p=229416",
+      "url": "https://news.xbox.com/en-us/2026/12/12/firefight-returns-in-a-free-update-to-halo-campaign-evolved-official-xbox-podcast/",
+      "fuente": "Xbox Wire",
+      "titulo_original": "Firefight Returns in a Free Update to Halo: Campaign Evolved | Official XBOX Podcast",
+      "titular": "Halo trae de nuevo Firefight en actualización gratuita",
+      "facebook_id": "122106737925573128",
+      "fecha": "2026-12-13 02:39 UTC",
+      "instagram_id": "17922985977549803"
     }
   ],
   "comentarios_vistos": [
@@ -7127,6 +7151,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797125962
+    },
+    "2026-12-13 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797129629
     }
   },
   "memes": [
