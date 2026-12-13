@@ -6389,6 +6389,19 @@
       "facebook_id": "122106737925573128",
       "fecha": "2026-12-13 02:39 UTC",
       "instagram_id": "17922985977549803"
+    },
+    {
+      "formato": "conversacion:debate",
+      "tema": "debate",
+      "ts": 1797133056,
+      "hora_utc": 3,
+      "id": "conversacion:debate:https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+      "url": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+      "fuente": "Polygon",
+      "titulo_original": "Fortnite Officially Reveals Big Plans for the Future",
+      "titular": "¿Es buena la nueva renovación visual y UI de Fortnite para su 10.º aniversario?",
+      "facebook_id": "1469416036253963_122106774357573128",
+      "fecha": "2026-12-13 03:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7156,6 +7169,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797129629
+    },
+    "2026-12-13 03:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797133056
     }
   },
   "memes": [
@@ -8228,6 +8246,11 @@
       "formato": "nostalgia",
       "id": "Medal of Honor: Frontline",
       "ts": 1797046657
+    },
+    {
+      "formato": "debate",
+      "id": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
+      "ts": 1797133056
     }
   ]
 }
