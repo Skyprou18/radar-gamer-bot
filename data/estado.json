@@ -6465,7 +6465,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797179851
+      "medido_ts": 1797190662
     },
     {
       "tema": "fortnite",
@@ -6522,6 +6522,22 @@
       "titular": "Sliggytv sorprende con un \"HOLY\" inesperado",
       "facebook_id": "122107469841573128",
       "fecha": "2026-12-13 18:43 UTC"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 7,
+      "gancho_tipo": null,
+      "ts": 1797190899,
+      "hora_utc": 19,
+      "id": "https://www.videogameschronicle.com/?p=254837",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
+      "fuente": "VGC",
+      "titulo_original": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
+      "titular": "GTA 6: el misterio del Gliding Man tiene 4 torres y un final quemado",
+      "facebook_id": "1469416036253963_122107521705573128",
+      "fecha": "2026-12-13 19:41 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7324,6 +7340,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797187466
+    },
+    "2026-12-13 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797190939
     }
   },
   "memes": [
