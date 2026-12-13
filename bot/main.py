@@ -469,6 +469,16 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
             print("[aviso] Vigía: no se encontró el vídeo oficial. No se publica nada.")
             return 0
         print(f"[info] Vigía — ÚLTIMA HORA desde el canal oficial ({n.fuente}): {n.titulo}")
+        # Premios, torneos, votaciones: el vídeo solo trae el título, NO el resultado. Se busca en Google
+        # Noticias; si no aparece, el redactor sabe que no lo tiene y no puede prometerlo ni preguntarlo.
+        if re.search(r"\b(best|winners?|awards?|results?|ganador|ganadores|premios?|gana)\b", n.titulo, re.I):
+            extra = sources.buscar_tema(n.titulo, max_horas=24)[:3]
+            if extra:
+                n.resumen += "\n\nRESULTADO (de medios):\n" + "\n".join(f"- {e.titulo}: {e.resumen[:300]}" for e in extra)
+                print(f"[info] Vigía: resultado buscado en medios ({len(extra)} noticias).")
+            else:
+                config["_sin_resultado"] = True
+                print("[info] Vigía: no se encontró el resultado; el post no lo prometerá.")
         candidatas = [n]
         tema = ""
         config["_tema_manual"] = n.titulo
@@ -634,8 +644,11 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
     noticia = post["noticia"]
     if config.get("_ultima_hora"):  # vigía de tráilers: se nota que llegamos los primeros
         post["etiqueta"] = "ÚLTIMA HORA"
-        if "ÚLTIMA HORA" not in post["mensaje"][:40].upper():
-            post["mensaje"] = "🚨 ÚLTIMA HORA\n\n" + post["mensaje"]
+        # La imagen ya dice ÚLTIMA HORA: la 1ª línea (lo único antes del "más") lleva el gancho con dato.
+        # Antes: "🚨 ÚLTIMA HORA… más" y nada más a la vista.
+        primera, sep, resto = post["mensaje"].partition("\n\n")
+        gancho = primera.split(" ", 1)[1] if " " in primera else primera
+        post["mensaje"] = f"🚨 {gancho}{sep}{resto}"
     print("\n" + "=" * 60 + f"\n{post['mensaje']}\n🔗 {noticia.url}\n" + "=" * 60 + "\n")
 
     # Regla de la página: nunca posts con aspecto de enlace (tarjeta con vista previa).

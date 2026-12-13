@@ -330,8 +330,8 @@ las cifras EN NÚMERO como se escriben en un post: "-75 %", "14.99 dólares" (nu
 Los precios son en dólares estadounidenses.
 "pregunta": corta, que obligue a elegir. "hashtags": 2-3. "emoji": uno.
 "guion": voz del reel, 32-40 palabras, frases de máx. 8 palabras: frase 1 de máx. 8 palabras que se
-entienda sola sin sonido y nombre el juego, terminada en punto; frase 2 = "Y espera al último dato." (o
-parecido) si hay un dato fuerte que dejar para el final; luego los datos, el más fuerte en la penúltima;
+entienda sola sin sonido y nombre el juego, terminada en punto; frase 2 opcional = promesa concreta
+("Y el precio es lo mejor.") solo si hay un dato fuerte para el final, nunca "Y espera al último dato"; luego los datos, el más fuerte en la penúltima;
 última frase = la pregunta, muy corta, que conecte con la primera (el reel se repite). Números en letra, sin emojis.
 Responde SOLO JSON.""", json.dumps(datos, ensure_ascii=False), "Respaldo (Steam)")
         if not d or not d.get("titular") or len(str(d.get("guion", "")).split()) < 25:

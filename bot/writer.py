@@ -94,6 +94,10 @@ def _system(config: dict) -> str:
                   "concreto y conocido que tenga tráiler, gameplay o muchas imágenes (lanzamientos, tráileres, "
                   "nuevas temporadas, actualizaciones con vídeo). Evita listas de varios juegos, ofertas o "
                   "servicios. Pon ese juego en \"destacar\" con su nombre exacto.")
+    if config.get("_sin_resultado"):
+        texto += ("\n\nOJO: la fuente es solo el título de un vídeo de premios o resultados y NO sabes quién "
+                  "ganó. No digas 'los ganadores', no prometas el resultado y no preguntes por él. Cuenta "
+                  "solo lo que sabes (qué categoría, qué evento, quiénes estaban nominados si se ve).")
     if config.get("_forzar"):
         texto += ("\n\nEn esta ejecución NO puedes saltar: elige obligatoriamente la mejor noticia de "
                   "videojuegos de la lista (decision=\"publicar\").")
@@ -173,8 +177,11 @@ Cómo escribir cada parte (el programa las une con saltos de línea, tú NO pong
   "Nintendo filtra sin querer su próximo Zelda", "Valve cancela el Steam Next Fest por la avalancha de juegos con IA".
 
 "gancho": la PRIMERA línea del texto del post (el titular ya se ve en la imagen, no lo repitas).
-1 frase de máx. 120 caracteres que añada algo nuevo: el dato más llamativo, una frase breve citada
-como tal o un comentario con chispa. Nunca repitas el titular.
+Es lo ÚNICO que se lee antes del "Ver más": 1 frase de máx. 120 caracteres con un DATO CONCRETO que el
+titular no dice (un nombre, una cifra, una fecha, un ganador, un precio, una plataforma).
+Prueba: si alguien lee SOLO esta línea, ¿se lleva algo que no sabía? Si no, reescríbela.
+PROHIBIDO en el gancho: frases sin dato como "no te puedes perder", "llega con un video oficial",
+"momentos épicos", "lo que todos esperaban", "atención", "esto te va a sorprender".
 
 "destacar": el nombre del juego, consola o compañía protagonista (1-3 palabras), copiado EXACTAMENTE
 como aparece en el titular (ej. "GTA 6", "Nintendo", "Hollow Knight"). Se pinta en verde en la imagen.
@@ -212,6 +219,8 @@ PRECISIÓN (en titular, cuerpo y guion; una página seria pierde seguidores con 
 
 "pregunta": una pregunta corta que OBLIGUE A ELEGIR, porque es más fácil contestar
 (ej. "¿Lo comprarás de salida: sí o no?", "¿Qué prefieres: A o B?").
+Solo puede preguntar por cosas que el post NOMBRA: nunca "¿cuál fue tu favorito de los ganadores?"
+si el post no dice quiénes ganaron.
 
 "guion": lo que dirá en voz alta el narrador del Reel (12-15 segundos hablando, 32-40 palabras).
 Un Reel corto que se ve ENTERO (y se repite) llega a mucha más gente que uno largo que se abandona.
@@ -222,12 +231,14 @@ Frases de 8 palabras como mucho, ritmo rápido. Estructura:
   Esa frase sale ESCRITA EN GRANDE en el primer segundo y casi todos ven el vídeo sin sonido: tiene que
   entenderse sola, nombrar el juego o al protagonista y terminar en punto (ej. "GTA seis vuelve a
   retrasarse.", "Fortnite multiplica por diez el token.").
-- Frase 2 = BUCLE ABIERTO: promete el dato que llega al final para que se quede (ej. "Y espera al
-  último dato.", "Pero lo mejor viene al final."). Solo si de verdad hay un dato mejor después: nunca
-  prometas algo que el vídeo no cuenta.
+- Frase 2 (OPCIONAL) = BUCLE ABIERTO, solo si en la fuente hay un dato fuerte y concreto (un nombre,
+  una cifra, una fecha, un ganador) que vas a decir al final. La promesa dice QUÉ tipo de dato es
+  (ej. "Y el precio es lo mejor.", "Y el ganador no es quien crees."). PROHIBIDAS las fórmulas vacías
+  "Y espera al último dato", "Lo mejor viene al final": el programa las borra. Si no hay ese dato,
+  sáltate esta frase y ve directo a los datos.
 - Después, 2-3 frases cortas (máx. 8 palabras cada una) contadas como a un amigo, con datos concretos
-  de la fuente (nombres, fechas, cifras). El detalle más sorprendente, en la penúltima frase (el que
-  prometiste en la frase 2).
+  de la fuente (nombres, fechas, cifras). El detalle más sorprendente, en la penúltima frase (si
+  hiciste una promesa en la frase 2, ese dato EXACTO va ahí).
 - Última frase: la pregunta a la comunidad, muy corta, que enlace con la primera frase (el vídeo se
   repite solo y así la última frase lleva de nuevo a la primera sin que se note el corte).
 - Nada de relleno ("como sabéis", "os cuento", "sin más dilación"): cada frase aporta un dato.
@@ -271,7 +282,7 @@ Cómo escribir cada parte (el programa las une; tú NO pongas la fuente ni el en
   Si es un rumor, dilo ("según medios", "sin confirmar").
 "pregunta": una pregunta corta a la comunidad, fácil de contestar.
 "guion": texto que dirá la voz del Reel (12-15 segundos, 32-40 palabras, frases de máx. 8 palabras;
-  frase 2 = bucle abierto que promete el dato final, solo si existe): frase 1 = gancho de máx. 8
+  frase 2 opcional = promesa concreta del dato final, solo si existe; nunca "espera al último dato"): frase 1 = gancho de máx. 8
   palabras que se entienda sola (sale escrita en grande, sin sonido) y termine en punto; luego 2-4 frases cortas con datos concretos, guardando lo más sorprendente para el final;
   última frase = la pregunta. Solo texto hablado: sin emojis, hashtags ni enlaces; números en letra.
 "categoria": "gaming" (se usa solo como etiqueta interna).
@@ -444,18 +455,21 @@ y que tenga ganas de comentar y compartir.
    tiene que leerse de un vistazo): el dato más fuerte delante. Ej.: "Fortnite multiplica x10 la
    probabilidad del token este finde". Fiel a la noticia, sin exagerar.
 3. "gancho" (1 frase, máx. 120 car.): la primera línea del post; distinta del titular, con el dato o
-   la consecuencia que más impacta. Es lo que se ve antes del "Ver más".
+   la consecuencia que más impacta. Es lo ÚNICO que se ve antes del "Ver más": tiene que llevar un dato
+   concreto (nombre, cifra, fecha, ganador). Nada de "no te puedes perder" ni "momentos épicos".
+   Si la noticia es un resultado (premio, torneo, votación), el gancho DICE el resultado.
 4. "cuerpo": 2 párrafos cortos (máx. 2-3 frases cada uno, en total máx. 600 caracteres) separados por
    una línea en blanco, que cuenten la noticia COMPLETA: qué pasa, quién, cuándo, por qué importa.
    Con tus palabras, frases cortas, nada de relleno.
 5. "claves": de 0 a 4 datos prácticos en lista (cada uno máx. 90 caracteres, sin emoji ni guion al
    principio): fechas, horarios, precio, plataformas, cómo conseguirlo, requisitos. Solo datos que estén
    en el artículo y que NO repitas tal cual en el cuerpo. Lista vacía [] si no hay datos prácticos.
-6. "pregunta": corta y que obligue a elegir (ej. "¿Lo vas a intentar este finde: sí o no?").
+6. "pregunta": corta y que obligue a elegir (ej. "¿Lo vas a intentar este finde: sí o no?"). Solo
+   sobre cosas que el post nombra.
 7. "guion" (voz del Reel, 32-40 palabras, frases de máx. 8 palabras): frase 1 = gancho de máx. 8
    palabras con el dato más fuerte, que se entienda sola porque sale escrita en grande y sin sonido
-   (nombra el juego; termina en punto); frase 2 = bucle abierto que promete el dato final ("Y espera al
-   último dato.") solo si existe; luego 2-3 frases cortas con los datos; el más sorprendente en la
+   (nombra el juego; termina en punto); frase 2 opcional = promesa concreta del dato final ("Y el precio
+   es lo mejor."), solo si ese dato está en el artículo; nunca "Y espera al último dato"; luego 2-3 frases cortas con los datos; el más sorprendente en la
    penúltima; última frase = la pregunta, muy corta, que conecte con la primera (el reel se repite). Números escritos como se
    dicen ("diez veces", "GTA seis"). Sin emojis, hashtags ni enlaces.
 8. "destacar": el nombre del juego/persona protagonista copiado EXACTAMENTE como sale en tu titular.
@@ -553,7 +567,7 @@ def _multiplicador_como_porcentaje(fuente: str, post: str) -> list[str]:
     return malos
 
 
-_EJEMPLO_GUION = ("Fortnite multiplica por diez el token. Y espera al último dato, porque cambia todo. "
+_EJEMPLO_GUION = ("Fortnite multiplica por diez el token. Y la duración es lo más loco. "
                   "Epic sube la probabilidad este sábado. Antes era uno entre ciento treinta y siete mil. "
                   "Ahora es uno entre trece mil setecientos. Dura solo dos horas por la tarde. "
                   "Y el token da veintiocho días de tienda gratis. ¿Lo vas a intentar este sábado?")
@@ -573,7 +587,10 @@ def guion_reel(config: dict, titular: str, hechos: str, borrador: str = "", esti
 Reglas OBLIGATORIAS:
 - ENTRE {lo} Y {hi} PALABRAS en total (cuenta las palabras). Frases de máximo {8 if estilo != "A" else 10} palabras.
 - Frase 1: gancho que se entienda solo y nombre el juego, terminado en punto.
-- Frase 2: promete un dato para el final ("Y espera al último dato."), y ese dato DEBE llegar.
+- Frase 2 (opcional): solo si los HECHOS traen un dato fuerte y concreto para el final, promételo
+  diciendo QUÉ es ("Y el precio es lo mejor.", "Y el ganador no es quien crees."). Ese dato DEBE llegar
+  en la penúltima frase. PROHIBIDO "Y espera al último dato" o "lo mejor viene al final": se borran.
+  Si no hay dato así, no prometas nada.
 - Luego 3-4 frases con datos concretos de los HECHOS (nunca inventes nada). El más fuerte, en la penúltima.
 - Última frase: pregunta muy corta a la comunidad que enlace con la primera frase.
 - Números escritos con letras ("diez", "GTA seis"). Ortografía perfecta, con todas las tildes.
@@ -591,10 +608,27 @@ Responde SOLO con el guion, sin nada más."""
         n = len(texto.split())
         if mejor is None or abs(n - centro) < abs(len(mejor.split()) - centro):
             mejor = texto
+        texto = sin_promesa_vacia(texto)
+        n = len(texto.split())
         if lo <= n <= tope:
             return texto
         usuario += f"\n\nTu guion tenía {n} palabras. Tiene que tener ENTRE {lo} Y {hi}. Escríbelo otra vez."
     return mejor if mejor and len(mejor.split()) >= min(30, lo - 4) else None
+
+
+# Promesas vacías: el bot las metía en casi todos los reels y muchas veces no llegaba ningún dato
+_PROMESA_VACIA = re.compile(
+    r"[^.!?¿¡]*\b(espera (al|el|hasta el) (último|final)|(último|ultimo) dato|lo mejor (viene|llega|está) al final|"
+    r"quédate hasta el final|no te vayas)\b[^.!?]*[.!?]\s*", re.I)
+
+
+def sin_promesa_vacia(guion: str) -> str:
+    """Quita del guion las frases tipo "Y espera al último dato." (watchbait: Meta reduce el alcance de
+    los vídeos que retienen información o prometen algo que no dan)."""
+    limpio = " ".join(_PROMESA_VACIA.sub(" ", guion or "").split())
+    if limpio != " ".join((guion or "").split()):
+        print("[info] Guion: se quita una promesa vacía ('espera al último dato').")
+    return limpio
 
 
 TIPOS_APERTURA = ("pregunta", "dato", "visual")
@@ -844,7 +878,7 @@ def _construir(config: dict, datos: dict, noticia: Noticia) -> dict | None:
         "destacar": [_limpiar_linea(datos.get("destacar") or "")] if (datos.get("destacar") or "").strip() else [],
         "mensaje": cifras_mx("\n\n".join(partes)),
         "categoria": "geek" if str(datos.get("categoria", "")).lower() == "geek" else "gaming",
-        "guion": " ".join(str(datos.get("guion") or "").replace("*", "").split()),
+        "guion": sin_promesa_vacia(str(datos.get("guion") or "").replace("*", "")),
         "_datos": datos,
     }
 

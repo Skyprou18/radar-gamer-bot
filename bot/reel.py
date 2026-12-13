@@ -775,7 +775,9 @@ def crear(post: dict, foto: Image.Image | None, destino: Path, musica: Path | No
     if estilo == "A":
         opciones["velocidad"], opciones["segundos_plano"], seg_trailer = "+15%", 1.9, 3.2
     post["estilo_reel"] = estilo
-    guion = (post.get("guion") or "").strip()
+    from .writer import sin_promesa_vacia
+    guion = sin_promesa_vacia((post.get("guion") or "").strip())
+    post["guion"] = guion
     if len(guion.split()) < 25:
         print("[info] La IA no dio guion suficiente para el Reel con voz.")
         return None
