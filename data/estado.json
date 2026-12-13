@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": "the witcher",
@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": "fortnite",
@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": "resident evil",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": null,
@@ -6314,7 +6314,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": null,
@@ -6371,7 +6371,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": "halo",
@@ -6408,7 +6408,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797183453
+      "medido_ts": 1797194258
     },
     {
       "tema": null,
@@ -6537,7 +6537,31 @@
       "titulo_original": "GTA 6 Gliding Man mystery: All fire tower locations, clues and shed code explained",
       "titular": "GTA 6: el misterio del Gliding Man tiene 4 torres y un final quemado",
       "facebook_id": "1469416036253963_122107521705573128",
-      "fecha": "2026-12-13 19:41 UTC"
+      "fecha": "2026-12-13 19:41 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797194258
+    },
+    {
+      "tema": "the witcher",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797194383,
+      "hora_utc": 20,
+      "id": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+      "url": "https://www.eurogamer.net/witcher-4-1-million-wishlists-lady-gaga",
+      "fuente": "Eurogamer",
+      "titulo_original": "The Witcher 4 racks up 1 million wishlists in less than a day after Lady Gaga reveal",
+      "titular": "The Witcher 4 alcanza 1 millón de wishlists en menos de 24 horas",
+      "facebook_id": "122107574271573128",
+      "fecha": "2026-12-13 20:39 UTC",
+      "instagram_id": "18039721508889884"
     }
   ],
   "comentarios_vistos": [
@@ -7345,6 +7369,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797190939
+    },
+    "2026-12-13 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797194414
     }
   },
   "memes": [
