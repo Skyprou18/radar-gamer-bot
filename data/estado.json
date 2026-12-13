@@ -6562,6 +6562,23 @@
       "facebook_id": "122107574271573128",
       "fecha": "2026-12-13 20:39 UTC",
       "instagram_id": "18039721508889884"
+    },
+    {
+      "tema": null,
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1797198024,
+      "hora_utc": 21,
+      "id": "ZQXX3viJD56ruDVGDXxeJ7",
+      "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+      "fuente": "PC Gamer",
+      "titulo_original": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this information to work out which characters",
+      "titular": "EVE Online expone nombres y fechas de nacimiento de jugadores pre‑2019",
+      "facebook_id": "1469416036253963_122107622823573128",
+      "fecha": "2026-12-13 21:40 UTC",
+      "instagram_id": "18132540569490534"
     }
   ],
   "comentarios_vistos": [
@@ -7374,6 +7391,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797194414
+    },
+    "2026-12-13 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797198087
     }
   },
   "memes": [
