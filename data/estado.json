@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797115050
+      "medido_ts": 1797125853
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797115050
+      "medido_ts": 1797125853
     },
     {
       "tema": "resident evil",
@@ -6314,7 +6314,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797115050
+      "medido_ts": 1797125853
     },
     {
       "tema": null,
@@ -6349,6 +6349,22 @@
       "facebook_id": "122106661719573128",
       "fecha": "2026-12-13 00:41 UTC",
       "instagram_id": "18026776877955685"
+    },
+    {
+      "tema": "kai cenat",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1797125919,
+      "hora_utc": 1,
+      "id": "https://kotaku.com/?p=2001008171",
+      "url": "https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171",
+      "fuente": "Kotaku",
+      "titulo_original": "Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through",
+      "titular": "Kai Cenat pierde 15 Marvel films en maratón tras quedarse dormido",
+      "facebook_id": "1469416036253963_122106699927573128",
+      "fecha": "2026-12-13 01:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7106,6 +7122,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797122542
+    },
+    "2026-12-13 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797125962
     }
   },
   "memes": [
