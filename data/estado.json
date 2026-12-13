@@ -6443,6 +6443,22 @@
       "facebook_id": "122107257123573128",
       "fecha": "2026-12-13 14:42 UTC",
       "instagram_id": "18042792047887043"
+    },
+    {
+      "tema": "ninja",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797176296,
+      "hora_utc": 15,
+      "id": "https://www.dexerto.com/gaming/ninja-calls-epic-games-use-of-ai-in-fortnite-disgusting-following-mass-layoffs-3436292/",
+      "url": "https://www.dexerto.com/gaming/ninja-calls-epic-games-use-of-ai-in-fortnite-disgusting-following-mass-layoffs-3436292/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Ninja calls Epic Games’ use of AI in Fortnite “disgusting” following mass layoffs",
+      "titular": "Ninja denuncia el uso de IA en Fortnite tras despidos de más de 1 000 empleados",
+      "facebook_id": "1469416036253963_122107306407573128",
+      "fecha": "2026-12-13 15:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7225,6 +7241,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797172996
+    },
+    "2026-12-13 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797176340
     }
   },
   "memes": [
