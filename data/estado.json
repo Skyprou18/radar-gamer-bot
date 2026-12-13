@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": "the witcher",
@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": "fortnite",
@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": "resident evil",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": null,
@@ -6314,7 +6314,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": null,
@@ -6371,7 +6371,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": "halo",
@@ -6408,7 +6408,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797172644
+      "medido_ts": 1797183453
     },
     {
       "tema": null,
@@ -6483,6 +6483,22 @@
       "facebook_id": "122107366305573128",
       "fecha": "2026-12-13 16:39 UTC",
       "instagram_id": "18095622434222774"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797183548,
+      "hora_utc": 17,
+      "id": "https://www.3djuegos.com/juegos/path-of-exile-2/noticias/gran-rival-diablo-4-esta-gratis-ha-hecho-historia-steam-su-lanzamiento-path-of-exile-2-arrasa",
+      "url": "https://www.3djuegos.com/juegos/path-of-exile-2/noticias/gran-rival-diablo-4-esta-gratis-ha-hecho-historia-steam-su-lanzamiento-path-of-exile-2-arrasa",
+      "fuente": "3DJuegos",
+      "titulo_original": "El gran rival de Diablo 4 ya está gratis y ha hecho historia en Steam en su lanzamiento: Path of Exile 2 arrasa",
+      "titular": "Path of Exile 2 alcanza 661.486 jugadores simultáneos en Steam",
+      "facebook_id": "1469416036253963_122107412685573128",
+      "fecha": "2026-12-13 17:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7275,6 +7291,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797179996
+    },
+    "2026-12-13 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797183587
     }
   },
   "memes": [
