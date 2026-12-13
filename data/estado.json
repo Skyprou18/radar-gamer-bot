@@ -6498,7 +6498,30 @@
       "titulo_original": "El gran rival de Diablo 4 ya está gratis y ha hecho historia en Steam en su lanzamiento: Path of Exile 2 arrasa",
       "titular": "Path of Exile 2 alcanza 661.486 jugadores simultáneos en Steam",
       "facebook_id": "1469416036253963_122107412685573128",
-      "fecha": "2026-12-13 17:39 UTC"
+      "fecha": "2026-12-13 17:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797187055
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797187426,
+      "hora_utc": 18,
+      "id": "twitch:PlausibleDarkLatteSoonerLater-rRJG83t9xa99BU-R",
+      "url": "https://www.twitch.tv/sliggytv/clip/PlausibleDarkLatteSoonerLater-rRJG83t9xa99BU-R",
+      "fuente": "Twitch (Sliggytv)",
+      "titulo_original": "HOLY",
+      "titular": "Sliggytv sorprende con un \"HOLY\" inesperado",
+      "facebook_id": "122107469841573128",
+      "fecha": "2026-12-13 18:43 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7296,6 +7319,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797183587
+    },
+    "2026-12-13 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797187466
     }
   },
   "memes": [
@@ -7913,6 +7941,11 @@
       "tipo": "twitch",
       "id": "AffluentSpotlessCrabsKevinTurtle-3KpdGQsvR3BdPolI",
       "ts": 1797108282
+    },
+    {
+      "tipo": "twitch",
+      "id": "PlausibleDarkLatteSoonerLater-rRJG83t9xa99BU-R",
+      "ts": 1797187466
     }
   ],
   "huellas_imagenes": [
