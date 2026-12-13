@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797122252
+      "medido_ts": 1797136649
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797122252
+      "medido_ts": 1797136649
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797122252
+      "medido_ts": 1797136649
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797122252
+      "medido_ts": 1797136649
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797122252
+      "medido_ts": 1797136649
     },
     {
       "tema": "the witcher",
@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797122252
+      "medido_ts": 1797136649
     },
     {
       "tema": "fortnite",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797122252
+      "medido_ts": 1797136649
     },
     {
       "tema": null,
@@ -6401,7 +6401,31 @@
       "titulo_original": "Fortnite Officially Reveals Big Plans for the Future",
       "titular": "¿Es buena la nueva renovación visual y UI de Fortnite para su 10.º aniversario?",
       "facebook_id": "1469416036253963_122106774357573128",
-      "fecha": "2026-12-13 03:37 UTC"
+      "fecha": "2026-12-13 03:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797136649
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797136776,
+      "hora_utc": 4,
+      "id": "https://www.nintendolife.com/#article-210536",
+      "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Spyro: A Realm Beyond Is A Game-Key Card Release For Switch 2, According To Activision",
+      "titular": "Spyro: A Realm Beyond será tarjeta de juego para Switch 2",
+      "facebook_id": "122106815625573128",
+      "fecha": "2026-12-13 04:39 UTC",
+      "instagram_id": "17947564107383182"
     }
   ],
   "comentarios_vistos": [
@@ -7174,6 +7198,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797133056
+    },
+    "2026-12-13 04:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797136807
     }
   },
   "memes": [
