@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797136649
+      "medido_ts": 1797172644
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797136649
+      "medido_ts": 1797172644
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797136649
+      "medido_ts": 1797172644
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797136649
+      "medido_ts": 1797172644
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797136649
+      "medido_ts": 1797172644
     },
     {
       "tema": "the witcher",
@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797125853
+      "medido_ts": 1797172644
     },
     {
       "tema": "fortnite",
@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797136649
+      "medido_ts": 1797172644
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797125853
+      "medido_ts": 1797172644
     },
     {
       "tema": "resident evil",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797136649
+      "medido_ts": 1797172644
     },
     {
       "tema": null,
@@ -6314,7 +6314,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797125853
+      "medido_ts": 1797172644
     },
     {
       "tema": null,
@@ -6371,7 +6371,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797129452
+      "medido_ts": 1797172644
     },
     {
       "tema": "halo",
@@ -6408,7 +6408,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797136649
+      "medido_ts": 1797172644
     },
     {
       "tema": null,
@@ -6426,6 +6426,23 @@
       "facebook_id": "122106815625573128",
       "fecha": "2026-12-13 04:39 UTC",
       "instagram_id": "17947564107383182"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797172965,
+      "hora_utc": 14,
+      "id": "https://www.3djuegos.com/juegos/bioshock-2028/noticias/remake-bioshock-quiere-ser-juego-que-sus-creadores-no-pudieron-hacer-hace-20-anos-para-ello-han-recurrido-al-propio-ken-levine",
+      "url": "https://www.3djuegos.com/juegos/bioshock-2028/noticias/remake-bioshock-quiere-ser-juego-que-sus-creadores-no-pudieron-hacer-hace-20-anos-para-ello-han-recurrido-al-propio-ken-levine",
+      "fuente": "3DJuegos",
+      "titulo_original": "\"Tuvimos que reducir nuestras ambiciones\". El remake de BioShock tiene una misión pendiente desde 2007, y sus creadores han recurrido al propio Ken Levine",
+      "titular": "El remake de BioShock recupera armas y plásmidos a la vez",
+      "facebook_id": "122107257123573128",
+      "fecha": "2026-12-13 14:42 UTC",
+      "instagram_id": "18042792047887043"
     }
   ],
   "comentarios_vistos": [
@@ -7203,6 +7220,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797136807
+    },
+    "2026-12-13 14:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797172996
     }
   },
   "memes": [
@@ -7824,23 +7846,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1797036151,
-      "h": [
-        "65283472414895622"
-      ]
-    },
-    {
-      "ts": 1797050536,
-      "h": [
-        "3101576079823862984",
-        "1733691584014673508",
-        "13878001338274298936",
-        "4846120000605272576",
-        "13265370536067210521",
-        "17309611659561015324"
-      ]
-    },
-    {
       "ts": 1797100894,
       "h": [
         "14970230008940723967",
@@ -7858,6 +7863,14 @@
         "826796669951",
         "14970230008940723967",
         "14539818411553062912"
+      ]
+    },
+    {
+      "ts": 1797172965,
+      "h": [
+        "2260634822479871",
+        "36523335787479023",
+        "148353939066887321"
       ]
     }
   ],
