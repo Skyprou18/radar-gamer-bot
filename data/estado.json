@@ -6505,7 +6505,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797187055
+      "medido_ts": 1797201451
     },
     {
       "tema": null,
@@ -6578,7 +6578,31 @@
       "titular": "EVE Online expone nombres y fechas de nacimiento de jugadores pre‑2019",
       "facebook_id": "1469416036253963_122107622823573128",
       "fecha": "2026-12-13 21:40 UTC",
-      "instagram_id": "18132540569490534"
+      "instagram_id": "18132540569490534",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797201451
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797201680,
+      "hora_utc": 22,
+      "id": "https://tierragamer.com/?p=767412",
+      "url": "https://tierragamer.com/noticias/videojuegos/the-simpsons-hit-and-run-cuando-se-mostrara-el-modo-de-juego-del-remake/",
+      "fuente": "TierraGamer",
+      "titulo_original": "The Simpsons: Hit and Run – ¿Cuándo se mostrará el modo de juego del remake?",
+      "titular": "The Simpsons: Hit and Run mostrará su gameplay el 19 de abril de 2027",
+      "facebook_id": "122107657869573128",
+      "fecha": "2026-12-13 22:41 UTC",
+      "instagram_id": "18135284992699569"
     }
   ],
   "comentarios_vistos": [
@@ -7396,6 +7420,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797198087
+    },
+    "2026-12-13 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797201710
     }
   },
   "memes": [
@@ -8031,16 +8060,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1797100894,
-      "h": [
-        "14970230008940723967",
-        "826796669951",
-        "2179247677642784310",
-        "14539818411553062912",
-        "505250907534387174"
-      ]
-    },
-    {
       "ts": 1797122516,
       "h": [
         "505250907534387174",
@@ -8056,6 +8075,15 @@
         "2260634822479871",
         "36523335787479023",
         "148353939066887321"
+      ]
+    },
+    {
+      "ts": 1797201680,
+      "h": [
+        "17344505172590646259",
+        "1166556277585768703",
+        "6985330277964898528",
+        "434050065990883356"
       ]
     }
   ],
