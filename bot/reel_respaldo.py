@@ -54,6 +54,8 @@ def _apuntar(estado: dict, clave: str, ident: str) -> None:
 
 
 def _mensaje(d: dict, fuente: str, credito: str = "") -> str:
+    from .writer import cifras_mx
+    d = {**d, "cuerpo": cifras_mx(str(d.get("cuerpo") or "")), "gancho": cifras_mx(str(d.get("gancho") or ""))}
     partes = [f"{d.get('emoji') or '🎮'} {str(d.get('gancho') or d['titular']).strip()}"]
     if d.get("cuerpo"):
         partes.append(str(d["cuerpo"]).strip())
@@ -324,7 +326,7 @@ Claves JSON:
 "titular": máx. 60 car., sin emoji, con el nombre del juego y el dato fuerte (descuento o "lo más vendido").
 "etiqueta": "OFERTA" o "LO MÁS VENDIDO".
 "gancho": 1 frase con chispa. "cuerpo": 2-3 frases con los datos (precio, descuento, de qué va), con
-las cifras EN NÚMERO como se escriben en un post: "-75 %", "14,99 dólares" (nunca en letra en el cuerpo).
+las cifras EN NÚMERO como se escriben en un post: "-75 %", "14.99 dólares" (nunca en letra en el cuerpo).
 Los precios son en dólares estadounidenses.
 "pregunta": corta, que obligue a elegir. "hashtags": 2-3. "emoji": uno.
 "guion": voz del reel, 32-40 palabras, frases de máx. 8 palabras: frase 1 de máx. 8 palabras que se

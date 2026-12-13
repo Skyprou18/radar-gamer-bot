@@ -164,7 +164,8 @@ Cómo escribir cada parte (el programa las une con saltos de línea, tú NO pong
 - Empieza por lo más llamativo: el nombre del juego/compañía o el dato sorprendente.
 - TODO en español: traduce expresiones inglesas ("Florida man" → "Un hombre de Florida",
   "world first" → "el primero del mundo"). Solo los nombres propios de juegos y personas quedan igual.
-  Cantidades de dinero al estilo español: "50.000 dólares" (no "$50.000").
+  Cifras como se escriben en México: coma de miles y punto decimal ("661,486 jugadores",
+  "50,000 dólares", "2.5 millones"); nunca "661.486", "2,5 millones" ni "$50.000".
 - Usa verbos fuertes y concretos (confirma, filtra, cancela, arrasa, revienta, retrasa, sorprende).
 - Puedes poner UNA palabra clave en MAYÚSCULAS para destacar (ej. "OFICIAL", "FILTRADO", "GRATIS").
 - Genera curiosidad o emoción, pero SIN mentir ni exagerar: el titular debe ser fiel a la noticia.
@@ -464,8 +465,9 @@ REGLAS DE PRECISIÓN (la credibilidad es lo primero):
   siendo "más de 2 millones"; "jugadores" no es "jugadores activos".
 - Si es rumor o filtración, dilo ("según filtraciones", "sin confirmar").
 - En el texto del post las cifras van en número: x10, 50 %, 20 dólares, 5 de diciembre.
+  Como se escriben en México: coma de miles y punto decimal (661,486; 2.5 millones; 14.99 dólares).
 - Un multiplicador NO es un porcentaje: "10x", "x10", "10 times" = "x10" o "diez veces más", NUNCA
-  "un 10 % más". Y "de 1/137.500 a 1/13.750" es x10.
+  "un 10 % más". Y "de 1/137,500 a 1/13,750" es x10.
 - Todo en español, salvo nombres propios. Nada de Markdown, asteriscos ni almohadillas.
 - No pongas la fuente, enlaces, hashtags ni frases como "más info en…", "link en…", "mira en nuestra
   página": el post ya lo cuenta todo.
@@ -654,7 +656,7 @@ def _afinar(config: dict, datos: dict, noticia: Noticia) -> dict:
         factor_txt = f"{factor:.0f}" if abs(factor - round(factor)) < 0.05 else f"{factor:.1f}"
         pista = (f"\n\nDATO CLAVE CALCULADO: la probabilidad pasa de 1 entre {odds[-1]:,} a 1 entre "
                  f"{odds[0]:,}: es x{factor_txt} ({factor_txt} veces más). Ponlo en el titular o el gancho "
-                 f"como 'x{factor_txt}'.").replace(",", ".")
+                 f"como 'x{factor_txt}'.")
         print(f"[info] Multiplicador calculado del artículo: x{factor_txt}.")
     mensajes = [
         {"role": "system", "content": _system_afinar(config)},
@@ -760,6 +762,28 @@ def completar(config: dict, post: dict) -> dict:
     return _construir(config, datos, post["noticia"]) or post
 
 
+_CIFRA = re.compile(r"(?<![\w.,])\d[\d.,]*\d(?![\w])")
+
+
+def cifras_mx(texto: str) -> str:
+    """Cifras al estilo de México: '661.486' → '661,486', '2,5 millones' → '2.5 millones',
+    '1.234,56' → '1,234.56'. Lo que no es claramente una cifra (horas 15.30, versiones 1.2.3) no se toca."""
+    def _fmt(m):
+        t = m.group()
+        if t[-1] in ".,":
+            return t
+        if "." in t and "," in t:
+            if t.rfind(",") > t.rfind(".") and re.fullmatch(r"\d{1,3}(\.\d{3})+,\d+", t):
+                return t.replace(".", "#").replace(",", ".").replace("#", ",")
+            return t
+        if re.fullmatch(r"\d{1,3}(\.\d{3})+", t):
+            return t.replace(".", ",")
+        if re.fullmatch(r"\d+,\d{1,2}", t):
+            return t.replace(",", ".")
+        return t
+    return _CIFRA.sub(_fmt, texto or "")
+
+
 def _repite(clave: str, texto: str) -> bool:
     """La clave ya está dicha en el texto (60 % o más de sus palabras aparecen)."""
     palabras = [p for p in re.findall(r"\w+", clave.lower()) if len(p) > 3 or p.isdigit()]
@@ -769,7 +793,7 @@ def _repite(clave: str, texto: str) -> bool:
 
 def _construir(config: dict, datos: dict, noticia: Noticia) -> dict | None:
     # Paréntesis en el titular de la imagen = texto recargado ("(de 0,0007273 % a 0,007273 %)"): fuera
-    titular = _limpiar_linea(re.sub(r"\s*\([^)]*\)", "", str(datos["titular"])))
+    titular = cifras_mx(_limpiar_linea(re.sub(r"\s*\([^)]*\)", "", str(datos["titular"]))))
     cuerpo = "\n\n".join(" ".join(p.replace("*", "").split())
                          for p in str(datos["cuerpo"]).split("\n") if p.strip())
     if not titular or not cuerpo:
@@ -818,7 +842,7 @@ def _construir(config: dict, datos: dict, noticia: Noticia) -> dict | None:
         "video": datos.get("video") in (True, "true", "True", 1),
         "musica": str(datos.get("musica") or "").lower(),
         "destacar": [_limpiar_linea(datos.get("destacar") or "")] if (datos.get("destacar") or "").strip() else [],
-        "mensaje": "\n\n".join(partes),
+        "mensaje": cifras_mx("\n\n".join(partes)),
         "categoria": "geek" if str(datos.get("categoria", "")).lower() == "geek" else "gaming",
         "guion": " ".join(str(datos.get("guion") or "").replace("*", "").split()),
         "_datos": datos,

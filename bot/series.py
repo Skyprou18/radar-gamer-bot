@@ -329,7 +329,7 @@ def _casilla(obj: dict, tam: int, icono_pavos: Image.Image | None) -> Image.Imag
         nombre = nombre[:-2] + "…" if not nombre.endswith("…") else nombre[:-2] + "…"
     d.text((tam // 2, tam - int(tam * 0.13)), nombre, font=f, fill=BLANCO, anchor="ms")
     fp = _f(int(tam * 0.1))
-    precio = f"{obj['precio']:,}".replace(",", ".")
+    precio = f"{obj['precio']:,}"
     ancho = fp.getlength(precio) + (int(tam * 0.1) + 8 if icono_pavos else 0)
     x0 = (tam - ancho) / 2
     if icono_pavos:
@@ -392,7 +392,7 @@ def serie_fortnite(prueba: bool = False, paginas: int = 4) -> None:
     destacados = [o["nombre"] for o in objetos[:4]]
     rebajas = sorted((o for o in objetos if o.get("descuento")), key=lambda o: -o["descuento"])[:3]
     def _pv(n):
-        return f"{n:,}".replace(",", ".")
+        return f"{n:,}"
     lineas = [f"🛒 TIENDA DE FORTNITE de hoy, {_fecha(fecha)}",
               (f"🔥 {nuevos} novedades" if nuevos else "🔥 Lo más destacado") + f": {', '.join(destacados)}… "
               f"Desliza para verla completa 👉"]
