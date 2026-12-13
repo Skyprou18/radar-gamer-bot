@@ -5292,7 +5292,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797107862
+      "medido_ts": 1797122252
     },
     {
       "tema": "cyberpunk",
@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797107862
+      "medido_ts": 1797122252
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797107862
+      "medido_ts": 1797122252
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797107862
+      "medido_ts": 1797122252
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797107862
+      "medido_ts": 1797122252
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797107862
+      "medido_ts": 1797122252
     },
     {
       "tema": "the witcher",
@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797104254
+      "medido_ts": 1797122252
     },
     {
       "tema": "fortnite",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797107862
+      "medido_ts": 1797122252
     },
     {
       "tema": null,
@@ -6332,6 +6332,23 @@
       "facebook_id": "122106570627573128",
       "fecha": "2026-12-12 22:40 UTC",
       "instagram_id": "18133279588647306"
+    },
+    {
+      "tema": "the witcher",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797122516,
+      "hora_utc": 0,
+      "id": "X3XYdzcavqPwHAH8z2myN8",
+      "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-taking-cues-from-cyberpunk-2077s-character-building-and-interactive-cutscenes-players-can-play-ciri-in-some-quite-different-ways/",
+      "fuente": "PC Gamer",
+      "titulo_original": "The Witcher 4 is taking cues from Cyberpunk 2077's character building and interactive cutscenes: 'Players can play Ciri in some quite different ways'",
+      "titular": "The Witcher 4 adopta la libertad de Cyberpunk 2077",
+      "facebook_id": "122106661719573128",
+      "fecha": "2026-12-13 00:41 UTC",
+      "instagram_id": "18026776877955685"
     }
   ],
   "comentarios_vistos": [
@@ -7084,6 +7101,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797115280
+    },
+    "2026-12-13 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797122542
     }
   },
   "memes": [
@@ -7678,15 +7700,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1797021674,
-      "h": [
-        "8968984855983441950",
-        "7079738089382902783",
-        "605278995087360",
-        "176211268343381766"
-      ]
-    },
-    {
       "ts": 1797036151,
       "h": [
         "65283472414895622"
@@ -7711,6 +7724,16 @@
         "2179247677642784310",
         "14539818411553062912",
         "505250907534387174"
+      ]
+    },
+    {
+      "ts": 1797122516,
+      "h": [
+        "505250907534387174",
+        "1990485063927070726",
+        "826796669951",
+        "14970230008940723967",
+        "14539818411553062912"
       ]
     }
   ],
