@@ -778,7 +778,7 @@ def crear(post: dict, foto: Image.Image | None, destino: Path, musica: Path | No
     from .writer import sin_promesa_vacia
     guion = sin_promesa_vacia((post.get("guion") or "").strip())
     post["guion"] = guion
-    if len(guion.split()) < 25:
+    if len(guion.split()) < 20:  # 14/12/2026: reels de ~10 s (27-31 palabras; con el gancho visual, ~23)
         print("[info] La IA no dio guion suficiente para el Reel con voz.")
         return None
     fotos = []
@@ -806,6 +806,7 @@ def crear(post: dict, foto: Image.Image | None, destino: Path, musica: Path | No
     con_cierre = bool(opciones.get("cierre", False))
     # Sin cierre, el vídeo acaba 0,4 s después de la voz y vuelve a empezar (bucle = repeticiones)
     duracion = min(final_voz + (2.2 if con_cierre else 0.4), 89.0)
+    print(f"[info] Duración del reel: {duracion:.1f} s ({len(guion.split())} palabras de voz).")
     cortes: list[float] = []
 
     if trailer_url:
