@@ -6776,7 +6776,30 @@
       "titulo_original": "Overwatch – Hudson Gameplay Trailer – Nintendo Switch 2",
       "titular": "Overwatch llega a Nintendo Switch 2 con nuevo héroe Hudson",
       "facebook_id": "1469416036253963_122108550225573128",
-      "fecha": "2026-12-14 17:25 UTC"
+      "fecha": "2026-12-14 17:25 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797269858
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797269956,
+      "hora_utc": 17,
+      "id": "https://www.videogameschronicle.com/?p=254867",
+      "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+      "fuente": "VGC",
+      "titulo_original": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
+      "titular": "Xbox suspende 2 días por logro de GTA 6 con palabrota",
+      "facebook_id": "1469416036253963_122108558037573128",
+      "fecha": "2026-12-14 17:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7642,6 +7665,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797266456
+    },
+    "2026-12-14 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797269992
     }
   },
   "memes": [
