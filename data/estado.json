@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": "the witcher",
@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": "fortnite",
@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": "resident evil",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": null,
@@ -6314,7 +6314,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": null,
@@ -6371,7 +6371,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": "halo",
@@ -6408,7 +6408,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": null,
@@ -6465,7 +6465,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": "fortnite",
@@ -6505,7 +6505,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223391
+      "medido_ts": 1797257625
     },
     {
       "tema": null,
@@ -6544,7 +6544,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
     },
     {
       "tema": "the witcher",
@@ -6585,7 +6585,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223391
+      "medido_ts": 1797257625
     },
     {
       "tema": null,
@@ -6643,7 +6643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797215848
+      "medido_ts": 1797257625
     },
     {
       "tema": "halo",
@@ -6680,7 +6680,23 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797223055
+      "medido_ts": 1797257625
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "gancho_tipo": null,
+      "ts": 1797257810,
+      "hora_utc": 14,
+      "id": "yt:3W4r9k3NP6k",
+      "url": "https://www.youtube.com/watch?v=3W4r9k3NP6k",
+      "fuente": "Fortnite",
+      "titulo_original": "Doomsday x Fortnite Reload | Trailer",
+      "titular": "Fortnite lanza trailer de Doomsday Island con Avengers y Doctor Doom",
+      "facebook_id": "1469416036253963_122108391273573128",
+      "fecha": "2026-12-14 14:16 UTC"
     }
   ],
   "comentarios_vistos": [
