@@ -7777,15 +7777,6 @@
   },
   "memes": [
     {
-      "ts": 1796260987,
-      "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-      "titulo": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-      "texto": "Odiar que los juegos ya no traigan disco pero correr a comprar la cajita vacía de GTA 6 el primer día porque 'queda bien en la estantería'.",
-      "nota": 7.0,
-      "facebook_id": "1469416036253963_122097350013573128",
-      "instagram_id": "18075942590781051"
-    },
-    {
       "ts": 1796268642,
       "url": "https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens",
       "titulo": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens",
@@ -8314,6 +8305,15 @@
       "texto": "ARRIBA: YO COMPRANDO EL REMAKE DE HALO SOLO POR LA CAMPAÑA | ABAJO: METIENDO 500 HORAS AL MODO TIROTEO EL 15 DE DICIEMBRE",
       "nota": 7.0,
       "facebook_id": "1469416036253963_122107992057573128",
+      "instagram_id": null
+    },
+    {
+      "ts": 1797283087,
+      "url": "https://www.dexerto.com/gta/man-finds-houseplant-growing-inside-his-ps5-and-his-main-worry-is-gta-6-3436591/",
+      "titulo": "Man finds houseplant growing inside his PS5 and his main worry is GTA 6",
+      "texto": "Sony: deja al menos 10 cm libres alrededor de tu PS5 para la ventilación\n\nLa planta de mi casa: procedo a echar raíces en el ventilador",
+      "nota": 7.0,
+      "facebook_id": "1469416036253963_122108734851573128",
       "instagram_id": null
     }
   ],
