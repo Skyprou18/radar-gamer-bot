@@ -6505,7 +6505,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797201451
+      "medido_ts": 1797212262
     },
     {
       "tema": null,
@@ -6585,7 +6585,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797201451
+      "medido_ts": 1797212262
     },
     {
       "tema": null,
@@ -6620,6 +6620,23 @@
       "facebook_id": "122107721493573128",
       "fecha": "2026-12-14 00:41 UTC",
       "instagram_id": "18047259869893577"
+    },
+    {
+      "tema": null,
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797212345,
+      "hora_utc": 1,
+      "id": "https://www.eurogamer.es/si-en-lets-go-elegiste-a-pikachu-o-a-eevee-ahora-los-dos-decoran-raton-teclado-cascos-y-alfombrilla",
+      "url": "https://www.eurogamer.es/si-en-lets-go-elegiste-a-pikachu-o-a-eevee-ahora-los-dos-decoran-raton-teclado-cascos-y-alfombrilla",
+      "fuente": "Eurogamer España",
+      "titulo_original": "Si en Let's Go elegiste a Pikachu o a Eevee, ahora los dos decoran ratón, teclado, cascos y alfombrilla",
+      "titular": "Razer Pikachu & Eevee: mouse de 58 g y 8 500 DPI en edición rosa",
+      "facebook_id": "1469416036253963_122107757463573128",
+      "fecha": "2026-12-14 01:39 UTC",
+      "instagram_id": "18094798382307299"
     }
   ],
   "comentarios_vistos": [
@@ -7447,6 +7464,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797208949
+    },
+    "2026-12-14 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797212411
     }
   },
   "memes": [
