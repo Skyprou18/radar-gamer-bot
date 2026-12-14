@@ -6736,7 +6736,31 @@
       "titulo_original": "GTA RP streamer Ripoozi addresses fans as family gives update on recovery from coma",
       "titular": "Ripoozi habla de nuevo tras coma y supera $1 millón en gastos médicos",
       "facebook_id": "1469416036253963_122108462901573128",
-      "fecha": "2026-12-14 15:38 UTC"
+      "fecha": "2026-12-14 15:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797266261
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797266427,
+      "hora_utc": 16,
+      "id": "vandal/noticias/2026348008",
+      "url": "https://vandal.elespanol.com/noticia/2026348008/star-wars-kotor-remake-no-esta-confirmado-en-xbox-game-pass-pese-a-lo-indicado-por-un-trailer-filtrado/",
+      "fuente": "Vandal",
+      "titulo_original": "Star Wars KOTOR Remake no está confirmado en Xbox Game Pass, pese a lo indicado por un tráiler filtrado",
+      "titular": "FILTRACIÓN: Star Wars: KOTOR Remake sin confirmación para Game Pass",
+      "facebook_id": "122108517003573128",
+      "fecha": "2026-12-14 16:40 UTC",
+      "instagram_id": "18110493785364654"
     }
   ],
   "comentarios_vistos": [
@@ -7597,6 +7621,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797262747
+    },
+    "2026-12-14 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797266456
     }
   },
   "memes": [
