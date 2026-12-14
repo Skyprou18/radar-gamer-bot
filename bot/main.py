@@ -398,7 +398,7 @@ def _apertura_reel(config: dict, estado: dict, post: dict, hechos: str) -> None:
     usados = [p.get("gancho_tipo") for p in estado.get("publicadas", []) if p.get("gancho_tipo")]
     orden = list(writer.TIPOS_APERTURA)
     tipo = orden[len(usados) % len(orden)]
-    fijo = (config.get("reels") or {}).get("gancho")  # consejo 08/12: "dato" (5,2 s vistos, el que más retuvo)
+    fijo = (config.get("reels") or {}).get("gancho")  # 14/12: "visual" (5,4 s vistos, el que más retuvo)
     if fijo in opciones:
         tipo = fijo
     if tipo not in opciones:
