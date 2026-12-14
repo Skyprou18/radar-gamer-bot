@@ -6806,7 +6806,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797273558
+      "medido_ts": 1797287852
     },
     {
       "tema": "hollow knight",
@@ -6902,7 +6902,31 @@
       "titulo_original": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
       "titular": "RUMOR: Lady Gaga se une a The Witcher 4 como villana principal",
       "facebook_id": "1469416036253963_122108744343573128",
-      "fecha": "2026-12-14 21:40 UTC"
+      "fecha": "2026-12-14 21:40 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1797287852
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797288020,
+      "hora_utc": 22,
+      "id": "9fd688fa-2a98-478b-8606-4939e520af91",
+      "url": "https://www.ign.com/articles/final-fantasy-7-pc-system-requirements",
+      "fuente": "IGN",
+      "titulo_original": "At 250GB, Final Fantasy 7 Revelation Is Bigger Than GTA 6, PC Specs Confirmed",
+      "titular": "Final Fantasy VII Revelation necesita 250 GB en PC",
+      "facebook_id": "122108789361573128",
+      "fecha": "2026-12-14 22:40 UTC",
+      "instagram_id": "18032686514703732"
     }
   ],
   "comentarios_vistos": [
@@ -7794,6 +7818,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797284455
+    },
+    "2026-12-14 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797288053
     }
   },
   "memes": [
