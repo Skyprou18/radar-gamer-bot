@@ -6721,6 +6721,22 @@
       "facebook_id": "122108399337573128",
       "fecha": "2026-12-14 14:27 UTC",
       "instagram_id": "18226100773342317"
+    },
+    {
+      "tema": "streamer",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797262708,
+      "hora_utc": 15,
+      "id": "https://www.dexerto.com/twitch/gta-rp-streamer-ripoozi-addresses-fans-as-family-gives-update-on-recovery-from-coma-3436470/",
+      "url": "https://www.dexerto.com/twitch/gta-rp-streamer-ripoozi-addresses-fans-as-family-gives-update-on-recovery-from-coma-3436470/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "GTA RP streamer Ripoozi addresses fans as family gives update on recovery from coma",
+      "titular": "Ripoozi habla de nuevo tras coma y supera $1 millón en gastos médicos",
+      "facebook_id": "1469416036253963_122108462901573128",
+      "fecha": "2026-12-14 15:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7576,6 +7592,11 @@
       "ok": true,
       "ts": 1797259053,
       "detalle": "sustituida por un reel de hace 10 min"
+    },
+    "2026-12-14 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797262747
     }
   },
   "memes": [
