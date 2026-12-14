@@ -1,34 +1,34 @@
-# 📈 Informe semanal — 08/12/2026
-Últimos 7 días (01/12 → 08/12).
+# 📈 Informe semanal — 14/12/2026
+Últimos 7 días (07/12 → 14/12).
 
 ## 👥 Seguidores
-- **Facebook:** 25 · +12 en la semana (+92.3 %)
-- **Instagram @r4dargamer:** 8 · +8 en la semana
+- **Facebook:** 28 · +3 en la semana (+12.0 %)
+- **Instagram @r4dargamer:** 11 · +3 en la semana (+37.5 %)
 
 ## 📊 Facebook esta semana
-- Personas alcanzadas: **4.910**
-- Visualizaciones del contenido: **7.848**
-- Interacciones: **208**
-- Reels publicados: **100** · vistas de esos Reels: **3.238** · media por Reel: **32**
+- Personas alcanzadas: **5.256**
+- Visualizaciones del contenido: **7.095**
+- Interacciones: **35**
+- Reels publicados: **100** · vistas de esos Reels: **3.323** · media por Reel: **33**
 - Compartidos de Reels: **0** (la señal que más valora Facebook)
 - Segundos que se ve cada Reel de media: **3.3 s** de unos 20 s (retención: cuanto más cerca del final, más lo reparte Facebook)
 
 ## 🎯 Metas de Meta para monetizar (creadores parecidos que ya cobran)
 - Reproducción media de los reels: **3.3 s** de **15,2 s** ⏳
-- Visualizaciones: **7.848** esta semana → unas **31.392** al mes de **2.900** ✅
+- Visualizaciones: **7.095** esta semana → unas **28.380** al mes de **2.900** ✅
 
 ## 📸 Instagram esta semana
-- Cuentas alcanzadas: **10.336** · visualizaciones: **13.931**
-- Visitas al perfil: **21** · interacciones: **283**
+- Cuentas alcanzadas: **12.462** · visualizaciones: **17.453**
+- Visitas al perfil: **23** · interacciones: **438**
 - Publicaciones de la semana: **60**
 
 ## 🪝 Prueba de ganchos (primeros 3 segundos)
 
 | Gancho | Reels | Seg. vistos (media) | Vistas (media) | 🔁 |
 |---|---:|---:|---:|---:|
-| dato | 2 | 5.2 s | 6 | 0 |
-| pregunta | 5 | 3.0 s | 20 | 0 |
-| visual | 3 | 2.5 s | 6 | 0 |
+| dato | 64 | 2.8 s | 25 | 0 |
+| pregunta | 11 | 4.6 s | 15 | 0 |
+| visual | 10 | 5.4 s | 57 | 0 |
 
 Con 5 reels o más de cada tipo ya se puede elegir el ganador (el de más segundos vistos) y usarlo siempre.
 
@@ -36,8 +36,10 @@ Con 5 reels o más de cada tipo ya se puede elegir el ganador (el de más segund
 
 | Formato | Posts | 💬 Comentarios | 🔁 Compartidos | ❤️ Reacciones |
 |---|---:|---:|---:|---:|
-| noticia | 49 | 0.3 | 0.0 | 0.6 |
+| noticia | 56 | 0.0 | 0.0 | 0.0 |
+| debate | 2 | 0.0 | 0.0 | 0.0 |
 | nostalgia | 1 | 0.0 | 0.0 | 0.0 |
+| ofertas | 1 | 0.0 | 0.0 | 0.0 |
 
 Objetivo del consejo: que cada formato de conversación saque **el doble** de comentarios + compartidos por post que una noticia. El que no llegue en 2 semanas, se cambia.
 
@@ -45,41 +47,41 @@ Objetivo del consejo: que cada formato de conversación saque **el doble** de co
 
 | Vistas | Seg. vistos | 🔁 | 💬 | ❤️ | Reel |
 |---:|---:|---:|---:|---:|---|
-| 226 | 4.0 | 0 | 0 | 1 | [🎮 Diseños filtrados muestran a Pikachu y Sylveon con forma humana y al padre de ](https://www.facebook.com/reel/1179117644767121/) |
-| 206 | 4.0 | 0 | 0 | 2 | [Gabe Newell responde en vídeo a niño que le pidió trabajo](https://www.facebook.com/reel/1408109897862328/) |
-| 205 | 2.7 | 0 | 0 | 1 | [Guilty Gear Strive lanza Nexus Controls, la versión simplificada de los inputs](https://www.facebook.com/reel/1152262040728435/) |
-| 203 | 2.1 | 0 | 0 | 1 | [🎮 El tren festivo vuelve a Apex del 8 de diciembre al 5 de enero](https://www.facebook.com/reel/40491074473871291/) |
-| 202 | 6.8 | 0 | 0 | 0 | [Ninja dejará streams regulares para cuidar a su hija](https://www.facebook.com/reel/1158135863372869/) |
-| 198 | 6.1 | 0 | 0 | 0 | [🎮 Tyler Blevins confirma que sus transmisiones serán solo para ocasiones muy esp](https://www.facebook.com/reel/1503534738544381/) |
-| 197 | 4.3 | 0 | 0 | 0 | [Ocarina of Time cuesta poco más de 60 € en Switch 2](https://www.facebook.com/reel/1472866317590522/) |
-| 160 | 4.8 | 0 | 0 | 1 | [🎮 Tim Sweeney niega que Fortnite vaya a usar IA para crear contenido](https://www.facebook.com/reel/27576808852017263/) |
+| 209 | 4.2 | 0 | 0 | 0 | [Kingdom Hearts 4 revela su trailer en los Game Awards 2026](https://www.facebook.com/reel/1837701997179639/) |
+| 208 | 4.8 | 0 | 0 | 0 | [Digimon Story: expansión A Hero’s Eternal Legacy llega en 2027](https://www.facebook.com/reel/2219552595655534/) |
+| 203 | 4.1 | 0 | 0 | 0 | [Veera presenta su primer tráiler oficial](https://www.facebook.com/reel/1225121076881994/) |
+| 187 | 3.5 | 0 | 0 | 1 | [The Witcher 4 alcanza 1 millón de wishlists en menos de 24 horas](https://www.facebook.com/reel/1879084553273560/) |
+| 186 | 4.7 | 0 | 0 | 0 | [El remake de BioShock recupera armas y plásmidos a la vez](https://www.facebook.com/reel/1867844327581351/) |
+| 175 | 3.7 | 0 | 0 | 1 | [The Simpsons: Hit and Run mostrará su gameplay el 19 de abril de 2027](https://www.facebook.com/reel/1458618246256239/) |
+| 168 | 5.1 | 0 | 0 | 0 | [PIRA_real lanza Wesker y dice: "¡Uchii, owae!"](https://www.facebook.com/reel/2218283045732361/) |
+| 166 | 5.2 | 0 | 0 | 1 | [Resident Evil Fragments cuenta el origen del zombie icónico en 2027](https://www.facebook.com/reel/1838730024029275/) |
 
 ## 💡 Candidato para promocionar
-[🎮 Diseños filtrados muestran a Pikachu y Sylveon con forma humana y al padre de ](https://www.facebook.com/reel/1179117644767121/) tuvo 226 vistas, más del doble de la media (32). Si se quiere probar publicidad, es el que ya demostró que gusta.
+[Kingdom Hearts 4 revela su trailer en los Game Awards 2026](https://www.facebook.com/reel/1837701997179639/) tuvo 209 vistas, más del doble de la media (33). Si se quiere probar publicidad, es el que ya demostró que gusta.
 
 ## 🏆 Mejores de Instagram
 
 | Vistas | Alcance | 🔁 | 💾 | Tipo | Publicación |
 |---:|---:|---:|---:|---|---|
-| 195 | 160 | 0 | 0 | reel | [🦇 ¡El Caballero Oscuro vuelve a la pantalla en 2028!](https://www.instagram.com/reel/DgnbW5LhVLt/) |
-| 158 | 132 | 9 | 0 | reel | [☢️ La nueva temporada del hero shooter de Blizzard viene con detective robótico ](https://www.instagram.com/reel/DgqVqdZq0f8/) |
-| 156 | 137 | 0 | 0 | reel | [🎮 El legendario streamer se despide de los streams diarios y se centra en la fam](https://www.instagram.com/reel/Dgm_GX4ox2p/) |
-| 147 | 114 | 0 | 0 | reel | [🎮 Menos de 24 horas duró el reto global y ahora Mjolnir es de todos. 🍯](https://www.instagram.com/reel/DgoE3-yObQr/) |
-| 143 | 117 | 0 | 0 | reel | [🎮 Diseños filtrados muestran a Pikachu y Sylveon con forma humana y al padre de ](https://www.instagram.com/reel/DgnYtFxyber/) |
+| 219 | 175 | 2 | 3 | reel | [🎮 En The Game Awards 2026, Atlus mostró un breve vistazo del nuevo protagonista ](https://www.instagram.com/reel/Dg0nE2ohVit/) |
+| 163 | 124 | 0 | 2 | reel | [🚨 ÚLTIMA HORA](https://www.instagram.com/reel/DgzBhmdqx4X/) |
+| 157 | 117 | 0 | 0 | reel | [🤔 ¿Qué está pasando?](https://www.instagram.com/reel/Dg3MNDTIJqd/) |
+| 155 | 119 | 0 | 0 | reel | [🎮 Ali‑A dijo que con su código se desbloquea un token pirata ilimitado y la comu](https://www.instagram.com/reel/Dg5U_fIBwKA/) |
+| 152 | 119 | 0 | 0 | reel | [🎮 Jake Strasser pidió cancelar Game Pass y boicotear Xbox, y Microsoft respondió](https://www.instagram.com/reel/Dgz9uANBa9t/) |
 
 ## ⏰ Programado vs publicado
 
 | Día (UTC) | Publicaciones | Reels |
 |---|---:|---:|
-| 01/12 | 0/6 | 0/8 |
-| 02/12 | 0/6 | 2/8 |
-| 03/12 | 0/6 | 3/8 |
-| 04/12 | 0/6 | 3/8 |
-| 05/12 | 0/6 | 3/8 |
-| 06/12 | 1/6 | 3/8 |
 | 07/12 | 2/6 | 3/8 |
+| 08/12 | 6/6 | 8/8 |
+| 09/12 | 4/6 | 5/8 |
+| 10/12 | 6/6 | 8/8 |
+| 11/12 | 6/6 | 6/8 |
+| 12/12 | 6/6 | 8/8 |
+| 13/12 | 6/6 | 8/8 |
 
-Total: **3/42 publicaciones** y **17/56 reels**. Lo que falta son ejecuciones que GitHub no lanzó a tiempo o franjas sin noticias con material.
+Total: **36/42 publicaciones** y **46/56 reels**. Lo que falta son ejecuciones que GitHub no lanzó a tiempo o franjas sin noticias con material.
 
 ## 🎯 Camino a la invitación de monetización
 Meta no publica cifras: invita a las páginas con **crecimiento constante**, **vistas en Reels que suben semana a semana**, contenido con aporte propio y la cuenta sin avisos. Lo que hay que vigilar aquí:
