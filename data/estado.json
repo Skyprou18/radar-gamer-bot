@@ -6505,7 +6505,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797212262
+      "medido_ts": 1797223391
     },
     {
       "tema": null,
@@ -6585,7 +6585,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797212262
+      "medido_ts": 1797223391
     },
     {
       "tema": null,
@@ -7526,10 +7526,10 @@
       "ts": 1797219460
     },
     "2026-12-14 04:37|reel": {
-      "intentos": 1,
+      "intentos": 2,
       "ok": false,
-      "ts": 1797223340,
-      "detalle": "sin publicar (código 1)"
+      "ts": 1797223789,
+      "detalle": "sin publicar (código 0)"
     }
   },
   "memes": [
