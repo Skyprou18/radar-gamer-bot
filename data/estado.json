@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": "the witcher",
@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": "fortnite",
@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": "resident evil",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": null,
@@ -6314,7 +6314,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": null,
@@ -6371,7 +6371,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": "halo",
@@ -6408,7 +6408,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": null,
@@ -6465,7 +6465,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797190662
+      "medido_ts": 1797208658
     },
     {
       "tema": "fortnite",
@@ -6544,7 +6544,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797194258
+      "medido_ts": 1797208658
     },
     {
       "tema": "the witcher",
@@ -6603,6 +6603,23 @@
       "facebook_id": "122107657869573128",
       "fecha": "2026-12-13 22:41 UTC",
       "instagram_id": "18135284992699569"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "dato",
+      "ts": 1797208902,
+      "hora_utc": 0,
+      "id": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+      "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+      "fuente": "Eurogamer",
+      "titulo_original": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+      "titular": "RUMOR: Roger Craig Smith será Batman en Injustice 3 y en el próximo Arkham",
+      "facebook_id": "122107721493573128",
+      "fecha": "2026-12-14 00:41 UTC",
+      "instagram_id": "18047259869893577"
     }
   ],
   "comentarios_vistos": [
@@ -7425,6 +7442,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797201710
+    },
+    "2026-12-14 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797208949
     }
   },
   "memes": [
@@ -8093,6 +8115,14 @@
         "1166556277585768703",
         "6985330277964898528",
         "434050065990883356"
+      ]
+    },
+    {
+      "ts": 1797208902,
+      "h": [
+        "4340410508801489980",
+        "2622905321483288064",
+        "8276926210097477880"
       ]
     }
   ],
