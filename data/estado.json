@@ -6743,7 +6743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797266261
+      "medido_ts": 1797279833
     },
     {
       "tema": null,
@@ -6839,7 +6839,30 @@
       "titulo_original": "Tu amigo y vecino Spider-Man lanza el tráiler de la temporada 2 en Disney+, con la llegada de Venom",
       "titular": "Spider-Man estrena tráiler con Venom para temporada 2 en Disney+",
       "facebook_id": "1469416036253963_122108673423573128",
-      "fecha": "2026-12-14 19:39 UTC"
+      "fecha": "2026-12-14 19:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797279833
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797279941,
+      "hora_utc": 20,
+      "id": "yt:xD8fqsy8718",
+      "url": "https://www.youtube.com/watch?v=xD8fqsy8718",
+      "fuente": "Xbox",
+      "titulo_original": "Doomsday x Fortnite Reload | Trailer",
+      "titular": "Fortnite Reload trae la isla Doomsday con Avengers y Doctor Doom",
+      "facebook_id": "1469416036253963_122108702823573128",
+      "fecha": "2026-12-14 20:25 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8759,6 +8782,10 @@
     {
       "id": "17vaTx8cmjF9CHmaKxlbaNlVoKBkwzHsg",
       "ts": 1797273703
+    },
+    {
+      "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
+      "ts": 1797279941
     }
   ],
   "conversacion": [
