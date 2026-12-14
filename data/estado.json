@@ -6636,7 +6636,14 @@
       "titular": "Razer Pikachu & Eevee: mouse de 58 g y 8 500 DPI en edición rosa",
       "facebook_id": "1469416036253963_122107757463573128",
       "fecha": "2026-12-14 01:39 UTC",
-      "instagram_id": "18094798382307299"
+      "instagram_id": "18094798382307299",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797215848
     }
   ],
   "comentarios_vistos": [
@@ -7469,6 +7476,12 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797212411
+    },
+    "2026-12-14 02:37|reel": {
+      "intentos": 1,
+      "ok": false,
+      "ts": 1797215881,
+      "detalle": "sin publicar (código 0)"
     }
   },
   "memes": [
