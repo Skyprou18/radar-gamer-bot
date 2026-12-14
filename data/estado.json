@@ -6661,6 +6661,19 @@
       "facebook_id": "122107800657573128",
       "fecha": "2026-12-14 02:43 UTC",
       "instagram_id": "18050018249684351"
+    },
+    {
+      "formato": "conversacion:nostalgia",
+      "tema": "nostalgia",
+      "ts": 1797219460,
+      "hora_utc": 3,
+      "id": "conversacion:nostalgia:Crash Team Racing",
+      "url": "https://es.wikipedia.org/wiki/Crash_Team_Racing",
+      "fuente": "Wikipedia",
+      "titulo_original": "Crash Team Racing",
+      "titular": "¿TE ACUERDAS DE CRASH TEAM RACING?",
+      "facebook_id": "1469416036253963_122107841487573128",
+      "fecha": "2026-12-14 03:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7499,6 +7512,11 @@
       "ok": true,
       "ts": 1797216239,
       "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-14 03:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797219460
     }
   },
   "memes": [
@@ -8622,6 +8640,11 @@
       "formato": "debate",
       "id": "https://www.polygon.com/fortnite-future-plans-wonk-style-ui-overhaul-2027/",
       "ts": 1797133056
+    },
+    {
+      "formato": "nostalgia",
+      "id": "Crash Team Racing",
+      "ts": 1797219460
     }
   ]
 }
