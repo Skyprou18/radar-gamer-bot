@@ -6799,7 +6799,31 @@
       "titulo_original": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
       "titular": "Xbox suspende 2 días por logro de GTA 6 con palabrota",
       "facebook_id": "1469416036253963_122108558037573128",
-      "fecha": "2026-12-14 17:39 UTC"
+      "fecha": "2026-12-14 17:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797273558
+    },
+    {
+      "tema": "hollow knight",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797273703,
+      "hora_utc": 18,
+      "id": "vandal/noticias/2026348012",
+      "url": "https://vandal.elespanol.com/noticia/2026348012/hollow-knight-silksong-alcanza-cifras-de-record-en-steam-gracias-a-la-expansion-sea-of-sorrow/",
+      "fuente": "Vandal",
+      "titulo_original": "Hollow Knight Silksong alcanza cifras de récord en Steam gracias a la expansión Sea of Sorrow",
+      "titular": "Hollow Knight: Silksong alcanza 253 276 usuarios concurrentes con Sea of Sorrow",
+      "facebook_id": "122108614455573128",
+      "fecha": "2026-12-14 18:41 UTC",
+      "instagram_id": "18173942965516734"
     }
   ],
   "comentarios_vistos": [
@@ -7670,6 +7694,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797269992
+    },
+    "2026-12-14 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797273734
     }
   },
   "memes": [
@@ -8705,6 +8734,10 @@
     {
       "id": "1COGB8SOWxZo8oNNYDfint4xHWEd5aip8",
       "ts": 1797258444
+    },
+    {
+      "id": "17vaTx8cmjF9CHmaKxlbaNlVoKBkwzHsg",
+      "ts": 1797273703
     }
   ],
   "conversacion": [
