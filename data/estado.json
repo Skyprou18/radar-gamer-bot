@@ -7570,6 +7570,12 @@
       "ok": false,
       "ts": 1797223789,
       "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-14 14:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797259053,
+      "detalle": "sustituida por un reel de hace 10 min"
     }
   },
   "memes": [
