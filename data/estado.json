@@ -6778,12 +6778,12 @@
       "facebook_id": "1469416036253963_122108550225573128",
       "fecha": "2026-12-14 17:25 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1797269858
+      "puntos": 1,
+      "medido_ts": 1797284257
     },
     {
       "tema": "gta",
@@ -6887,6 +6887,22 @@
       "facebook_id": "122108709873573128",
       "fecha": "2026-12-14 20:35 UTC",
       "instagram_id": "18116076461576627"
+    },
+    {
+      "tema": "the witcher",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1797284412,
+      "hora_utc": 21,
+      "id": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+      "url": "https://www.eurogamer.net/witcher-4-lady-gaga-already-played-the-series",
+      "fuente": "Eurogamer",
+      "titulo_original": "The Witcher 4's Lady Gaga has already played the series, but we're \"going to have to wait\" to see if she sings in CD Projekt Red's RPG",
+      "titular": "RUMOR: Lady Gaga se une a The Witcher 4 como villana principal",
+      "facebook_id": "1469416036253963_122108744343573128",
+      "fecha": "2026-12-14 21:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7773,6 +7789,11 @@
       "ok": true,
       "ts": 1797280652,
       "detalle": "sustituida por un reel de hace 1 min"
+    },
+    "2026-12-14 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797284455
     }
   },
   "memes": [
