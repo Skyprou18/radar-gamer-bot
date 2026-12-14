@@ -52,7 +52,7 @@ ESQUEMA = {
         "video": {"type": "boolean", "description": "true si es tráiler, gameplay, evento, pase de batalla, presentación…"},
         "cuerpo": {"type": "string", "description": "2-3 frases que resumen la noticia"},
         "pregunta": {"type": "string", "description": "Pregunta corta a la comunidad"},
-        "guion": {"type": "string", "description": "Texto que leerá la voz del Reel (27-31 palabras, ~10 s)"},
+        "guion": {"type": "string", "description": "Texto que leerá la voz del Reel (22-26 palabras, ~10 s)"},
         "hashtags": {"type": "array", "items": {"type": "string"}},
         "motivo": {"type": "string", "description": "Por qué se eligió o se saltó (para el registro)"},
         "categoria": {"type": "string", "enum": ["gaming", "geek"],
@@ -222,7 +222,7 @@ PRECISIÓN (en titular, cuerpo y guion; una página seria pierde seguidores con 
 Solo puede preguntar por cosas que el post NOMBRA: nunca "¿cuál fue tu favorito de los ganadores?"
 si el post no dice quiénes ganaron.
 
-"guion": lo que dirá en voz alta el narrador del Reel (unos 10 segundos hablando, 27-31 palabras).
+"guion": lo que dirá en voz alta el narrador del Reel (unos 10 segundos hablando, 22-26 palabras).
 Un Reel corto que se ve ENTERO (y se repite) llega a mucha más gente que uno largo que se abandona.
 Frases de 8 palabras como mucho, ritmo rápido. Estructura:
 - Frase 1 = GANCHO de máximo 8 palabras que obligue a quedarse, con el dato más fuerte o una tensión
@@ -281,7 +281,7 @@ Cómo escribir cada parte (el programa las une; tú NO pongas la fuente ni el en
 "cuerpo": 2-3 frases cortas (máx. 350 caracteres) con tus palabras y solo los datos de la candidata.
   Si es un rumor, dilo ("según medios", "sin confirmar").
 "pregunta": una pregunta corta a la comunidad, fácil de contestar.
-"guion": texto que dirá la voz del Reel (unos 10 segundos, 27-31 palabras, frases de máx. 8 palabras;
+"guion": texto que dirá la voz del Reel (unos 10 segundos, 22-26 palabras, frases de máx. 8 palabras;
   frase 2 opcional = promesa concreta del dato final, solo si existe; nunca "espera al último dato"): frase 1 = gancho de máx. 8
   palabras que se entienda sola (sale escrita en grande, sin sonido) y termine en punto; luego 2-4 frases cortas con datos concretos, guardando lo más sorprendente para el final;
   última frase = la pregunta. Solo texto hablado: sin emojis, hashtags ni enlaces; números en letra.
@@ -466,7 +466,7 @@ y que tenga ganas de comentar y compartir.
    en el artículo y que NO repitas tal cual en el cuerpo. Lista vacía [] si no hay datos prácticos.
 6. "pregunta": corta y que obligue a elegir (ej. "¿Lo vas a intentar este finde: sí o no?"). Solo
    sobre cosas que el post nombra.
-7. "guion" (voz del Reel, unos 10 s, 27-31 palabras, frases de máx. 8 palabras): frase 1 = gancho de máx. 8
+7. "guion" (voz del Reel, unos 10 s, 22-26 palabras, frases de máx. 8 palabras): frase 1 = gancho de máx. 8
    palabras con el dato más fuerte, que se entienda sola porque sale escrita en grande y sin sonido
    (nombra el juego; termina en punto); frase 2 opcional = promesa concreta del dato final ("Y el precio
    es lo mejor."), solo si ese dato está en el artículo; nunca "Y espera al último dato"; luego 2-3 frases cortas con los datos; el más sorprendente en la

@@ -142,11 +142,11 @@ reels:
   # reel programada y no se suma otro (4 reels en 15 min sacaron 0-1 vistas cada uno). Los posts no se tocan.
   separacion_min: 45
   # Consejo 08/12/2026 (retención 3,3 s de ~18 s): reels de 12-15 s = 32-40 palabras de voz.
-  # 14/12/2026 (decisión del usuario, "Prueba Reels de 10 s"): reels de ~10 s = 27-31 palabras de voz
-  # (el gancho visual acorta la 1ª frase y queda en ~23-29). Antes [32, 40].
+  # 14/12/2026 (decisión del usuario, "Prueba Reels de 10 s"): reels de ~10 s = 22-26 palabras de voz
+  # (prueba: 30 palabras con cifras = 14 s; 23 = 11,5 s). Antes [32, 40].
   # Gancho fijo desde el 14/12/2026: "visual" (frase corta tipo corte rápido). Informe del 14/12: visual 5,4 s
   # vistos y 57 vistas de media (10 reels) contra dato 2,8 s (64 reels). Se mide en el informe del 21/12.
-  palabras: [27, 31]
+  palabras: [22, 26]
   gancho: visual
 
 # Agente revisor visual (IA con visión gratis de Groq): descarta fotos con marcas de agua de otras páginas

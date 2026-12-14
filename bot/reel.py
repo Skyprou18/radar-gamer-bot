@@ -778,7 +778,7 @@ def crear(post: dict, foto: Image.Image | None, destino: Path, musica: Path | No
     from .writer import sin_promesa_vacia
     guion = sin_promesa_vacia((post.get("guion") or "").strip())
     post["guion"] = guion
-    if len(guion.split()) < 20:  # 14/12/2026: reels de ~10 s (27-31 palabras; con el gancho visual, ~23)
+    if len(guion.split()) < 16:  # 14/12/2026: reels de ~10 s (22-26 palabras; con el gancho visual, ~18)
         print("[info] La IA no dio guion suficiente para el Reel con voz.")
         return None
     fotos = []
