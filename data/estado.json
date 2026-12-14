@@ -6824,6 +6824,22 @@
       "facebook_id": "122108614455573128",
       "fecha": "2026-12-14 18:41 UTC",
       "instagram_id": "18173942965516734"
+    },
+    {
+      "tema": "spider-man",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797277166,
+      "hora_utc": 19,
+      "id": "https://www.hobbyconsolas.com/hobbycine/tu-amigo-vecino-spider-man-lanza-trailer-temporada-2-disney-con-llegada-venom_7073255_0.html",
+      "url": "https://www.hobbyconsolas.com/hobbycine/tu-amigo-vecino-spider-man-lanza-trailer-temporada-2-disney-con-llegada-venom_7073255_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Tu amigo y vecino Spider-Man lanza el tráiler de la temporada 2 en Disney+, con la llegada de Venom",
+      "titular": "Spider-Man estrena tráiler con Venom para temporada 2 en Disney+",
+      "facebook_id": "1469416036253963_122108673423573128",
+      "fecha": "2026-12-14 19:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7699,6 +7715,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797273734
+    },
+    "2026-12-14 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797277207
     }
   },
   "memes": [
