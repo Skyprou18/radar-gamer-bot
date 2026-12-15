@@ -6806,7 +6806,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797287852
+      "medido_ts": 1797302263
     },
     {
       "tema": "hollow knight",
@@ -6909,7 +6909,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797287852
+      "medido_ts": 1797302263
     },
     {
       "tema": "gta",
@@ -6959,7 +6959,31 @@
       "titulo_original": "Man finds houseplant growing inside his PS5 and his main worry is GTA 6",
       "titular": "Una planta se enreda en el ventilador del PS5 y el gamer solo piensa en GTA 6",
       "facebook_id": "1469416036253963_122108841351573128",
-      "fecha": "2026-12-15 01:38 UTC"
+      "fecha": "2026-12-15 01:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797302263
+    },
+    {
+      "tema": "elden ring",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797302427,
+      "hora_utc": 2,
+      "id": "2ee96311-d281-4a39-9ad1-31cf7a75c8c9",
+      "url": "https://www.ign.com/articles/elden-ring-is-finally-participating-in-xbox-disc-to-digital-program",
+      "fuente": "IGN",
+      "titulo_original": "Elden Ring Is Finally Participating in Xbox Disc to Digital Program",
+      "titular": "Elden Ring entra al programa disc‑to‑digital de Xbox",
+      "facebook_id": "122108866527573128",
+      "fecha": "2026-12-15 02:40 UTC",
+      "instagram_id": "18122393600095234"
     }
   ],
   "comentarios_vistos": [
@@ -7866,6 +7890,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797298750
+    },
+    "2026-12-15 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797302459
     }
   },
   "memes": [
