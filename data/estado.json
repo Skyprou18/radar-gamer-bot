@@ -7224,7 +7224,30 @@
       "titulo_original": "Halo Is Officially Getting a Movie, but Not in the Way We Expected",
       "titular": "Halo'd llega en 2027 con una comedia satírica sobre Bungie",
       "facebook_id": "1469416036253963_122109315363573128",
-      "fecha": "2026-12-15 21:38 UTC"
+      "fecha": "2026-12-15 21:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797374254
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797374473,
+      "hora_utc": 22,
+      "id": "twitch:ClearBetterDragonDoubleRainbow-2l-ap0Z-0IK9p2QV",
+      "url": "https://www.twitch.tv/vals_ai/clip/ClearBetterDragonDoubleRainbow-2l-ap0Z-0IK9p2QV",
+      "fuente": "Twitch (vals_ai)",
+      "titulo_original": "AI survives baby zombie and skeleton, then dies to fall damage",
+      "titular": "Vals_ai sobrevive a zombie bebé y esqueleto, muere al caer",
+      "facebook_id": "122109328725573128",
+      "fecha": "2026-12-15 22:41 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8187,6 +8210,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797370764
+    },
+    "2026-12-15 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797374507
     }
   },
   "memes": [
@@ -8836,6 +8864,11 @@
       "tipo": "twitch",
       "id": "PlausibleDarkLatteSoonerLater-rRJG83t9xa99BU-R",
       "ts": 1797187466
+    },
+    {
+      "tipo": "twitch",
+      "id": "ClearBetterDragonDoubleRainbow-2l-ap0Z-0IK9p2QV",
+      "ts": 1797374507
     }
   ],
   "huellas_imagenes": [
