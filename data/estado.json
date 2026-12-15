@@ -7077,7 +7077,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797352660
+      "medido_ts": 1797366822
     },
     {
       "tema": null,
@@ -7144,7 +7144,30 @@
       "titulo_original": "Best Buy Has the Legend of Zelda 40th Anniversary Edition Switch 2 Available via Invite",
       "titular": "Zelda 40 años llega a Switch 2: $519.99 solo con invitación",
       "facebook_id": "1469416036253963_122109280107573128",
-      "fecha": "2026-12-15 19:38 UTC"
+      "fecha": "2026-12-15 19:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797366822
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797366911,
+      "hora_utc": 20,
+      "id": "yt:hg8QTEOByds",
+      "url": "https://www.youtube.com/watch?v=hg8QTEOByds",
+      "fuente": "IGN",
+      "titulo_original": "Marvel Tokon: Fighting Souls - Official Doom, The Conqueror! Trailer",
+      "titular": "Marvel Tokon: Fighting Souls lanza su trailer oficial",
+      "facebook_id": "1469416036253963_122109297807573128",
+      "fecha": "2026-12-15 20:35 UTC"
     }
   ],
   "comentarios_vistos": [
