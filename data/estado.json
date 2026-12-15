@@ -7070,7 +7070,31 @@
       "titulo_original": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
       "titular": "Kerry King vetó bandas para The Chamber 106.6 y pudo haber excluido a Avenged Sevenfold",
       "facebook_id": "1469416036253963_122109177255573128",
-      "fecha": "2026-12-15 15:39 UTC"
+      "fecha": "2026-12-15 15:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797352660
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797352804,
+      "hora_utc": 16,
+      "id": "2000747",
+      "url": "https://www.gamespot.com/articles/007-first-light-is-now-included-with-prime-and-you-dont-need-a-console-or-high-end-pc-to-play-it/",
+      "fuente": "GameSpot",
+      "titulo_original": "007 First Light Is Now Included With Prime, And You Don’t Need A Console Or High-End PC To Play It",
+      "titular": "007 First Light gratis para Prime sin pagar más",
+      "facebook_id": "122109204393573128",
+      "fecha": "2026-12-15 16:40 UTC",
+      "instagram_id": "18128918638901515"
     }
   ],
   "comentarios_vistos": [
@@ -8002,6 +8026,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797349180
+    },
+    "2026-12-15 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797352839
     }
   },
   "memes": [
