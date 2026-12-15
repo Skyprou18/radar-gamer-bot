@@ -7112,6 +7112,23 @@
       "facebook_id": "122109235677573128",
       "fecha": "2026-12-15 17:39 UTC",
       "instagram_id": "18048339656842681"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797359100,
+      "hora_utc": 18,
+      "id": "yt:KkJ7-I_JqGc",
+      "url": "https://www.youtube.com/watch?v=KkJ7-I_JqGc",
+      "fuente": "Nintendo of America",
+      "titulo_original": "Fortnite – Winterfest Trailer – Nintendo Switch 2",
+      "titular": "TRÁILER: Fortnite Winterfest llega a Nintendo Switch 2",
+      "facebook_id": "122109253857573128",
+      "fecha": "2026-12-15 18:25 UTC",
+      "instagram_id": "17868297006693682"
     }
   ],
   "comentarios_vistos": [
@@ -8726,10 +8743,6 @@
   ],
   "clips_drive": [
     {
-      "id": "1TIzt-69Q1RzxJ9xrGkyh6GcD-ziGzOcH",
-      "ts": 1796747707
-    },
-    {
       "id": "18iY-78aZ1319P8nTtKczd9CG2fIZBAl8",
       "ts": 1796755182
     },
@@ -9076,6 +9089,10 @@
     {
       "id": "1oUUJn0q_Bbo3HUwrk756kd-Tf6SjT2Yj",
       "ts": 1797348306
+    },
+    {
+      "id": "11err7R-sBPA9duMtGS6bzPOmF4YzV7Lv",
+      "ts": 1797359100
     }
   ],
   "conversacion": [
