@@ -7038,6 +7038,23 @@
       "facebook_id": "122109149643573128",
       "fecha": "2026-12-15 14:39 UTC",
       "instagram_id": "18120464503832931"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797348306,
+      "hora_utc": 15,
+      "id": "yt:a3AYxlyyIWo",
+      "url": "https://www.youtube.com/watch?v=a3AYxlyyIWo",
+      "fuente": "IGN",
+      "titulo_original": "Monster Hunter Outlanders - Official Adventurer Introduction: Haze Trailer",
+      "titular": "Monster Hunter Outlanders revela a Haze en nuevo tráiler",
+      "facebook_id": "122109172407573128",
+      "fecha": "2026-12-15 15:25 UTC",
+      "instagram_id": "18150884968599628"
     }
   ],
   "comentarios_vistos": [
@@ -8983,6 +9000,10 @@
     {
       "id": "1AGyE1yPB8l_SMOxwbeL_NPD-Xg9j03uf",
       "ts": 1797345569
+    },
+    {
+      "id": "1oUUJn0q_Bbo3HUwrk756kd-Tf6SjT2Yj",
+      "ts": 1797348306
     }
   ],
   "conversacion": [
