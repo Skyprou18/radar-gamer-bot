@@ -7209,6 +7209,22 @@
       "facebook_id": "122109301197573128",
       "fecha": "2026-12-15 20:45 UTC",
       "instagram_id": "18404059267166304"
+    },
+    {
+      "tema": "halo",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797370722,
+      "hora_utc": 21,
+      "id": "https://www.polygon.com/halo-bungie-origin-movie-satirical-comedy/",
+      "url": "https://www.polygon.com/halo-bungie-origin-movie-satirical-comedy/",
+      "fuente": "Polygon",
+      "titulo_original": "Halo Is Officially Getting a Movie, but Not in the Way We Expected",
+      "titular": "Halo'd llega en 2027 con una comedia satírica sobre Bungie",
+      "facebook_id": "1469416036253963_122109315363573128",
+      "fecha": "2026-12-15 21:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8166,6 +8182,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797367268
+    },
+    "2026-12-15 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797370764
     }
   },
   "memes": [
