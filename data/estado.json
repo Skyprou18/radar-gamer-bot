@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "the witcher",
@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "fortnite",
@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "resident evil",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": null,
@@ -6314,7 +6314,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": null,
@@ -6371,7 +6371,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "halo",
@@ -6408,7 +6408,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": null,
@@ -6465,7 +6465,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "fortnite",
@@ -6505,7 +6505,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": null,
@@ -6544,7 +6544,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "the witcher",
@@ -6585,7 +6585,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": null,
@@ -6643,7 +6643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "halo",
@@ -6680,7 +6680,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "fortnite",
@@ -6703,7 +6703,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "fortnite",
@@ -6743,7 +6743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797279833
+      "medido_ts": 1797295059
     },
     {
       "tema": null,
@@ -6783,7 +6783,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797284257
+      "medido_ts": 1797295059
     },
     {
       "tema": "gta",
@@ -6841,12 +6841,12 @@
       "facebook_id": "1469416036253963_122108673423573128",
       "fecha": "2026-12-14 19:39 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1797279833
+      "puntos": 1,
+      "medido_ts": 1797295059
     },
     {
       "tema": "fortnite",
@@ -6869,7 +6869,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797280404
+      "medido_ts": 1797295059
     },
     {
       "tema": "fortnite",
@@ -6927,6 +6927,23 @@
       "facebook_id": "122108789361573128",
       "fecha": "2026-12-14 22:40 UTC",
       "instagram_id": "18032686514703732"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797295323,
+      "hora_utc": 0,
+      "id": "https://www.videogameschronicle.com/?p=254908",
+      "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/",
+      "fuente": "VGC",
+      "titulo_original": "Larian sets Divinity gameplay reveal, says it ‘makes Baldur’s Gate 3 look like a linear game’",
+      "titular": "90 minutos de gameplay de Divinity en PAX East",
+      "facebook_id": "122108822025573128",
+      "fecha": "2026-12-15 00:42 UTC",
+      "instagram_id": "18096684308698695"
     }
   ],
   "comentarios_vistos": [
@@ -7823,6 +7840,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797288053
+    },
+    "2026-12-15 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797295354
     }
   },
   "memes": [
@@ -8476,37 +8498,21 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1797172965,
-      "h": [
-        "2260634822479871",
-        "36523335787479023",
-        "148353939066887321"
-      ]
-    },
-    {
-      "ts": 1797201680,
-      "h": [
-        "17344505172590646259",
-        "1166556277585768703",
-        "6985330277964898528",
-        "434050065990883356"
-      ]
-    },
-    {
-      "ts": 1797208902,
-      "h": [
-        "4340410508801489980",
-        "2622905321483288064",
-        "8276926210097477880"
-      ]
-    },
-    {
       "ts": 1797216208,
       "h": [
         "379269729810579456",
         "291623598355704968",
         "14735989914940599549",
         "182333970798077926"
+      ]
+    },
+    {
+      "ts": 1797295323,
+      "h": [
+        "9349895595110156231",
+        "1773463997756479761",
+        "35667345373055",
+        "211094024063"
       ]
     }
   ],
