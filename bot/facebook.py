@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import os
+import time
 
 import requests
 
@@ -21,16 +22,46 @@ def _credenciales() -> tuple[str, str]:
     return page_id, token
 
 
+# Fallas pasajeras de Facebook (p. ej. 500 "An unexpected error has occurred", code=2, la noche del
+# 13/12/2026): se reintenta tras estas pausas (segundos) antes de rendirse. Errores normales (400,
+# token, permisos…) NO se reintentan.
+PAUSAS_REINTENTO = (30, 90)
+
+
+def _es_pasajero(status: int, err: dict) -> bool:
+    return status >= 500 or err.get("code") in (1, 2) or bool(err.get("is_transient"))
+
+
+def _rebobinar(archivos: dict | None) -> None:
+    """Vuelve al inicio los archivos abiertos para poder enviarlos otra vez en el reintento."""
+    for valor in (archivos or {}).values():
+        fh = valor[1] if isinstance(valor, tuple) and len(valor) > 1 else valor
+        if hasattr(fh, "seek"):
+            fh.seek(0)
+
+
 def _post(ruta: str, datos: dict, archivos: dict | None = None) -> dict:
-    resp = requests.post(f"{BASE}/{ruta}", data=datos, files=archivos, timeout=120)
-    cuerpo = resp.json() if resp.content else {}
-    if resp.status_code >= 400 or "error" in cuerpo:
-        err = cuerpo.get("error", {})
+    for intento in range(len(PAUSAS_REINTENTO) + 1):
+        _rebobinar(archivos)
+        resp = requests.post(f"{BASE}/{ruta}", data=datos, files=archivos, timeout=120)
+        try:
+            cuerpo = resp.json() if resp.content else {}
+        except ValueError:
+            cuerpo = {}
+        if resp.status_code < 400 and "error" not in cuerpo:
+            return cuerpo
+        err = cuerpo.get("error", {}) if isinstance(cuerpo, dict) else {}
+        if intento < len(PAUSAS_REINTENTO) and _es_pasajero(resp.status_code, err):
+            pausa = PAUSAS_REINTENTO[intento]
+            print(f"[aviso] Facebook respondió {resp.status_code} (code={err.get('code')}): falla pasajera, "
+                  f"reintento {intento + 1}/{len(PAUSAS_REINTENTO)} en {pausa} s.", flush=True)
+            time.sleep(pausa)
+            continue
         raise FacebookError(
             f"Facebook respondió {resp.status_code}: {err.get('message', resp.text)} "
             f"(code={err.get('code')}, subcode={err.get('error_subcode')})"
         )
-    return cuerpo
+    raise FacebookError("Facebook no respondió bien tras los reintentos.")
 
 
 def publicar(mensaje: str, enlace: str, archivo_imagen: str) -> str:
