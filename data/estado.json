@@ -7129,6 +7129,22 @@
       "facebook_id": "122109253857573128",
       "fecha": "2026-12-15 18:25 UTC",
       "instagram_id": "17868297006693682"
+    },
+    {
+      "tema": "zelda",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797363504,
+      "hora_utc": 19,
+      "id": "a742eb16-848b-48ad-a117-9122d5b77ade",
+      "url": "https://www.ign.com/articles/best-buy-has-the-legend-of-zelda-40th-anniversary-edition-switch-2-available-via-invite",
+      "fuente": "IGN",
+      "titulo_original": "Best Buy Has the Legend of Zelda 40th Anniversary Edition Switch 2 Available via Invite",
+      "titular": "Zelda 40 años llega a Switch 2: $519.99 solo con invitación",
+      "facebook_id": "1469416036253963_122109280107573128",
+      "fecha": "2026-12-15 19:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8076,6 +8092,11 @@
       "ok": true,
       "ts": 1797359855,
       "detalle": "sustituida por un reel de hace 12 min"
+    },
+    "2026-12-15 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797363543
     }
   },
   "memes": [
