@@ -26,6 +26,8 @@ publicacion:
   historias: true
   # Historias sin foto real (con el fondo/logo de Radar Gamer). Desde el 15/12/2026 (decisión del usuario): no.
   historias_sin_foto: false
+  # Posts del muro sin foto real (solo el fondo/logo de Radar Gamer). Desde el 15/12/2026 (decisión del usuario): no.
+  posts_sin_foto: false
   # Noticias de tráiler, evento, pase de batalla…: el post es un REEL nativo.
   # Usa el tráiler oficial de la tienda de Steam si el juego está allí; si no, un Reel propio animado.
   reels: true

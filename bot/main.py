@@ -773,6 +773,15 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
         _SIN_REEL.add(noticia.url)
         return SIN_REEL
 
+    if (hacer_post and not reel and imagen.ULTIMA_CON_FONDO_MARCA
+            and not config["publicacion"].get("posts_sin_foto", False)):
+        # Decisión del usuario (15/12/2026): sin foto real el post del muro era solo el fondo con el logo
+        # de Radar Gamer. Ya no se publica (mejor no publicar noticia en esa franja). Reels igual.
+        print("[info] Sin foto real de la noticia: no se publica (solo saldría el logo de Radar Gamer).")
+        if todo:
+            _TODO_SIN_REEL.append(True)  # modo Todo: el reel de respaldo sigue saliendo
+        return 0
+
     # 2) Historia: vídeo vertical con música (si falla el vídeo, historia con foto)
     historia_img, historia_mp4 = None, None
     if (archivo and hacer_historia and imagen.ULTIMA_CON_FONDO_MARCA
