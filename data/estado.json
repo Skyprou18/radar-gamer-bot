@@ -7192,6 +7192,23 @@
       "facebook_id": "122109299541573128",
       "fecha": "2026-12-15 20:40 UTC",
       "instagram_id": "18024966203991301"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797367548,
+      "hora_utc": 20,
+      "id": "yt:hg8QTEOByds",
+      "url": "https://www.youtube.com/watch?v=hg8QTEOByds",
+      "fuente": "IGN",
+      "titulo_original": "Marvel Tokon: Fighting Souls - Official Doom, The Conqueror! Trailer",
+      "titular": "OFICIAL: Marvel Tokon: Fighting Souls revela su trailer",
+      "facebook_id": "122109301197573128",
+      "fecha": "2026-12-15 20:45 UTC",
+      "instagram_id": "18404059267166304"
     }
   ],
   "comentarios_vistos": [
@@ -8822,18 +8839,6 @@
   ],
   "clips_drive": [
     {
-      "id": "18iY-78aZ1319P8nTtKczd9CG2fIZBAl8",
-      "ts": 1796755182
-    },
-    {
-      "id": "1nVv0qTRIZ6a9RevZGYf4k7jSaRoxfToL",
-      "ts": 1796757275
-    },
-    {
-      "id": "1BWuT7sNto658OsGcpu9WEhtslS9HxPxY",
-      "ts": 1796762707
-    },
-    {
       "id": "1vOhCCk50Y7ASL3UzJRSvMC19NnGjGAMJ",
       "ts": 1796809801
     },
@@ -9172,6 +9177,10 @@
     {
       "id": "11err7R-sBPA9duMtGS6bzPOmF4YzV7Lv",
       "ts": 1797359100
+    },
+    {
+      "id": "17oUpYfmdbcV8cKYT9raljQdIM1E0p-mt",
+      "ts": 1797367548
     }
   ],
   "conversacion": [
