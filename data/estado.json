@@ -7055,6 +7055,22 @@
       "facebook_id": "122109172407573128",
       "fecha": "2026-12-15 15:25 UTC",
       "instagram_id": "18150884968599628"
+    },
+    {
+      "tema": "grand theft auto",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 1,
+      "gancho_tipo": null,
+      "ts": 1797349143,
+      "hora_utc": 15,
+      "id": "g9rCwMWzqtY5ah852zVStd",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-6s-metal-radio-station-cohost-vetoed-bands-one-of-which-may-have-been-avenged-sevenfold-i-hate-this-f-king-band/",
+      "fuente": "PC Gamer",
+      "titulo_original": "Grand Theft Auto 6's metal radio station cohost vetoed bands, one of which may have been Avenged Sevenfold: 'I hate this 'f**king band'",
+      "titular": "Kerry King vetó bandas para The Chamber 106.6 y pudo haber excluido a Avenged Sevenfold",
+      "facebook_id": "1469416036253963_122109177255573128",
+      "fecha": "2026-12-15 15:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -7981,6 +7997,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797345608
+    },
+    "2026-12-15 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797349180
     }
   },
   "memes": [
