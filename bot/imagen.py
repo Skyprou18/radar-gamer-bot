@@ -25,6 +25,10 @@ CIAN = (34, 211, 238)
 ROSA = (255, 46, 136)
 BLANCO = (245, 250, 255)
 
+# True si la última imagen creada con crear_imagen() no tenía foto real y usa el fondo de la marca
+# (main.py no hace historia con esas: se ven como solo el logo de Radar Gamer)
+ULTIMA_CON_FONDO_MARCA = False
+
 USER_AGENT = "Mozilla/5.0 (compatible; GamingNewsBot/1.0)"
 MAX_BYTES = 12 * 1024 * 1024
 _OG_RE = re.compile(
@@ -436,6 +440,8 @@ def crear_imagen(titular: str, fuente_noticia: str, url_noticia: str, imagen_rss
     `foto`: si ya se descargó con obtener_foto(), se pasa aquí para no descargarla dos veces."""
     if foto is None and not sin_foto:  # sin_foto: la foto de la noticia ya se rechazó (marca de agua…)
         foto = _foto_de_la_noticia(imagen_rss, url_noticia)
+    global ULTIMA_CON_FONDO_MARCA
+    ULTIMA_CON_FONDO_MARCA = foto is None
     if foto is None:
         print("[info] La noticia no trae imagen utilizable: uso el fondo de Radar Gamer.")
     if estilo != "clasico":

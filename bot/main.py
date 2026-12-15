@@ -775,6 +775,12 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
 
     # 2) Historia: vídeo vertical con música (si falla el vídeo, historia con foto)
     historia_img, historia_mp4 = None, None
+    if (archivo and hacer_historia and imagen.ULTIMA_CON_FONDO_MARCA
+            and not config["publicacion"].get("historias_sin_foto", False)):
+        # Decisión del usuario (15/12/2026): sin foto real la historia era solo el logo de Radar Gamer
+        # y se veía fea. Esas historias ya no se publican (el post y el reel siguen igual).
+        print("[info] Sin foto real de la noticia: no se hace historia (solo saldría el logo de Radar Gamer).")
+        hacer_historia = False
     if archivo and hacer_historia:
         if not hacer_post:
             aviso = "SÍGUENOS PARA MÁS NOTICIAS"
