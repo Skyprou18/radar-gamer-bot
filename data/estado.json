@@ -5910,7 +5910,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "xqc",
@@ -5950,7 +5950,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "hollow knight",
@@ -5986,7 +5986,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": null,
@@ -6026,7 +6026,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": null,
@@ -6097,7 +6097,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "the witcher",
@@ -6137,7 +6137,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "fortnite",
@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "resident evil",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": null,
@@ -6314,7 +6314,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": null,
@@ -6371,7 +6371,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "halo",
@@ -6408,7 +6408,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": null,
@@ -6465,7 +6465,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "fortnite",
@@ -6505,7 +6505,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": null,
@@ -6544,7 +6544,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "the witcher",
@@ -6585,7 +6585,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": null,
@@ -6643,7 +6643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "halo",
@@ -6680,7 +6680,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "fortnite",
@@ -6703,7 +6703,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "fortnite",
@@ -6743,7 +6743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": null,
@@ -6783,7 +6783,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "gta",
@@ -6846,7 +6846,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "fortnite",
@@ -6869,7 +6869,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797295059
+      "medido_ts": 1797309452
     },
     {
       "tema": "fortnite",
@@ -6996,7 +6996,31 @@
       "titulo_original": "Xbox says players are being ‘incorrectly suspended’ after earning GTA 6 achievement with swearing in its title",
       "titular": "¿Debería Xbox levantar la suspensión por logros con palabras ofensivas?",
       "facebook_id": "1469416036253963_122108885577573128",
-      "fecha": "2026-12-15 03:37 UTC"
+      "fecha": "2026-12-15 03:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797309452
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797309563,
+      "hora_utc": 4,
+      "id": "https://tierragamer.com/?p=767536",
+      "url": "https://tierragamer.com/noticias/videojuegos/fortnite-babymetal-metal-nite-concierto-fecha/",
+      "fuente": "TierraGamer",
+      "titulo_original": "Fortnite tendrá un concierto gratuito de BABYMETAL: fecha y detalles de METAL NITE",
+      "titular": "Fortnite trae concierto gratuito de BABYMETAL el 19 de diciembre",
+      "facebook_id": "122108916165573128",
+      "fecha": "2026-12-15 04:39 UTC",
+      "instagram_id": "18007949361008460"
     }
   ],
   "comentarios_vistos": [
@@ -7913,6 +7937,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797305867
+    },
+    "2026-12-15 04:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797309594
     }
   },
   "memes": [
