@@ -7368,7 +7368,31 @@
       "titulo_original": "IShowSpeed reveals Japanese bullet train-inspired shoes & they’re selling out fast",
       "titular": "300 pares de zapatillas IShowSpeed inspiradas en tren bala",
       "facebook_id": "1469416036253963_122109675549573128",
-      "fecha": "2026-12-16 15:38 UTC"
+      "fecha": "2026-12-16 15:38 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1797439054
+    },
+    {
+      "tema": "kai cenat",
+      "formato": "reel con voz + clip de Twitch · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797439403,
+      "hora_utc": 16,
+      "id": "https://www.dexerto.com/twitch/kai-cenat-says-robert-downey-jr-made-him-think-he-was-being-recruited-to-play-miles-morales-in-mcu-3437235/",
+      "url": "https://www.dexerto.com/twitch/kai-cenat-says-robert-downey-jr-made-him-think-he-was-being-recruited-to-play-miles-morales-in-mcu-3437235/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Kai Cenat says Robert Downey Jr. made him think he was being recruited to play Miles Morales in MCU",
+      "titular": "Kai Cenat cree que Robert Downey Jr. le ofreció el papel de Miles Morales",
+      "facebook_id": "122109696135573128",
+      "fecha": "2026-12-16 16:43 UTC",
+      "instagram_id": "17938836081147053"
     }
   ],
   "comentarios_vistos": [
@@ -8375,6 +8399,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797435545
+    },
+    "2026-12-16 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797439438
     }
   },
   "memes": [
@@ -9064,6 +9093,16 @@
         "217130762277974784",
         "16158986762833688567",
         "1736169116883980032"
+      ]
+    },
+    {
+      "ts": 1797439403,
+      "h": [
+        "16195156470960847679",
+        "292197518123467263",
+        "3472328158923462672",
+        "16628367104067764224",
+        "580840551166801944"
       ]
     }
   ],
