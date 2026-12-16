@@ -7231,7 +7231,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797374254
+      "medido_ts": 1797388649
     },
     {
       "tema": null,
@@ -7282,6 +7282,23 @@
       "facebook_id": "122109370215573128",
       "fecha": "2026-12-16 01:39 UTC",
       "instagram_id": "18004015727823268"
+    },
+    {
+      "tema": "overwatch",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797388945,
+      "hora_utc": 2,
+      "id": "https://kotaku.com/?p=2001009415",
+      "url": "https://kotaku.com/overwatch-tracer-wedding-proposal-emily-girlfriend-sierra-gay-lgbtq-pride-2001009415",
+      "fuente": "Kotaku",
+      "titulo_original": "Overwatch Says ‘Love Wins’ As Tracer Gets Engaged And A New Hero Comes Out As Queer",
+      "titular": "Tracer se compromete y Overwatch confirma a Sierra como heroína queer",
+      "facebook_id": "122109393171573128",
+      "fecha": "2026-12-16 02:42 UTC",
+      "instagram_id": "18115831991621703"
     }
   ],
   "comentarios_vistos": [
@@ -7323,7 +7340,8 @@
     "122099018835573128_1879053583521452",
     "122099012211573128_1827204655198332",
     "122098989885573128_1699707261496638",
-    "18199183219397148"
+    "18199183219397148",
+    "122109280107573128_1820053680123274"
   ],
   "franjas": {
     "2026-12-02 20:37|reel": {
@@ -8259,6 +8277,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797385254
+    },
+    "2026-12-16 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797388976
     }
   },
   "memes": [
@@ -8917,20 +8940,19 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1797295323,
-      "h": [
-        "9349895595110156231",
-        "1773463997756479761",
-        "35667345373055",
-        "211094024063"
-      ]
-    },
-    {
       "ts": 1797381628,
       "h": [
         "582719964800695356",
         "66708513503168707",
         "1410632818700268351"
+      ]
+    },
+    {
+      "ts": 1797388945,
+      "h": [
+        "27316413075760",
+        "2174688967689508872",
+        "1012760194839087359"
       ]
     }
   ],
