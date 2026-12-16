@@ -7431,7 +7431,31 @@
       "titulo_original": "Yooka-Laylee and the Impossible Lair: Definitive Edition – Launch Trailer – Nintendo Switch 2",
       "titular": "Nintendo muestra el tráiler de Yooka‑Laylee Definitive para Switch 2",
       "facebook_id": "1469416036253963_122109728421573128",
-      "fecha": "2026-12-16 18:16 UTC"
+      "fecha": "2026-12-16 18:16 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797445397
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797445533,
+      "hora_utc": 18,
+      "id": "yt:frr6b9WaZoM",
+      "url": "https://www.youtube.com/watch?v=frr6b9WaZoM",
+      "fuente": "Nintendo of America",
+      "titulo_original": "Yooka-Laylee and the Impossible Lair: Definitive Edition – Launch Trailer – Nintendo Switch 2",
+      "titular": "Yooka-Laylee: Definitive Edition llega a Switch 2 con nuevo tráiler",
+      "facebook_id": "122109730659573128",
+      "fecha": "2026-12-16 18:25 UTC",
+      "instagram_id": "18135918721831475"
     }
   ],
   "comentarios_vistos": [
@@ -9494,6 +9518,10 @@
     {
       "id": "1bylRRlKTdsSwEwfoVr_3_bA8uwIO5Gt7",
       "ts": 1797432190
+    },
+    {
+      "id": "1kQzI8LIxCOsxJJ1Z-LOBM0lxwDbxzQT8",
+      "ts": 1797445533
     }
   ],
   "conversacion": [
