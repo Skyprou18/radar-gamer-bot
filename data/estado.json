@@ -7508,7 +7508,31 @@
       "titulo_original": "GTA 6 streamer mods Twitch chat to send him on missions and facetime him",
       "titular": "GTA 6: Twitch chat controla misiones y videollamadas en PS5",
       "facebook_id": "1469416036253963_122109833091573128",
-      "fecha": "2026-12-16 21:40 UTC"
+      "fecha": "2026-12-16 21:40 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797460650
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797460971,
+      "hora_utc": 22,
+      "id": "https://www.nintendolife.com/#article-210712",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-gets-a-final-release-date-in-new-trailer",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Mega Man: Dual Override Gets A Final Release Date In New Trailer",
+      "titular": "Mega Man: Dual Override sale el 23 de abril 2027",
+      "facebook_id": "122109847497573128",
+      "fecha": "2026-12-16 22:42 UTC",
+      "instagram_id": "17883543081564955"
     }
   ],
   "comentarios_vistos": [
@@ -8546,6 +8570,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797457272
+    },
+    "2026-12-16 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797461005
     }
   },
   "memes": [
