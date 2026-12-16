@@ -6371,7 +6371,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "halo",
@@ -6408,7 +6408,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -6465,7 +6465,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "fortnite",
@@ -6505,7 +6505,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -6544,7 +6544,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "the witcher",
@@ -6585,7 +6585,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -6643,7 +6643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "halo",
@@ -6680,7 +6680,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "fortnite",
@@ -6703,7 +6703,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "fortnite",
@@ -6743,7 +6743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -6783,7 +6783,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "gta",
@@ -6806,7 +6806,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "hollow knight",
@@ -6846,7 +6846,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "fortnite",
@@ -6869,7 +6869,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "fortnite",
@@ -6909,7 +6909,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "gta",
@@ -6966,7 +6966,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "elden ring",
@@ -7003,7 +7003,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "fortnite",
@@ -7077,7 +7077,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -7151,7 +7151,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -7174,7 +7174,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -7231,7 +7231,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -7318,7 +7318,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": "hollow knight",
@@ -7415,7 +7415,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797444841
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -7438,7 +7438,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797445397
+      "medido_ts": 1797457050
     },
     {
       "tema": null,
@@ -7493,6 +7493,22 @@
       "facebook_id": "122109807027573128",
       "fecha": "2026-12-16 20:45 UTC",
       "instagram_id": "18021480143974602"
+    },
+    {
+      "tema": "twitch",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797457235,
+      "hora_utc": 21,
+      "id": "https://www.dexerto.com/gta/gta-6-streamer-mods-twitch-chat-to-send-him-on-missions-and-facetime-him-3437346/",
+      "url": "https://www.dexerto.com/gta/gta-6-streamer-mods-twitch-chat-to-send-him-on-missions-and-facetime-him-3437346/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "GTA 6 streamer mods Twitch chat to send him on missions and facetime him",
+      "titular": "GTA 6: Twitch chat controla misiones y videollamadas en PS5",
+      "facebook_id": "1469416036253963_122109833091573128",
+      "fecha": "2026-12-16 21:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8525,6 +8541,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797453985
+    },
+    "2026-12-16 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797457272
     }
   },
   "memes": [
