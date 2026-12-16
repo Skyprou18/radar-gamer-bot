@@ -7265,6 +7265,23 @@
       "facebook_id": "122109353931573128",
       "fecha": "2026-12-16 00:40 UTC",
       "instagram_id": "18106609058645101"
+    },
+    {
+      "tema": "resident evil",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "geek",
+      "nota_visual": 9,
+      "gancho_tipo": "visual",
+      "ts": 1797385186,
+      "hora_utc": 1,
+      "id": "https://www.3djuegos.com/manga-anime/noticias/30-anos-despues-resident-evil-contara-historia-su-zombi-emblematico-serie-animacion-creadores-jujutsu-kaisen",
+      "url": "https://www.3djuegos.com/manga-anime/noticias/30-anos-despues-resident-evil-contara-historia-su-zombi-emblematico-serie-animacion-creadores-jujutsu-kaisen",
+      "fuente": "3DJuegos",
+      "titulo_original": "Más de 30 años después, Resident Evil contará la historia de su zombi más emblemático en una serie de animación con los creadores de Jujutsu Kaisen",
+      "titular": "Resident Evil lanza antología de 9 episodios sobre su zombi icónico",
+      "facebook_id": "122109370215573128",
+      "fecha": "2026-12-16 01:39 UTC",
+      "instagram_id": "18004015727823268"
     }
   ],
   "comentarios_vistos": [
@@ -8237,6 +8254,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797381657
+    },
+    "2026-12-16 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797385254
     }
   },
   "memes": [
