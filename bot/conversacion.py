@@ -314,6 +314,11 @@ def debate(config: dict, estado: dict, prueba: bool) -> bool:
     destino = pagina.datos_dir() / "conversacion_debate.jpg"
     if foto is not None:  # diseño propio de conversación: que no parezca otra noticia en el feed
         archivo = _imagen_caja(foto, pregunta, destino, pastilla="DEBATE")
+    elif not config.get("publicacion", {}).get("posts_sin_foto", False):
+        # Decisión del usuario (15/12/2026): sin foto el debate era solo el fondo con el logo de Radar Gamer.
+        # No se publica; la franja prueba nostalgia y, si tampoco, una noticia normal.
+        print("[info] Debate: la noticia no trae foto (solo saldría el logo de Radar Gamer); no se publica.")
+        return False
     else:
         archivo = imagen.crear_imagen(pregunta, p.get("fuente") or "", p["url"], None, "DEBATE",
                                       destino=destino, sin_foto=True)
