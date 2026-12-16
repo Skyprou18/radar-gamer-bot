@@ -8472,6 +8472,12 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797442767
+    },
+    "2026-12-16 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797446250,
+      "detalle": "sustituida por un reel de hace 11 min"
     }
   },
   "memes": [
