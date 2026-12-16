@@ -7353,6 +7353,22 @@
       "facebook_id": "122109649395573128",
       "fecha": "2026-12-16 14:43 UTC",
       "instagram_id": "18101086115507190"
+    },
+    {
+      "tema": "ishowspeed",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797435506,
+      "hora_utc": 15,
+      "id": "https://www.dexerto.com/youtube/ishowspeed-reveals-japanese-bullet-train-inspired-shoes-theyre-selling-out-fast-3437255/",
+      "url": "https://www.dexerto.com/youtube/ishowspeed-reveals-japanese-bullet-train-inspired-shoes-theyre-selling-out-fast-3437255/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "IShowSpeed reveals Japanese bullet train-inspired shoes & they’re selling out fast",
+      "titular": "300 pares de zapatillas IShowSpeed inspiradas en tren bala",
+      "facebook_id": "1469416036253963_122109675549573128",
+      "fecha": "2026-12-16 15:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8354,6 +8370,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797432221
+    },
+    "2026-12-16 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797435545
     }
   },
   "memes": [
