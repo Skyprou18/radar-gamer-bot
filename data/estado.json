@@ -6177,7 +6177,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "fortnite",
@@ -6217,7 +6217,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "resident evil",
@@ -6257,7 +6257,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": null,
@@ -6314,7 +6314,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": null,
@@ -6371,7 +6371,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "halo",
@@ -6408,7 +6408,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": null,
@@ -6465,7 +6465,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "fortnite",
@@ -6505,7 +6505,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": null,
@@ -6544,7 +6544,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "the witcher",
@@ -6585,7 +6585,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": null,
@@ -6643,7 +6643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "halo",
@@ -6680,7 +6680,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "fortnite",
@@ -6703,7 +6703,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "fortnite",
@@ -6743,7 +6743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": null,
@@ -6783,7 +6783,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "gta",
@@ -6806,7 +6806,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "hollow knight",
@@ -6846,7 +6846,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "fortnite",
@@ -6869,7 +6869,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "fortnite",
@@ -6909,7 +6909,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "gta",
@@ -6966,7 +6966,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "elden ring",
@@ -7003,7 +7003,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": "fortnite",
@@ -7077,7 +7077,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": null,
@@ -7146,12 +7146,12 @@
       "facebook_id": "1469416036253963_122109280107573128",
       "fecha": "2026-12-15 19:38 UTC",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1797381462
+      "puntos": 3,
+      "medido_ts": 1797395852
     },
     {
       "tema": null,
@@ -7174,7 +7174,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797381462
+      "medido_ts": 1797395852
     },
     {
       "tema": null,
@@ -7311,7 +7311,31 @@
       "titulo_original": "Super Mario Sunshine",
       "titular": "¿TE ACUERDAS DE SUPER MARIO SUNSHINE?",
       "facebook_id": "1469416036253963_122109404529573128",
-      "fecha": "2026-12-16 03:37 UTC"
+      "fecha": "2026-12-16 03:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797395852
+    },
+    {
+      "tema": "hollow knight",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797396501,
+      "hora_utc": 4,
+      "id": "https://www.hobbyconsolas.com/videojuegos/los-jugadores-han-descubierto-una-pista-sobre-proximo-dlc-hollow-knight-silksong-todo-apunta-cierto-asesino-acero_7073941_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/los-jugadores-han-descubierto-una-pista-sobre-proximo-dlc-hollow-knight-silksong-todo-apunta-cierto-asesino-acero_7073941_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Los jugadores han descubierto una pista sobre el próximo DLC de Hollow Knight: Silksong, y todo apunta a cierto asesino de acero",
+      "titular": "Hollow Knight Silksong apunta al asesino de acero en su próximo DLC",
+      "facebook_id": "122109436635573128",
+      "fecha": "2026-12-16 04:48 UTC",
+      "instagram_id": "18141118987640140"
     }
   ],
   "comentarios_vistos": [
@@ -8300,6 +8324,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797392262
+    },
+    "2026-12-16 04:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797396535
     }
   },
   "memes": [
@@ -8971,6 +9000,16 @@
         "27316413075760",
         "2174688967689508872",
         "1012760194839087359"
+      ]
+    },
+    {
+      "ts": 1797396501,
+      "h": [
+        "1734046398454759167",
+        "12713908863358956016",
+        "212145093534711",
+        "15167692777953957022",
+        "18446317722445283328"
       ]
     }
   ],
