@@ -7393,6 +7393,22 @@
       "facebook_id": "122109696135573128",
       "fecha": "2026-12-16 16:43 UTC",
       "instagram_id": "17938836081147053"
+    },
+    {
+      "tema": "gta",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797442721,
+      "hora_utc": 17,
+      "id": "VuvuWZKBAvHKe5qoGiqaXU",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/during-the-avengers-doomsday-press-tour-anthony-mackie-revealed-that-he-had-gta-6-months-before-it-came-out/",
+      "fuente": "PC Gamer",
+      "titulo_original": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+      "titular": "Anthony Mackie jugó GTA 6 meses antes de su lanzamiento",
+      "facebook_id": "1469416036253963_122109717093573128",
+      "fecha": "2026-12-16 17:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8404,6 +8420,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797439438
+    },
+    "2026-12-16 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797442767
     }
   },
   "memes": [
