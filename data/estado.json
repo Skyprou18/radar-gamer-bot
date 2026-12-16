@@ -7375,7 +7375,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797439054
+      "medido_ts": 1797453462
     },
     {
       "tema": "kai cenat",
@@ -7468,7 +7468,31 @@
       "titulo_original": "Ofertas del día",
       "titular": "Ofertas del día",
       "facebook_id": "1469416036253963_122109755169573128",
-      "fecha": "2026-12-16 19:37 UTC"
+      "fecha": "2026-12-16 19:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797453462
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797453953,
+      "hora_utc": 20,
+      "id": "steam:3065800:2026-12-16",
+      "url": "https://store.steampowered.com/app/3065800/",
+      "fuente": "Steam",
+      "titulo_original": "Marathon",
+      "titular": "Marathon 50% OFF",
+      "facebook_id": "122109807027573128",
+      "fecha": "2026-12-16 20:45 UTC",
+      "instagram_id": "18021480143974602"
     }
   ],
   "comentarios_vistos": [
@@ -8496,6 +8520,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797449870
+    },
+    "2026-12-16 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797453985
     }
   },
   "memes": [
@@ -9150,6 +9179,11 @@
       "tipo": "twitch",
       "id": "ClearBetterDragonDoubleRainbow-2l-ap0Z-0IK9p2QV",
       "ts": 1797374507
+    },
+    {
+      "tipo": "steam",
+      "id": "3065800",
+      "ts": 1797453985
     }
   ],
   "huellas_imagenes": [
@@ -9195,6 +9229,14 @@
         "3472328158923462672",
         "16628367104067764224",
         "580840551166801944"
+      ]
+    },
+    {
+      "ts": 1797453953,
+      "h": [
+        "16780659536783507591",
+        "570711481454351",
+        "16999807740024461320"
       ]
     }
   ],
