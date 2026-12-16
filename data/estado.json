@@ -7456,6 +7456,19 @@
       "facebook_id": "122109730659573128",
       "fecha": "2026-12-16 18:25 UTC",
       "instagram_id": "18135918721831475"
+    },
+    {
+      "formato": "conversacion:ofertas",
+      "tema": "ofertas",
+      "ts": 1797449870,
+      "hora_utc": 19,
+      "id": "conversacion:ofertas:2026-12-16",
+      "url": "https://store.steampowered.com/specials",
+      "fuente": "Steam",
+      "titulo_original": "Ofertas del día",
+      "titular": "Ofertas del día",
+      "facebook_id": "1469416036253963_122109755169573128",
+      "fecha": "2026-12-16 19:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8478,6 +8491,11 @@
       "ok": true,
       "ts": 1797446250,
       "detalle": "sustituida por un reel de hace 11 min"
+    },
+    "2026-12-16 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797449870
     }
   },
   "memes": [
@@ -9635,6 +9653,21 @@
       "formato": "nostalgia",
       "id": "Super Mario Sunshine",
       "ts": 1797392262
+    },
+    {
+      "formato": "ofertas",
+      "id": "1149460",
+      "ts": 1797449870
+    },
+    {
+      "formato": "ofertas",
+      "id": "3065800",
+      "ts": 1797449870
+    },
+    {
+      "formato": "ofertas",
+      "id": "3764200",
+      "ts": 1797449870
     }
   ]
 }
