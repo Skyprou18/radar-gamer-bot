@@ -7706,7 +7706,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797531237
+      "medido_ts": 1797543448
     },
     {
       "tema": null,
@@ -7761,6 +7761,22 @@
       "facebook_id": "122110279851573128",
       "fecha": "2026-12-17 20:40 UTC",
       "instagram_id": "18028941224932686"
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 7,
+      "gancho_tipo": null,
+      "ts": 1797543565,
+      "hora_utc": 21,
+      "id": "2004965",
+      "url": "https://www.gamespot.com/articles/sony-is-in-no-rush-for-ps6-as-it-says-ps5-is-doing-very-well/",
+      "fuente": "GameSpot",
+      "titulo_original": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
+      "titular": "Sony asegura que PS5 sigue fuerte y descarta prisa por PS6",
+      "facebook_id": "1469416036253963_122110293723573128",
+      "fecha": "2026-12-17 21:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8839,6 +8855,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797540090
+    },
+    "2026-12-17 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797543603
     }
   },
   "memes": [
