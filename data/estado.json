@@ -7515,7 +7515,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797460650
+      "medido_ts": 1797471454
     },
     {
       "tema": null,
@@ -7550,6 +7550,22 @@
       "facebook_id": "122109871215573128",
       "fecha": "2026-12-17 00:43 UTC",
       "instagram_id": "18092019887326480"
+    },
+    {
+      "tema": "pokemon",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1797471534,
+      "hora_utc": 1,
+      "id": "vandal/noticias/2026350015",
+      "url": "https://vandal.elespanol.com/noticia/2026350015/el-fondo-de-inversion-publica-de-arabia-saudi-combinara-electronic-arts-con-la-empresa-de-pokemon-go/",
+      "fuente": "Vandal",
+      "titulo_original": "El Fondo de Inversión Pública de Arabia Saudí combinará Electronic Arts con la empresa de Pokémon GO",
+      "titular": "PIF crea Savvy Entertainment con EA y Pokémon GO",
+      "facebook_id": "1469416036253963_122109891393573128",
+      "fecha": "2026-12-17 01:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8572,6 +8588,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797468268
+    },
+    "2026-12-17 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797471573
     }
   },
   "memes": [
