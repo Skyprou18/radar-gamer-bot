@@ -7590,6 +7590,19 @@
       "facebook_id": "122109899049573128",
       "fecha": "2026-12-17 02:25 UTC",
       "instagram_id": "17921608536520788"
+    },
+    {
+      "formato": "conversacion:debate",
+      "tema": "debate",
+      "ts": 1797478659,
+      "hora_utc": 3,
+      "id": "conversacion:debate:https://www.dexerto.com/gaming/youtubers-rare-1000-cyberpunk-2077-ssd-thrown-away-after-being-sent-for-repair-3437145/",
+      "url": "https://www.dexerto.com/gaming/youtubers-rare-1000-cyberpunk-2077-ssd-thrown-away-after-being-sent-for-repair-3437145/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "YouTuber’s rare $1000 Cyberpunk 2077 SSD thrown away after being sent for repair",
+      "titular": "¿Vale la pena pagar casi mil dólares por un SSD edición limitada?",
+      "facebook_id": "1469416036253963_122109941331573128",
+      "fecha": "2026-12-17 03:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8623,6 +8636,11 @@
       "ok": true,
       "ts": 1797475058,
       "detalle": "sustituida por un reel de hace 12 min"
+    },
+    "2026-12-17 03:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797478659
     }
   },
   "memes": [
@@ -9813,6 +9831,11 @@
       "formato": "ofertas",
       "id": "3764200",
       "ts": 1797449870
+    },
+    {
+      "formato": "debate",
+      "id": "https://www.dexerto.com/gaming/youtubers-rare-1000-cyberpunk-2077-ssd-thrown-away-after-being-sent-for-repair-3437145/",
+      "ts": 1797478659
     }
   ]
 }
