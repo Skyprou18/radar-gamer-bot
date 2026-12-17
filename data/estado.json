@@ -7707,6 +7707,23 @@
       },
       "puntos": 0,
       "medido_ts": 1797531237
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797533216,
+      "hora_utc": 18,
+      "id": "twitch:SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
+      "url": "https://www.twitch.tv/garek/clip/SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
+      "fuente": "Twitch (Garek)",
+      "titulo_original": "Harry asks about Goldie's new weight",
+      "titular": "Garek pregunta a Harry sobre el nuevo peso de Goldie",
+      "facebook_id": "122110251363573128",
+      "fecha": "2026-12-17 18:46 UTC",
+      "instagram_id": "18012799455005963"
     }
   ],
   "comentarios_vistos": [
@@ -8770,6 +8787,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797529233
+    },
+    "2026-12-17 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797533250
     }
   },
   "memes": [
@@ -9434,6 +9456,11 @@
       "tipo": "steam",
       "id": "3764200",
       "ts": 1797468268
+    },
+    {
+      "tipo": "twitch",
+      "id": "SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
+      "ts": 1797533250
     }
   ],
   "huellas_imagenes": [
