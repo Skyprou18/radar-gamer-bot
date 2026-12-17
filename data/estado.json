@@ -7644,6 +7644,22 @@
       "facebook_id": "122110157457573128",
       "fecha": "2026-12-17 14:39 UTC",
       "instagram_id": "17887582449533991"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797522153,
+      "hora_utc": 15,
+      "id": "vandal/noticias/2026351032",
+      "url": "https://vandal.elespanol.com/noticia/2026351032/gta-6-ya-tiene-un-speedrun-de-menos-de-24-horas-casi-un-mes-desde-su-lanzamiento/",
+      "fuente": "Vandal",
+      "titulo_original": "GTA 6 ya tiene un speedrun de menos de 24 horas casi un mes desde su lanzamiento",
+      "titular": "GTA 6 rompe récord de speedrun en 21h 38m",
+      "facebook_id": "1469416036253963_122110189071573128",
+      "fecha": "2026-12-17 15:42 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8692,6 +8708,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797518411
+    },
+    "2026-12-17 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797522196
     }
   },
   "memes": [
