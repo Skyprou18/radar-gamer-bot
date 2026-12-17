@@ -6643,7 +6643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "halo",
@@ -6680,7 +6680,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "fortnite",
@@ -6703,7 +6703,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "fortnite",
@@ -6743,7 +6743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -6783,7 +6783,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "gta",
@@ -6806,7 +6806,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "hollow knight",
@@ -6846,7 +6846,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "fortnite",
@@ -6869,7 +6869,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "fortnite",
@@ -6909,7 +6909,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "gta",
@@ -6966,7 +6966,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "elden ring",
@@ -7003,7 +7003,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "fortnite",
@@ -7077,7 +7077,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7151,7 +7151,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7174,7 +7174,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7231,7 +7231,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7318,7 +7318,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "hollow knight",
@@ -7375,7 +7375,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": "kai cenat",
@@ -7415,7 +7415,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7438,7 +7438,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7475,7 +7475,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7515,7 +7515,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7572,7 +7572,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7609,7 +7609,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797529055
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7666,7 +7666,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797525464
+      "medido_ts": 1797539856
     },
     {
       "tema": null,
@@ -7736,7 +7736,31 @@
       "titulo_original": "Ofertas del día",
       "titular": "Ofertas del día",
       "facebook_id": "1469416036253963_122110262937573128",
-      "fecha": "2026-12-17 19:37 UTC"
+      "fecha": "2026-12-17 19:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797539856
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797540056,
+      "hora_utc": 20,
+      "id": "https://kotaku.com/?p=2001010026",
+      "url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
+      "fuente": "Kotaku",
+      "titulo_original": "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
+      "titular": "GTA VI lidera el mayor lanzamiento de EE. UU en ventas dolarizadas",
+      "facebook_id": "122110279851573128",
+      "fecha": "2026-12-17 20:40 UTC",
+      "instagram_id": "18028941224932686"
     }
   ],
   "comentarios_vistos": [
@@ -8810,6 +8834,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797536270
+    },
+    "2026-12-17 20:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797540090
     }
   },
   "memes": [
