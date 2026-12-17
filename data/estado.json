@@ -7724,6 +7724,19 @@
       "facebook_id": "122110251363573128",
       "fecha": "2026-12-17 18:46 UTC",
       "instagram_id": "18012799455005963"
+    },
+    {
+      "formato": "conversacion:ofertas",
+      "tema": "ofertas",
+      "ts": 1797536270,
+      "hora_utc": 19,
+      "id": "conversacion:ofertas:2026-12-17",
+      "url": "https://store.steampowered.com/specials",
+      "fuente": "Steam",
+      "titulo_original": "Ofertas del día",
+      "titular": "Ofertas del día",
+      "facebook_id": "1469416036253963_122110262937573128",
+      "fecha": "2026-12-17 19:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8792,6 +8805,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797533250
+    },
+    "2026-12-17 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797536270
     }
   },
   "memes": [
@@ -9988,6 +10006,31 @@
       "formato": "debate",
       "id": "https://www.dexerto.com/gaming/youtubers-rare-1000-cyberpunk-2077-ssd-thrown-away-after-being-sent-for-repair-3437145/",
       "ts": 1797478659
+    },
+    {
+      "formato": "ofertas",
+      "id": "1174180",
+      "ts": 1797536270
+    },
+    {
+      "formato": "ofertas",
+      "id": "814380",
+      "ts": 1797536270
+    },
+    {
+      "formato": "ofertas",
+      "id": "1245620",
+      "ts": 1797536270
+    },
+    {
+      "formato": "ofertas",
+      "id": "2358720",
+      "ts": 1797536270
+    },
+    {
+      "formato": "ofertas",
+      "id": "gp:3888",
+      "ts": 1797536270
     }
   ]
 }
