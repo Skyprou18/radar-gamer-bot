@@ -7659,7 +7659,31 @@
       "titulo_original": "GTA 6 ya tiene un speedrun de menos de 24 horas casi un mes desde su lanzamiento",
       "titular": "GTA 6 rompe récord de speedrun en 21h 38m",
       "facebook_id": "1469416036253963_122110189071573128",
-      "fecha": "2026-12-17 15:42 UTC"
+      "fecha": "2026-12-17 15:42 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797525464
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797525635,
+      "hora_utc": 16,
+      "id": "https://www.hobbyconsolas.com/videojuegos/stranger-than-heaven-estrena-demo-con-prologo-aventura-para-ps5-xbox-con-un-extra-que-se-puede-conseguir-para-version-final-asi-suena-su-temazo-principal_7074873_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/stranger-than-heaven-estrena-demo-con-prologo-aventura-para-ps5-xbox-con-un-extra-que-se-puede-conseguir-para-version-final-asi-suena-su-temazo-principal_7074873_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Stranger Than Heaven estrena demo con el prólogo de la aventura para PS5 y Xbox, con un extra que se puede conseguir para la versión final: así suena su temazo principal",
+      "titular": "Stranger Than Heaven: demo gratis con arma exclusiva",
+      "facebook_id": "122110212045573128",
+      "fecha": "2026-12-17 16:40 UTC",
+      "instagram_id": "17986702449148436"
     }
   ],
   "comentarios_vistos": [
@@ -8713,6 +8737,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797522196
+    },
+    "2026-12-17 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797525665
     }
   },
   "memes": [
