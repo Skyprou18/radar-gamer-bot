@@ -7573,6 +7573,23 @@
       },
       "puntos": 0,
       "medido_ts": 1797473625
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797474327,
+      "hora_utc": 2,
+      "id": "yt:yAuYwpGnNow",
+      "url": "https://www.youtube.com/watch?v=yAuYwpGnNow",
+      "fuente": "IGN",
+      "titulo_original": "Doom Breaker - Official Announcement Trailer",
+      "titular": "Doom Breaker revela su trailer oficial y promete acción isométrica",
+      "facebook_id": "122109899049573128",
+      "fecha": "2026-12-17 02:25 UTC",
+      "instagram_id": "17921608536520788"
     }
   ],
   "comentarios_vistos": [
@@ -9322,10 +9339,6 @@
   ],
   "clips_drive": [
     {
-      "id": "1dseDtWrUqmQyoncUajRDPU_8hFFyBlVw",
-      "ts": 1796848775
-    },
-    {
       "id": "18k0HDV8VWKlCAKtiKJrk1rfcMbPxZYzo",
       "ts": 1796870382
     },
@@ -9668,6 +9681,10 @@
     {
       "id": "1kQzI8LIxCOsxJJ1Z-LOBM0lxwDbxzQT8",
       "ts": 1797445533
+    },
+    {
+      "id": "1T5EzGulRyGCSfnuQJNzj51We2tcv_4cE",
+      "ts": 1797474327
     }
   ],
   "conversacion": [
