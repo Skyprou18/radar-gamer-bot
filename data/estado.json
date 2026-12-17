@@ -7776,7 +7776,31 @@
       "titulo_original": "Sony Is In No Rush For PS6, As It Says PS5 Is Doing “Very Well”",
       "titular": "Sony asegura que PS5 sigue fuerte y descarta prisa por PS6",
       "facebook_id": "1469416036253963_122110293723573128",
-      "fecha": "2026-12-17 21:39 UTC"
+      "fecha": "2026-12-17 21:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797547046
+    },
+    {
+      "tema": "hollow knight",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797547195,
+      "hora_utc": 22,
+      "id": "https://www.hobbyconsolas.com/videojuegos/ya-disponible-nueva-actualizacion-hollow-knight-silksong-que-corrige-varios-errores-sea-of-sorrow-mejora-uno-los-aspectos-mas-criticados-dlc_7074870_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/ya-disponible-nueva-actualizacion-hollow-knight-silksong-que-corrige-varios-errores-sea-of-sorrow-mejora-uno-los-aspectos-mas-criticados-dlc_7074870_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Ya disponible la nueva actualización de Hollow Knight Silksong que corrige varios errores de Sea of Sorrow y mejora uno de los aspectos más criticados del DLC",
+      "titular": "Hollow Knight Silksong actualiza a 1.1.33404 y soluciona bugs",
+      "facebook_id": "122110307823573128",
+      "fecha": "2026-12-17 22:39 UTC",
+      "instagram_id": "17893952217688846"
     }
   ],
   "comentarios_vistos": [
@@ -8860,6 +8884,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797543603
+    },
+    "2026-12-17 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797547227
     }
   },
   "memes": [
