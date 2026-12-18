@@ -8024,7 +8024,31 @@
       "titulo_original": "Call of Duty: Modern Warfare 4 | Free Trial Trailer",
       "titular": "CALL OF DUTY: Modern Warfare 4 lanza prueba gratuita",
       "facebook_id": "1469416036253963_122110693065573128",
-      "fecha": "2026-12-18 18:25 UTC"
+      "fecha": "2026-12-18 18:25 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797618795
+    },
+    {
+      "tema": "call of duty",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797618916,
+      "hora_utc": 18,
+      "id": "yt:HvL6mwhTRGY",
+      "url": "https://www.youtube.com/watch?v=HvL6mwhTRGY",
+      "fuente": "Call of Duty",
+      "titulo_original": "Call of Duty: Modern Warfare 4 | Free Trial Trailer",
+      "titular": "Call of Duty: Modern Warfare 4 muestra tráiler de prueba gratis",
+      "facebook_id": "122110695831573128",
+      "fecha": "2026-12-18 18:35 UTC",
+      "instagram_id": "18103636496086415"
     }
   ],
   "comentarios_vistos": [
@@ -9877,6 +9901,10 @@
     {
       "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
       "ts": 1797615639
+    },
+    {
+      "id": "1bqPjtaRvdOKTFfNaIGX0FExchQDYUxwR",
+      "ts": 1797618916
     }
   ],
   "conversacion": [
