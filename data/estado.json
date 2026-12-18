@@ -6783,7 +6783,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "gta",
@@ -6806,7 +6806,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "hollow knight",
@@ -6846,7 +6846,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "fortnite",
@@ -6869,7 +6869,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "fortnite",
@@ -6909,7 +6909,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "gta",
@@ -6966,7 +6966,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "elden ring",
@@ -7003,7 +7003,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "fortnite",
@@ -7077,7 +7077,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7151,7 +7151,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7174,7 +7174,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7231,7 +7231,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7318,7 +7318,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "hollow knight",
@@ -7375,7 +7375,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "kai cenat",
@@ -7415,7 +7415,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7438,7 +7438,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7475,7 +7475,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7515,7 +7515,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7572,7 +7572,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7609,7 +7609,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7666,7 +7666,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7706,7 +7706,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": null,
@@ -7743,7 +7743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797554269
+      "medido_ts": 1797568650
     },
     {
       "tema": "gta",
@@ -7887,7 +7887,31 @@
       "titulo_original": "Sly Cooper",
       "titular": "¿TE ACUERDAS DE SLY COOPER?",
       "facebook_id": "1469416036253963_122110398201573128",
-      "fecha": "2026-12-18 03:37 UTC"
+      "fecha": "2026-12-18 03:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797568650
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797569443,
+      "hora_utc": 4,
+      "id": "steam:2406770:2026-12-18",
+      "url": "https://store.steampowered.com/app/2406770/",
+      "fuente": "Steam",
+      "titulo_original": "Bodycam",
+      "titular": "Bodycam: 25% de descuento",
+      "facebook_id": "122110411659573128",
+      "fecha": "2026-12-18 04:50 UTC",
+      "instagram_id": "18120733664043100"
     }
   ],
   "comentarios_vistos": [
@@ -8911,6 +8935,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797565070
+    },
+    "2026-12-18 04:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797569475
     }
   },
   "memes": [
@@ -9585,22 +9614,30 @@
       "tipo": "steam",
       "id": "1245620",
       "ts": 1797554530
+    },
+    {
+      "tipo": "steam",
+      "id": "2406770",
+      "ts": 1797569475
     }
   ],
   "huellas_imagenes": [
-    {
-      "ts": 1797468234,
-      "h": [
-        "524429873252438032",
-        "17343839016194261377",
-        "16786872941910572156"
-      ]
-    },
     {
       "ts": 1797554496,
       "h": [
         "652350129947151943",
         "4557382027361360897"
+      ]
+    },
+    {
+      "ts": 1797569443,
+      "h": [
+        "13538415995273036",
+        "4557377870846165248",
+        "16846224438046228783",
+        "18446742348816973824",
+        "16209336737912321009",
+        "868082060439334952"
       ]
     }
   ],
