@@ -6909,7 +6909,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": "gta",
@@ -6966,7 +6966,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": "elden ring",
@@ -7003,7 +7003,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": "fortnite",
@@ -7077,7 +7077,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7151,7 +7151,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7174,7 +7174,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7231,7 +7231,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7318,7 +7318,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": "hollow knight",
@@ -7375,7 +7375,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": "kai cenat",
@@ -7415,7 +7415,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7438,7 +7438,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7475,7 +7475,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7515,7 +7515,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7572,7 +7572,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7609,7 +7609,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7666,7 +7666,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7706,7 +7706,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7743,7 +7743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": "gta",
@@ -7783,7 +7783,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": "hollow knight",
@@ -7857,7 +7857,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -7894,7 +7894,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797604678
+      "medido_ts": 1797618236
     },
     {
       "tema": null,
@@ -8001,7 +8001,30 @@
       "titulo_original": "Epic Games cancela la colaboración de Fortnite con Palworld y elimina el juego de Pocketpair de su tienda",
       "titular": "Fortnite elimina la skin Depresso y saca Palworld de la tienda",
       "facebook_id": "1469416036253963_122110679739573128",
-      "fecha": "2026-12-18 17:40 UTC"
+      "fecha": "2026-12-18 17:40 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797618236
+    },
+    {
+      "tema": "call of duty",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797618338,
+      "hora_utc": 18,
+      "id": "yt:HvL6mwhTRGY",
+      "url": "https://www.youtube.com/watch?v=HvL6mwhTRGY",
+      "fuente": "Call of Duty",
+      "titulo_original": "Call of Duty: Modern Warfare 4 | Free Trial Trailer",
+      "titular": "CALL OF DUTY: Modern Warfare 4 lanza prueba gratuita",
+      "facebook_id": "1469416036253963_122110693065573128",
+      "fecha": "2026-12-18 18:25 UTC"
     }
   ],
   "comentarios_vistos": [
