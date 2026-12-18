@@ -7929,6 +7929,22 @@
       "facebook_id": "122110620099573128",
       "fecha": "2026-12-18 14:43 UTC",
       "instagram_id": "17962906599292351"
+    },
+    {
+      "tema": "zelda",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797608440,
+      "hora_utc": 15,
+      "id": "vandal/noticias/2026352027",
+      "url": "https://vandal.elespanol.com/noticia/2026352027/nintendo-anuncia-un-direct-dedicado-a-la-pelicula-de-the-legend-of-zelda-con-sus-primeras-imagenes/",
+      "fuente": "Vandal",
+      "titulo_original": "Nintendo anuncia un Direct dedicado a la película de The Legend of Zelda: este día la veremos por primera vez",
+      "titular": "RUMOR: Nintendo Direct muestra imágenes inéditas de la película Zelda",
+      "facebook_id": "1469416036253963_122110645503573128",
+      "fecha": "2026-12-18 15:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8962,6 +8978,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797605060
+    },
+    "2026-12-18 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797608482
     }
   },
   "memes": [
