@@ -7783,7 +7783,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797547046
+      "medido_ts": 1797557857
     },
     {
       "tema": "hollow knight",
@@ -7835,6 +7835,22 @@
       "facebook_id": "122110332003573128",
       "fecha": "2026-12-18 00:46 UTC",
       "instagram_id": "18476302177184593"
+    },
+    {
+      "tema": "roblox",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797557898,
+      "hora_utc": 1,
+      "id": "6b1cc073-ebcb-4144-b128-f815b248f70e",
+      "url": "https://www.ign.com/articles/roblox-giftsplosion-returns-with-free-avatar-items-until-the-end-of-december",
+      "fuente": "IGN",
+      "titulo_original": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
+      "titular": "Roblox multiplica regalos gratis del 17 al 31 de diciembre",
+      "facebook_id": "1469416036253963_122110343355573128",
+      "fecha": "2026-12-18 01:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -8843,6 +8859,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797554531
+    },
+    "2026-12-18 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797557933
     }
   },
   "memes": [
