@@ -7850,7 +7850,31 @@
       "titulo_original": "Roblox Giftsplosion Returns With Free Avatar Items Until the End of December",
       "titular": "Roblox multiplica regalos gratis del 17 al 31 de diciembre",
       "facebook_id": "1469416036253963_122110343355573128",
-      "fecha": "2026-12-18 01:38 UTC"
+      "fecha": "2026-12-18 01:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797561473
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797561635,
+      "hora_utc": 2,
+      "id": "https://www.nintendolife.com/#article-210774",
+      "url": "https://www.nintendolife.com/news/2026/12/capcom-updates-mega-man-dual-override-switch-2-box-art-with-game-key-card-notice",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Capcom Updates Mega Man: Dual Override Switch 2 Box Art With Game-Key Card Notice",
+      "titular": "Mega Man Dual Override será Game‑Key Card en Switch 2",
+      "facebook_id": "122110354443573128",
+      "fecha": "2026-12-18 02:40 UTC",
+      "instagram_id": "18131859308563562"
     }
   ],
   "comentarios_vistos": [
@@ -8864,6 +8888,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797557933
+    },
+    "2026-12-18 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797561673
     }
   },
   "memes": [
