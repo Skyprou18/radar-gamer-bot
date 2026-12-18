@@ -6966,7 +6966,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": "elden ring",
@@ -7003,7 +7003,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": "fortnite",
@@ -7077,7 +7077,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7151,7 +7151,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7174,7 +7174,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7231,7 +7231,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7318,7 +7318,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": "hollow knight",
@@ -7375,7 +7375,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": "kai cenat",
@@ -7415,7 +7415,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7438,7 +7438,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7475,7 +7475,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7515,7 +7515,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7572,7 +7572,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7609,7 +7609,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7666,7 +7666,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7706,7 +7706,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7743,7 +7743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": "gta",
@@ -7783,7 +7783,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": "hollow knight",
@@ -7857,7 +7857,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7894,7 +7894,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618236
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -7951,7 +7951,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797611858
+      "medido_ts": 1797629850
     },
     {
       "tema": null,
@@ -8003,12 +8003,12 @@
       "facebook_id": "1469416036253963_122110679739573128",
       "fecha": "2026-12-18 17:40 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1797618236
+      "puntos": 1,
+      "medido_ts": 1797629850
     },
     {
       "tema": "call of duty",
@@ -8031,7 +8031,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797618795
+      "medido_ts": 1797629850
     },
     {
       "tema": "call of duty",
@@ -8061,7 +8061,30 @@
       "titulo_original": "Ofertas del día",
       "titular": "Ofertas del día",
       "facebook_id": "1469416036253963_122110718661573128",
-      "fecha": "2026-12-18 19:37 UTC"
+      "fecha": "2026-12-18 19:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797629850
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 7,
+      "gancho_tipo": null,
+      "ts": 1797629991,
+      "hora_utc": 21,
+      "id": "vandal/noticias/2026352038",
+      "url": "https://vandal.elespanol.com/noticia/2026352038/gta-6-arrasa-en-los-premios-de-los-jugadores-de-playstation-es-su-goty-de-ps5/",
+      "fuente": "Vandal",
+      "titulo_original": "GTA 6 arrasa en los premios de los jugadores de PlayStation: es su GOTY de PS5",
+      "titular": "GTA 6 gana GOTY y 8 trofeos en los Premios PlayStation 2026",
+      "facebook_id": "1469416036253963_122110745901573128",
+      "fecha": "2026-12-18 21:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9121,6 +9144,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797622677
+    },
+    "2026-12-18 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797630034
     }
   },
   "memes": [
