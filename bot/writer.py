@@ -94,6 +94,12 @@ def _system(config: dict) -> str:
                   "concreto y conocido que tenga tráiler, gameplay o muchas imágenes (lanzamientos, tráileres, "
                   "nuevas temporadas, actualizaciones con vídeo). Evita listas de varios juegos, ofertas o "
                   "servicios. Pon ese juego en \"destacar\" con su nombre exacto.")
+        if (config.get("reels") or {}).get("solo_grandes"):
+            grandes = list(config.get("juegos_masivos") or []) + list(config.get("streamers_masivos") or [])
+            grandes += list((config.get("vigia") or {}).get("franquicias") or [])
+            texto += ("\n\nSolo hay 3 reels al día: elige SOLO una noticia GRANDE, de una saga o juego masivo, un "
+                      "streamer muy conocido o un anuncio que mucha gente esté buscando (por ejemplo: "
+                      + ", ".join(dict.fromkeys(str(g) for g in grandes[:60])) + "). Nada de juegos de nicho.")
     if config.get("_sin_resultado"):
         texto += ("\n\nOJO: la fuente es solo el título de un vídeo de premios o resultados y NO sabes quién "
                   "ganó. No digas 'los ganadores', no prometas el resultado y no preguntes por él. Cuenta "
@@ -237,7 +243,9 @@ Frases de 8 palabras como mucho, ritmo rápido. Estructura:
   "Y espera al último dato", "Lo mejor viene al final": el programa las borra. Si no hay ese dato,
   sáltate esta frase y ve directo a los datos.
 - Después, 2-3 frases cortas (máx. 8 palabras cada una) contadas como a un amigo, con datos concretos
-  de la fuente (nombres, fechas, cifras). El detalle más sorprendente, en la penúltima frase (si
+  de la fuente (nombres, fechas, cifras). Una de esas frases es la OPINIÓN de Radar Gamer en primera
+  persona del plural, corta y honesta (ej. "Para nosotros, esto pinta enorme.", "Nos huele a retraso."):
+  es nuestro aporte propio, sin inventar datos. El detalle más sorprendente, en la penúltima frase (si
   hiciste una promesa en la frase 2, ese dato EXACTO va ahí).
 - Última frase: la pregunta a la comunidad, muy corta, que enlace con la primera frase (el vídeo se
   repite solo y así la última frase lleva de nuevo a la primera sin que se note el corte).
@@ -469,7 +477,8 @@ y que tenga ganas de comentar y compartir.
 7. "guion" (voz del Reel, unos 10 s, 22-26 palabras, frases de máx. 8 palabras): frase 1 = gancho de máx. 8
    palabras con el dato más fuerte, que se entienda sola porque sale escrita en grande y sin sonido
    (nombra el juego; termina en punto); frase 2 opcional = promesa concreta del dato final ("Y el precio
-   es lo mejor."), solo si ese dato está en el artículo; nunca "Y espera al último dato"; luego 2-3 frases cortas con los datos; el más sorprendente en la
+   es lo mejor."), solo si ese dato está en el artículo; nunca "Y espera al último dato"; luego 2-3 frases cortas con los datos (una de ellas, la OPINIÓN de Radar Gamer en primera persona del plural,
+   corta, ej. "Para nosotros, esto pinta enorme.", sin inventar datos); el más sorprendente en la
    penúltima; última frase = la pregunta, muy corta, que conecte con la primera (el reel se repite). Números escritos como se
    dicen ("diez veces", "GTA seis"). Sin emojis, hashtags ni enlaces.
 8. "destacar": el nombre del juego/persona protagonista copiado EXACTAMENTE como sale en tu titular.
@@ -592,6 +601,8 @@ Reglas OBLIGATORIAS:
   en la penúltima frase. PROHIBIDO "Y espera al último dato" o "lo mejor viene al final": se borran.
   Si no hay dato así, no prometas nada.
 - Luego {'2-3' if hi <= 32 else '3-4'} frases con datos concretos de los HECHOS (nunca inventes nada). El más fuerte, en la penúltima.
+- Una de esas frases es la OPINIÓN de Radar Gamer en primera persona del plural, corta y honesta
+  (ej. "Para nosotros, esto pinta enorme.", "Nos huele a retraso."), sin inventar datos.
 - Última frase: pregunta muy corta a la comunidad que enlace con la primera frase.
 - Números escritos con letras ("diez", "GTA seis"). Ortografía perfecta, con todas las tildes.
 - Sin emojis, hashtags ni comillas.

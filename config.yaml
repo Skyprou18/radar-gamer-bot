@@ -86,7 +86,9 @@ horario:
   publicaciones: ["15:37", "17:37", "19:37", "21:37", "01:37", "03:37"]
   # Reels (México): 8:37, 10:37, 12:37, 14:37, 16:37, 18:37, 20:37, 22:37
   # Todo a los :37 para que cron-job.org use una sola línea: 37 8-16,18-22 * * * (hora de México)
-  reels: ["14:37", "16:37", "18:37", "20:37", "22:37", "00:37", "02:37", "04:37"]
+  # 18/12/2026 (decisión del usuario tras el análisis de métricas): solo 3 reels al día, de noticias grandes.
+  # México 12:37, 18:37, 20:37. Antes (8 al día): ["14:37", "16:37", "18:37", "20:37", "22:37", "00:37", "02:37", "04:37"]
+  reels: ["18:37", "00:37", "02:37"]
   # Conversación (consejo 07/12/2026): 2 de las 6 publicaciones dejan de ser noticia pura para buscar
   # comentarios y compartidos. Si un día no hay material, esa franja publica una noticia normal.
   #   19:37 UTC = 13:37 México → ofertas del día (Steam MX + Epic gratis, carrusel)
@@ -152,6 +154,15 @@ reels:
   # vistos y 57 vistas de media (10 reels) contra dato 2,8 s (64 reels). Se mide en el informe del 21/12.
   palabras: [22, 26]
   gancho: visual
+  # 18/12/2026 (decisión del usuario): menos reels y mejores. Las publicaciones normales ya no se convierten
+  # en reel (ni las de vídeo): los reels salen solo en sus 3 franjas. true = como antes (1 de cada "cada").
+  en_posts: false
+  # Los reels de franja eligen solo noticias GRANDES (juegos_masivos, streamers_masivos, franquicias del vigía).
+  solo_grandes: true
+  # La voz incluye una frase con la opinión de Radar Gamer (aporte propio: Meta premia lo original):
+  # va en las instrucciones de la IA (bot/writer.py y bot/reel_respaldo.py), commit del 18/12/2026.
+  # Frase que se añade al final de la voz de cada reel para pedir que comenten y sigan. "" = sin frase.
+  cta_voz: "Comenta y síguenos."
 
 # Agente revisor visual (IA con visión gratis de Groq): descarta fotos con marcas de agua de otras páginas
 # y pone nota del 1 al 10 a cada post; por debajo de nota_minima prueba otra foto. modelo: vacío = automático.

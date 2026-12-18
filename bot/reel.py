@@ -777,6 +777,10 @@ def crear(post: dict, foto: Image.Image | None, destino: Path, musica: Path | No
     post["estilo_reel"] = estilo
     from .writer import sin_promesa_vacia
     guion = sin_promesa_vacia((post.get("guion") or "").strip())
+    # 18/12/2026 (decisión del usuario): la voz cierra pidiendo que comenten y sigan la página
+    cta = str(opciones.get("cta_voz") or "").strip()
+    if cta and guion and cta.lower() not in guion.lower():
+        guion = f"{guion} {cta}"
     post["guion"] = guion
     if len(guion.split()) < 16:  # 14/12/2026: reels de ~10 s (22-26 palabras; con el gancho visual, ~18)
         print("[info] La IA no dio guion suficiente para el Reel con voz.")

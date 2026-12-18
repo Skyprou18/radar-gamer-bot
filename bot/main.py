@@ -698,6 +698,9 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
     # 1a) Reel de CALIDAD con voz, subtítulos animados y fotos/tráiler en movimiento:
     #     siempre en noticias de vídeo y, en el resto, 1 de cada "reels.cada" publicaciones.
     solo_imagen = os.environ.get("SOLO_IMAGEN") == "1"  # modo Todo: la parte del post es SIEMPRE con imagen
+    # 18/12/2026 (decisión del usuario): reels solo en sus franjas; una publicación normal sale con imagen
+    if not (solo_reel or todo) and not (config.get("reels") or {}).get("en_posts", True):
+        solo_imagen = True
     if hacer_post and archivo and not solo_imagen and (solo_reel or todo or (config["publicacion"].get("reels", True)
                                                  and _toca_reel(post, estado, config))):
         try:

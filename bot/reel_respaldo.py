@@ -331,7 +331,8 @@ Los precios son en dólares estadounidenses.
 "pregunta": corta, que obligue a elegir. "hashtags": 2-3. "emoji": uno.
 "guion": voz del reel, unos 10 s, 22-26 palabras, frases de máx. 8 palabras: frase 1 de máx. 8 palabras que se
 entienda sola sin sonido y nombre el juego, terminada en punto; frase 2 opcional = promesa concreta
-("Y el precio es lo mejor.") solo si hay un dato fuerte para el final, nunca "Y espera al último dato"; luego los datos, el más fuerte en la penúltima;
+("Y el precio es lo mejor.") solo si hay un dato fuerte para el final, nunca "Y espera al último dato"; luego los datos, el más fuerte en la penúltima,
+y una frase corta con la OPINIÓN de Radar Gamer en primera persona del plural ("Para nosotros, vale cada peso."), sin inventar datos;
 última frase = la pregunta, muy corta, que conecte con la primera (el reel se repite). Números en letra, sin emojis.
 Responde SOLO JSON.""", json.dumps(datos, ensure_ascii=False), "Respaldo (Steam)")
         if not d or not d.get("titular") or len(str(d.get("guion", "")).split()) < 16:
