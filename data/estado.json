@@ -7944,7 +7944,31 @@
       "titulo_original": "Nintendo anuncia un Direct dedicado a la película de The Legend of Zelda: este día la veremos por primera vez",
       "titular": "RUMOR: Nintendo Direct muestra imágenes inéditas de la película Zelda",
       "facebook_id": "1469416036253963_122110645503573128",
-      "fecha": "2026-12-18 15:40 UTC"
+      "fecha": "2026-12-18 15:40 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797611858
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797612029,
+      "hora_utc": 16,
+      "id": "https://www.hobbyconsolas.com/videojuegos/oficial-007-first-light-ya-tiene-secuela-desarrollo-los-creadores-hitman-continuaran-con-saga-james-bond-tras-exito-reciente_7075411_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/oficial-007-first-light-ya-tiene-secuela-desarrollo-los-creadores-hitman-continuaran-con-saga-james-bond-tras-exito-reciente_7075411_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "¡Oficial! 007 First Light ya tiene secuela en desarrollo: los creadores de Hitman continuarán con la saga de James Bond tras el éxito reciente",
+      "titular": "007 First Light tendrá secuela tras superar los 5 millones de ventas",
+      "facebook_id": "122110665225573128",
+      "fecha": "2026-12-18 16:40 UTC",
+      "instagram_id": "18121017641614285"
     }
   ],
   "comentarios_vistos": [
@@ -8983,6 +9007,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797608482
+    },
+    "2026-12-18 16:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797612058
     }
   },
   "memes": [
@@ -9694,6 +9723,16 @@
         "18432040860912123455",
         "1172826087",
         "1405545574555451391"
+      ]
+    },
+    {
+      "ts": 1797612029,
+      "h": [
+        "592355818502763056",
+        "1773319223401806896",
+        "289934671456516144",
+        "3508506141194719487",
+        "106588085478648"
       ]
     }
   ],
