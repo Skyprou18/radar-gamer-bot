@@ -8232,6 +8232,22 @@
       "facebook_id": "122111085603573128",
       "fecha": "2026-12-19 18:41 UTC",
       "instagram_id": "17918316051573070"
+    },
+    {
+      "tema": "streamer",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797709094,
+      "hora_utc": 19,
+      "id": "https://www.dexerto.com/twitch/asmongold-joins-smash-bros-style-streamer-game-and-sends-rivals-to-his-bathroom-3438208/",
+      "url": "https://www.dexerto.com/twitch/asmongold-joins-smash-bros-style-streamer-game-and-sends-rivals-to-his-bathroom-3438208/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Asmongold joins Smash Bros-style streamer game and sends rivals to his bathroom",
+      "titular": "Asmongold llega a Streamer Brawl y envía a rivales al baño",
+      "facebook_id": "1469416036253963_122111104641573128",
+      "fecha": "2026-12-19 19:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9246,6 +9262,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797705693
+    },
+    "2026-12-19 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797709133
     }
   },
   "memes": [
