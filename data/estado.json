@@ -8109,6 +8109,22 @@
       "facebook_id": "122110776213573128",
       "fecha": "2026-12-19 00:40 UTC",
       "instagram_id": "18082397237781974"
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1797644345,
+      "hora_utc": 1,
+      "id": "https://kotaku.com/?p=2001010775",
+      "url": "https://kotaku.com/gta-6s-unofficial-pc-ports-already-have-mods-adding-home-ownership-star-wars-vehicles-and-more-2001010775",
+      "fuente": "Kotaku",
+      "titulo_original": "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
+      "titular": "FILTRACIÓN: GTA 6 en PC permite comprar casas y conducir el Halcón Milenario",
+      "facebook_id": "1469416036253963_122110789719573128",
+      "fecha": "2026-12-19 01:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9093,6 +9109,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797640836
+    },
+    "2026-12-19 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797644384
     }
   },
   "memes": [
