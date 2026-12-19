@@ -8149,6 +8149,19 @@
       "facebook_id": "122110799493573128",
       "fecha": "2026-12-19 02:42 UTC",
       "instagram_id": "18112630693970705"
+    },
+    {
+      "formato": "conversacion:debate",
+      "tema": "debate",
+      "ts": 1797651462,
+      "hora_utc": 3,
+      "id": "conversacion:debate:https://vandal.elespanol.com/noticia/2026352029/epic-games-cancela-la-colaboracion-de-fortnite-con-palworld-y-elimina-el-juego-de-pocketpair-de-su-tienda/",
+      "url": "https://vandal.elespanol.com/noticia/2026352029/epic-games-cancela-la-colaboracion-de-fortnite-con-palworld-y-elimina-el-juego-de-pocketpair-de-su-tienda/",
+      "fuente": "Vandal",
+      "titulo_original": "Epic Games cancela la colaboración de Fortnite con Palworld y elimina el juego de Pocketpair de su tienda",
+      "titular": "¿Fue justa la decisión de eliminar la skin Depresso y retirar Palworld?",
+      "facebook_id": "1469416036253963_122110814175573128",
+      "fecha": "2026-12-19 03:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9143,6 +9156,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797648159
+    },
+    "2026-12-19 03:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797651462
     }
   },
   "memes": [
@@ -10128,6 +10146,11 @@
       "formato": "ofertas",
       "id": "gp:3895",
       "ts": 1797622677
+    },
+    {
+      "formato": "debate",
+      "id": "https://vandal.elespanol.com/noticia/2026352029/epic-games-cancela-la-colaboracion-de-fortnite-con-palworld-y-elimina-el-juego-de-pocketpair-de-su-tienda/",
+      "ts": 1797651462
     }
   ]
 }
