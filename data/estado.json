@@ -8124,7 +8124,31 @@
       "titulo_original": "GTA 6′s Unofficial PC Ports Already Have Mods Adding Home Ownership, Star Wars Vehicles, And More",
       "titular": "FILTRACIÓN: GTA 6 en PC permite comprar casas y conducir el Halcón Milenario",
       "facebook_id": "1469416036253963_122110789719573128",
-      "fecha": "2026-12-19 01:39 UTC"
+      "fecha": "2026-12-19 01:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797647858
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797648124,
+      "hora_utc": 2,
+      "id": "vandal/noticias/2026352032",
+      "url": "https://vandal.elespanol.com/noticia/2026352032/ya-disponible-gratis-el-nuevo-juego-misterioso-de-epic-games-store-un-roguelite-con-cooperativo-de-cocina/",
+      "fuente": "Vandal",
+      "titulo_original": "Ya disponible gratis el nuevo juego misterioso de Epic Games Store: un roguelite con cooperativo de cocina",
+      "titular": "PlateUp! gratis hasta 19 de diciembre a las 17:00",
+      "facebook_id": "122110799493573128",
+      "fecha": "2026-12-19 02:42 UTC",
+      "instagram_id": "18112630693970705"
     }
   ],
   "comentarios_vistos": [
@@ -9114,6 +9138,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797644384
+    },
+    "2026-12-19 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797648159
     }
   },
   "memes": [
