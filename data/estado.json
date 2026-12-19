@@ -8184,7 +8184,30 @@
       "titulo_original": "League of Legends player banned after letting AI win a match for him",
       "titular": "League of Legends pro baneado por dejar que IA jugara su partida",
       "facebook_id": "1469416036253963_122111002533573128",
-      "fecha": "2026-12-19 15:38 UTC"
+      "fecha": "2026-12-19 15:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797701857
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797701910,
+      "hora_utc": 17,
+      "id": "https://www.dexerto.com/roblox/roblox-and-fortnite-turn-the-rock-and-jack-black-into-brainrot-in-bizarre-jumanji-crossover-3438201/",
+      "url": "https://www.dexerto.com/roblox/roblox-and-fortnite-turn-the-rock-and-jack-black-into-brainrot-in-bizarre-jumanji-crossover-3438201/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Roblox and Fortnite turn The Rock and Jack Black into Brainrot in bizarre Jumanji crossover",
+      "titular": "Roblox y Fortnite lanzan Brainrots de The Rock y Jack Black",
+      "facebook_id": "1469416036253963_122111066751573128",
+      "fecha": "2026-12-19 17:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9189,6 +9212,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797694736
+    },
+    "2026-12-19 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797701949
     }
   },
   "memes": [
