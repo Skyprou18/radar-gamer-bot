@@ -7077,7 +7077,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7151,7 +7151,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7174,7 +7174,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7231,7 +7231,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7318,7 +7318,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": "hollow knight",
@@ -7375,7 +7375,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": "kai cenat",
@@ -7415,7 +7415,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7438,7 +7438,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7475,7 +7475,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7515,7 +7515,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7572,7 +7572,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7609,7 +7609,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7666,7 +7666,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7706,7 +7706,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7743,7 +7743,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": "gta",
@@ -7783,7 +7783,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": "hollow knight",
@@ -7852,12 +7852,12 @@
       "facebook_id": "1469416036253963_122110343355573128",
       "fecha": "2026-12-18 01:38 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1797640664
+      "puntos": 1,
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7894,7 +7894,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -7946,12 +7946,12 @@
       "facebook_id": "1469416036253963_122110645503573128",
       "fecha": "2026-12-18 15:40 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1797640664
+      "puntos": 1,
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -8008,7 +8008,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": "call of duty",
@@ -8031,7 +8031,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": "call of duty",
@@ -8068,7 +8068,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": "gta",
@@ -8091,7 +8091,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797640664
+      "medido_ts": 1797694652
     },
     {
       "tema": "mario",
@@ -8131,7 +8131,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797647858
+      "medido_ts": 1797694652
     },
     {
       "tema": null,
@@ -8161,7 +8161,30 @@
       "titulo_original": "Epic Games cancela la colaboración de Fortnite con Palworld y elimina el juego de Pocketpair de su tienda",
       "titular": "¿Fue justa la decisión de eliminar la skin Depresso y retirar Palworld?",
       "facebook_id": "1469416036253963_122110814175573128",
-      "fecha": "2026-12-19 03:37 UTC"
+      "fecha": "2026-12-19 03:37 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1797694652
+    },
+    {
+      "tema": "league of legends",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797694696,
+      "hora_utc": 15,
+      "id": "https://www.dexerto.com/league-of-legends/league-of-legends-player-banned-after-letting-ai-win-a-match-for-him-3438131/",
+      "url": "https://www.dexerto.com/league-of-legends/league-of-legends-player-banned-after-letting-ai-win-a-match-for-him-3438131/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "League of Legends player banned after letting AI win a match for him",
+      "titular": "League of Legends pro baneado por dejar que IA jugara su partida",
+      "facebook_id": "1469416036253963_122111002533573128",
+      "fecha": "2026-12-19 15:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9161,6 +9184,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797651462
+    },
+    "2026-12-19 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797694736
     }
   },
   "memes": [
