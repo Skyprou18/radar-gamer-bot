@@ -8393,7 +8393,31 @@
       "titulo_original": "Epic Games boss responds to backlash over AI comments and calls GTA 6 a “masterpiece”",
       "titular": "Vogel de Epic dice que IA aceleraría GTA 6 en 3‑4 meses",
       "facebook_id": "1469416036253963_122111421159573128",
-      "fecha": "2026-12-20 17:38 UTC"
+      "fecha": "2026-12-20 17:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797791869
+    },
+    {
+      "tema": "the witcher",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797792038,
+      "hora_utc": 18,
+      "id": "https://www.hobbyconsolas.com/videojuegos/cyberpunk-2077-anade-ciberware-ropa-inspirada-cyberpunk-edgerunners-peinado-geralt-the-witcher-3-cambios-armas-mas-rapidos-con-estos-mods_7074818_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/cyberpunk-2077-anade-ciberware-ropa-inspirada-cyberpunk-edgerunners-peinado-geralt-the-witcher-3-cambios-armas-mas-rapidos-con-estos-mods_7074818_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Cyberpunk 2077 añade ciberware y ropa inspirada en Cyberpunk Edgerunners, peinado de Geralt de The Witcher 3 o cambios de armas más rápidos con estos mods",
+      "titular": "Sandevistan Apogeo ralentiza el tiempo un 99 % en Cyberpunk 2077",
+      "facebook_id": "122111451345573128",
+      "fecha": "2026-12-20 18:40 UTC",
+      "instagram_id": "18036167054886073"
     }
   ],
   "comentarios_vistos": [
@@ -9363,6 +9387,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797788357
+    },
+    "2026-12-20 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797792077
     }
   },
   "memes": [
@@ -10084,10 +10113,6 @@
   ],
   "clips_drive": [
     {
-      "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
-      "ts": 1797179965
-    },
-    {
       "id": "13z2CCgDQrD-swMQH7X-T-ten9v-V_bf1",
       "ts": 1797216208
     },
@@ -10158,6 +10183,10 @@
     {
       "id": "1CchOv9BNeYmh8FXXSowgW5tK76JEp7P1",
       "ts": 1797734805
+    },
+    {
+      "id": "1oT9pE-SWv45nagY5m2Q_nIvQsOfRtEFC",
+      "ts": 1797792038
     }
   ],
   "conversacion": [
