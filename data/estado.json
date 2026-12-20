@@ -8370,7 +8370,30 @@
       "titulo_original": "Si Minecraft es uno de los mejores juegos de la historia es por detalles como este. Incluso cuando sufre fallos de programación es genial",
       "titular": "Minecraft llega a 32 millones de bloques y se queda sin terreno",
       "facebook_id": "1469416036253963_122111380023573128",
-      "fecha": "2026-12-20 15:38 UTC"
+      "fecha": "2026-12-20 15:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797788266
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797788320,
+      "hora_utc": 17,
+      "id": "https://www.dexerto.com/gaming/epic-games-boss-responds-to-backlash-over-ai-comments-and-calls-gta-6-a-masterpiece-3438330/",
+      "url": "https://www.dexerto.com/gaming/epic-games-boss-responds-to-backlash-over-ai-comments-and-calls-gta-6-a-masterpiece-3438330/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Epic Games boss responds to backlash over AI comments and calls GTA 6 a “masterpiece”",
+      "titular": "Vogel de Epic dice que IA aceleraría GTA 6 en 3‑4 meses",
+      "facebook_id": "1469416036253963_122111421159573128",
+      "fecha": "2026-12-20 17:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9335,6 +9358,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797781156
+    },
+    "2026-12-20 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797788357
     }
   },
   "memes": [
