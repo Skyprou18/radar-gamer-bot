@@ -8377,7 +8377,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797788266
+      "medido_ts": 1797802662
     },
     {
       "tema": "gta",
@@ -8433,7 +8433,30 @@
       "titulo_original": "Epic Games cambia los términos de servicio, aplicables a Fortnite y más juegos, y hace responsables a los padres de lo que hagan sus hijos, incluido gastar dinero de su tarjeta",
       "titular": "Epic Games responsabiliza a los padres por compras de Fortnite",
       "facebook_id": "1469416036253963_122111466921573128",
-      "fecha": "2026-12-20 19:38 UTC"
+      "fecha": "2026-12-20 19:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797802662
+    },
+    {
+      "tema": "pokemon",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797802704,
+      "hora_utc": 21,
+      "id": "https://www.dexerto.com/pokemon/card-shop-claims-kid-pulled-11000-in-rgb-mew-pokemon-cards-from-one-pack-3438353/",
+      "url": "https://www.dexerto.com/pokemon/card-shop-claims-kid-pulled-11000-in-rgb-mew-pokemon-cards-from-one-pack-3438353/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Card shop claims kid pulled $11,000 in RGB Mew Pokemon cards from one pack",
+      "titular": "Niño saca tres cartas RGB Mew de un solo paquete de Pokémon",
+      "facebook_id": "1469416036253963_122111492409573128",
+      "fecha": "2026-12-20 21:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9413,6 +9436,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797795574
+    },
+    "2026-12-20 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797802739
     }
   },
   "memes": [
