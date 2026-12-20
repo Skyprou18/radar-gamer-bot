@@ -8270,7 +8270,31 @@
       "titulo_original": "Xbox y Skydance anuncian una película de Halo y una serie de televisión de Warcraft",
       "titular": "Halo suma 148 millones de jugadores y llega al cine; Warcraft a la TV",
       "facebook_id": "1469416036253963_122111134773573128",
-      "fecha": "2026-12-19 21:38 UTC"
+      "fecha": "2026-12-19 21:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797727052
+    },
+    {
+      "tema": "rockstar",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797727425,
+      "hora_utc": 0,
+      "id": "https://www.3djuegos.com/juegos/red-dead-redemption/noticias/version-red-dead-redemption-que-nos-merecemos-gratis-modder-lleva-3-anos-mejorando-western-rockstar-ha-llevado-su-motor-al-limite",
+      "url": "https://www.3djuegos.com/juegos/red-dead-redemption/noticias/version-red-dead-redemption-que-nos-merecemos-gratis-modder-lleva-3-anos-mejorando-western-rockstar-ha-llevado-su-motor-al-limite",
+      "fuente": "3DJuegos",
+      "titulo_original": "La versión de Red Dead Redemption que nos merecemos (y gratis). Un modder lleva 3 años mejorando el western de Rockstar y ha llevado su motor al límite",
+      "titular": "Red Dead Redemption recibe mod gratuito que lleva el motor al límite tras 3 años",
+      "facebook_id": "122111166333573128",
+      "fecha": "2026-12-20 00:43 UTC",
+      "instagram_id": "18117024488223365"
     }
   ],
   "comentarios_vistos": [
@@ -8319,91 +8343,6 @@
     "122109436635573128_1144784628163815"
   ],
   "franjas": {
-    "2026-12-05 01:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796434934
-    },
-    "2026-12-05 02:07|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796436558
-    },
-    "2026-12-05 03:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796442085
-    },
-    "2026-12-05 04:07|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796443733
-    },
-    "2026-12-05 13:07|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796476231
-    },
-    "2026-12-05 13:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796478042
-    },
-    "2026-12-05 15:07|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796483321
-    },
-    "2026-12-05 15:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796485249
-    },
-    "2026-12-05 16:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796488777
-    },
-    "2026-12-05 17:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796492369
-    },
-    "2026-12-05 18:07|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796494136
-    },
-    "2026-12-05 19:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796499565
-    },
-    "2026-12-05 20:07|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796501371
-    },
-    "2026-12-05 20:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796503203
-    },
-    "2026-12-05 22:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796510361
-    },
-    "2026-12-05 23:07|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796512126
-    },
-    "2026-12-05 23:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796513947
-    },
     "2026-12-06 01:37|reel": {
       "intentos": 1,
       "ok": true,
@@ -9295,6 +9234,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797716381
+    },
+    "2026-12-20 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797727455
     }
   },
   "memes": [
@@ -9991,6 +9935,16 @@
       "ts": 1797705663,
       "h": [
         "13962077018981336863"
+      ]
+    },
+    {
+      "ts": 1797727425,
+      "h": [
+        "3546931273663717126",
+        "72342380488686575",
+        "939461372196487427",
+        "217162071070596063",
+        "2446514328831260671"
       ]
     }
   ],
