@@ -8496,7 +8496,31 @@
       "titulo_original": "Nintendo tiene una idea para que los juegos ocupen menos, y podría ser una gran noticia para los fans del formato físico de Switch 2",
       "titular": "Nintendo podría usar IA para superar el límite de 64 GB en la Switch 2",
       "facebook_id": "1469416036253963_122111530197573128",
-      "fecha": "2026-12-21 01:38 UTC"
+      "fecha": "2026-12-21 01:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797820656
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797821299,
+      "hora_utc": 2,
+      "id": "steam:5335510:2026-12-21",
+      "url": "https://store.steampowered.com/app/5335510/",
+      "fuente": "Steam",
+      "titulo_original": "Moon Sweepers",
+      "titular": "Moon Sweepers - 20% de descuento",
+      "facebook_id": "122111541681573128",
+      "fecha": "2026-12-21 02:48 UTC",
+      "instagram_id": "17970670670983599"
     }
   ],
   "comentarios_vistos": [
@@ -9411,6 +9435,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797817125
+    },
+    "2026-12-21 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797821333
     }
   },
   "memes": [
@@ -10100,29 +10129,14 @@
       "tipo": "steam",
       "id": "2075800",
       "ts": 1797705693
+    },
+    {
+      "tipo": "steam",
+      "id": "5335510",
+      "ts": 1797821333
     }
   ],
   "huellas_imagenes": [
-    {
-      "ts": 1797727425,
-      "h": [
-        "3546931273663717126",
-        "72342380488686575",
-        "939461372196487427",
-        "217162071070596063",
-        "2446514328831260671"
-      ]
-    },
-    {
-      "ts": 1797734805,
-      "h": [
-        "3546931273663717126",
-        "72342380488686575",
-        "939461372196487427",
-        "217162071070596063",
-        "2446514328831260671"
-      ]
-    },
     {
       "ts": 1797813705,
       "h": [
@@ -10131,6 +10145,17 @@
         "3390936753951151873",
         "1140260650024703",
         "72342380488686575"
+      ]
+    },
+    {
+      "ts": 1797821299,
+      "h": [
+        "66229403916288",
+        "9137736855048224767",
+        "16150101860258378743",
+        "2170238161869631231",
+        "16186117812413521919",
+        "18431900398843264639"
       ]
     }
   ],
