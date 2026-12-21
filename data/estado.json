@@ -8579,7 +8579,30 @@
       "titulo_original": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
       "titular": "OFICIAL: Fortnite Reload llega a Switch 2 con trailer Doomsday",
       "facebook_id": "1469416036253963_122111781399573128",
-      "fecha": "2026-12-21 17:25 UTC"
+      "fecha": "2026-12-21 17:25 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797874667
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 4,
+      "gancho_tipo": null,
+      "ts": 1797874817,
+      "hora_utc": 17,
+      "id": "vandal/noticias/2026355029",
+      "url": "https://vandal.elespanol.com/noticia/2026355029/ken-levine-creador-de-bioshock-aplaude-gta-6-y-su-inmersion-algo-verdaderamente-de-proxima-generacion/",
+      "fuente": "Vandal",
+      "titulo_original": "Ken Levine, creador de BioShock, aplaude GTA 6 y su inmersión: 'Algo verdaderamente de próxima generación'",
+      "titular": "Ken Levine dice que GTA 6 es la primera nueva generación",
+      "facebook_id": "1469416036253963_122111784783573128",
+      "fecha": "2026-12-21 17:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9509,6 +9532,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797867670
+    },
+    "2026-12-21 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797874857
     }
   },
   "memes": [
