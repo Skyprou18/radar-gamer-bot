@@ -155,10 +155,15 @@ def _instagram(desde: int, hasta: int) -> dict:
                 "alcance": _metrica(f"{mid}/insights", ["reach"]),
                 "compartidos": _metrica(f"{mid}/insights", ["shares"]),
                 "guardados": _metrica(f"{mid}/insights", ["saved"]),
+                "segundos_medios": (_metrica(f"{mid}/insights", ["ig_reels_avg_watch_time"])
+                                    if m.get("media_product_type") == "REELS" else None),
                 "reacciones": m.get("like_count", 0), "comentarios": m.get("comments_count", 0)}
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         res["publicaciones"] = list(pool.map(medir, recientes))
+    for m in res["publicaciones"]:
+        if m.get("segundos_medios"):
+            m["segundos_medios"] = round(m["segundos_medios"] / 1000, 1)  # Meta lo da en milisegundos
     return res
 
 
@@ -173,6 +178,52 @@ def _cambio(ahora, antes) -> str:
     dif = ahora - antes
     pct = f" ({dif / antes * 100:+.1f} %)" if antes else ""
     return f" · {'+' if dif >= 0 else ''}{_n(dif)} en la semana{pct}"
+
+
+def _resumen_red(seguidores, alcance, vistas, reels: list[dict]) -> dict:
+    """Cifras de una red para la tabla Facebook vs Instagram (y para comparar con la semana anterior)."""
+    segs = [r["segundos_medios"] for r in reels if r.get("segundos_medios")]
+    vistas_reels = sum(r.get("vistas") or 0 for r in reels)
+    return {"seguidores": seguidores, "alcance": alcance, "vistas": vistas, "reels": len(reels),
+            "vistas_por_reel": vistas_reels // len(reels) if reels else None,
+            "segundos": round(sum(segs) / len(segs), 1) if segs else None,
+            "reacciones": sum(r.get("reacciones") or 0 for r in reels) if reels else None,
+            "comentarios": sum(r.get("comentarios") or 0 for r in reels) if reels else None,
+            "compartidos": sum(r.get("compartidos") or 0 for r in reels) if reels else None}
+
+
+_FILAS_RED = [("Seguidores", "seguidores"), ("Personas alcanzadas", "alcance"), ("Visualizaciones", "vistas"),
+              ("Reels publicados", "reels"), ("Vistas por Reel", "vistas_por_reel"),
+              ("Segundos vistos por Reel", "segundos"), ("Reacciones en Reels", "reacciones"),
+              ("Comentarios en Reels", "comentarios"), ("Compartidos de Reels", "compartidos")]
+
+
+def _celda(ahora, antes) -> str:
+    if ahora is None:
+        return "—"
+    txt = f"{ahora:.1f} s".replace(".", ",") if isinstance(ahora, float) else _n(ahora)
+    if antes is None:
+        return txt
+    if ahora > antes:
+        return f"{txt} ⬆️"
+    return f"{txt} ⬇️" if ahora < antes else f"{txt} ="
+
+
+def _tabla_redes(res: dict, previo: dict) -> list[str]:
+    """Decisión del usuario (21/12/2026): Facebook e Instagram siempre por separado, con la semana anterior."""
+    fb, ig = res.get("facebook") or {}, res.get("instagram") or {}
+    pfb, pig = (previo or {}).get("facebook") or {}, (previo or {}).get("instagram") or {}
+    L = ["## ⚖️ Facebook e Instagram por separado (esta semana · semana anterior)", "",
+         "| | Facebook | FB sem. anterior | Instagram | IG sem. anterior |", "|---|---:|---:|---:|---:|"]
+    for nombre, k in _FILAS_RED:
+        def ant(d):
+            v = d.get(k)
+            return "—" if v is None else (f"{v:.1f} s".replace(".", ",") if isinstance(v, float) else _n(v))
+        L.append(f"| {nombre} | {_celda(fb.get(k), pfb.get(k))} | {ant(pfb)} | "
+                 f"{_celda(ig.get(k), pig.get(k))} | {ant(pig)} |")
+    L += ["", "⬆️ sube · ⬇️ baja · = igual, contra la semana anterior. Las cifras de cada Reel suman todo lo que "
+          "lleva desde que salió.", ""]
+    return L
 
 
 def _historial(ruta: Path) -> list[dict]:
@@ -240,8 +291,11 @@ def generar() -> str:
     ruta_hist = pagina.datos_dir() / "historial.json"
     hist = _historial(ruta_hist)
     anterior = next((h for h in reversed(hist) if h["ts"] <= hasta - 6 * 86400), hist[0] if hist else {})
+    ig_reels = [m for m in ig.get("publicaciones", []) if m.get("tipo") == "reel"]
+    redes = {"facebook": _resumen_red(fb.get("seguidores"), fb.get("alcance"), fb.get("vistas"), fb["reels"]),
+             "instagram": _resumen_red(ig.get("seguidores"), ig.get("alcance"), ig.get("vistas"), ig_reels)}
     hist.append({"ts": hasta, "fecha": time.strftime("%Y-%m-%d", time.gmtime(hasta)),
-                 "facebook": fb.get("seguidores"), "instagram": ig.get("seguidores")})
+                 "facebook": fb.get("seguidores"), "instagram": ig.get("seguidores"), "redes": redes})
     ruta_hist.write_text(json.dumps(hist[-104:], ensure_ascii=False, indent=1), encoding="utf-8")
 
     reels = fb["reels"]
@@ -253,8 +307,9 @@ def generar() -> str:
          "## 👥 Seguidores",
          f"- **Facebook:** {_n(fb.get('seguidores'))}{_cambio(fb.get('seguidores'), anterior.get('facebook'))}",
          f"- **Instagram{' @' + ig['usuario'] if ig.get('usuario') else ''}:** "
-         f"{_n(ig.get('seguidores'))}{_cambio(ig.get('seguidores'), anterior.get('instagram'))}", "",
-         "## 📊 Facebook esta semana",
+         f"{_n(ig.get('seguidores'))}{_cambio(ig.get('seguidores'), anterior.get('instagram'))}", ""]
+    L += _tabla_redes(redes, anterior.get("redes") or {})
+    L += ["## 📊 Facebook esta semana",
          f"- Personas alcanzadas: **{_n(fb.get('alcance'))}**",
          f"- Visualizaciones del contenido: **{_n(fb.get('vistas'))}**",
          f"- Interacciones: **{_n(fb.get('interacciones'))}**",

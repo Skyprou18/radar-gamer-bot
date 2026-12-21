@@ -51,13 +51,49 @@
   "ts": 1797212925,
   "fecha": "2026-12-14",
   "facebook": 28,
-  "instagram": 11
+  "instagram": 11,
+  "redes": {
+   "facebook": {
+    "seguidores": 28,
+    "alcance": 5003,
+    "vistas": 6594,
+    "reels": 100,
+    "vistas_por_reel": 34,
+    "segundos": 3.3,
+    "compartidos": 0,
+    "nota": "rellenado a mano desde el informe del 14/12/2026"
+   },
+   "instagram": {
+    "seguidores": 11,
+    "alcance": 10670,
+    "vistas": 15251,
+    "nota": "rellenado a mano desde el informe del 14/12/2026"
+   }
+  }
  },
  {
   "ts": 1797266026,
   "fecha": "2026-12-14",
   "facebook": 28,
-  "instagram": 11
+  "instagram": 11,
+  "redes": {
+   "facebook": {
+    "seguidores": 28,
+    "alcance": 5003,
+    "vistas": 6594,
+    "reels": 100,
+    "vistas_por_reel": 34,
+    "segundos": 3.3,
+    "compartidos": 0,
+    "nota": "rellenado a mano desde el informe del 14/12/2026"
+   },
+   "instagram": {
+    "seguidores": 11,
+    "alcance": 10670,
+    "vistas": 15251,
+    "nota": "rellenado a mano desde el informe del 14/12/2026"
+   }
+  }
  },
  {
   "ts": 1797867831,
