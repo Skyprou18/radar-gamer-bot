@@ -8563,7 +8563,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797873829
+      "medido_ts": 1797885051
     },
     {
       "tema": "fortnite",
@@ -8665,7 +8665,31 @@
       "titulo_original": "Rainbow Six Siege x Doom: Official Teaser Trailer",
       "titular": "Rainbow Six Siege x Doom revela el outfit Doom Slayer Elite para Tachanka",
       "facebook_id": "1469416036253963_122111830137573128",
-      "fecha": "2026-12-21 20:25 UTC"
+      "fecha": "2026-12-21 20:25 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797885051
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797885189,
+      "hora_utc": 20,
+      "id": "yt:1DIk-AHV9As",
+      "url": "https://www.youtube.com/watch?v=1DIk-AHV9As",
+      "fuente": "IGN",
+      "titulo_original": "Rainbow Six Siege x Doom: Official Teaser Trailer",
+      "titular": "Rainbow Six Siege x Doom revela tráiler oficial del crossover",
+      "facebook_id": "122111831307573128",
+      "fecha": "2026-12-21 20:33 UTC",
+      "instagram_id": "18142518029497934"
     }
   ],
   "comentarios_vistos": [
@@ -10338,14 +10362,6 @@
   ],
   "clips_drive": [
     {
-      "id": "17vaTx8cmjF9CHmaKxlbaNlVoKBkwzHsg",
-      "ts": 1797273703
-    },
-    {
-      "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
-      "ts": 1797279941
-    },
-    {
       "id": "1sDRpNpbvJc8uAjcOCW2pBBodQ47L_yiC",
       "ts": 1797280535
     },
@@ -10408,6 +10424,10 @@
     {
       "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
       "ts": 1797873924
+    },
+    {
+      "id": "1oyhrub9VyxwdTCCPlJLgfHrWj6-oZchs",
+      "ts": 1797885189
     }
   ],
   "conversacion": [
