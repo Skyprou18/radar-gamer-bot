@@ -8556,7 +8556,30 @@
       "titulo_original": "Dónde ver el Nintendo Direct de la película de The Legend of Zelda y a qué hora empieza",
       "titular": "Nintendo Direct muestra primeras imágenes de la película de The Legend of Zelda",
       "facebook_id": "1469416036253963_122111755131573128",
-      "fecha": "2026-12-21 15:40 UTC"
+      "fecha": "2026-12-21 15:40 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797873829
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797873924,
+      "hora_utc": 17,
+      "id": "yt:yQp2XzK9eyk",
+      "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk",
+      "fuente": "Nintendo of America",
+      "titulo_original": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
+      "titular": "OFICIAL: Fortnite Reload llega a Switch 2 con trailer Doomsday",
+      "facebook_id": "1469416036253963_122111781399573128",
+      "fecha": "2026-12-21 17:25 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10207,14 +10230,6 @@
   ],
   "clips_drive": [
     {
-      "id": "13z2CCgDQrD-swMQH7X-T-ten9v-V_bf1",
-      "ts": 1797216208
-    },
-    {
-      "id": "1COGB8SOWxZo8oNNYDfint4xHWEd5aip8",
-      "ts": 1797258444
-    },
-    {
       "id": "17vaTx8cmjF9CHmaKxlbaNlVoKBkwzHsg",
       "ts": 1797273703
     },
@@ -10281,6 +10296,10 @@
     {
       "id": "1oT9pE-SWv45nagY5m2Q_nIvQsOfRtEFC",
       "ts": 1797792038
+    },
+    {
+      "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
+      "ts": 1797873924
     }
   ],
   "conversacion": [
