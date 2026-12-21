@@ -8690,6 +8690,23 @@
       "facebook_id": "122111831307573128",
       "fecha": "2026-12-21 20:33 UTC",
       "instagram_id": "18142518029497934"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797885465,
+      "hora_utc": 20,
+      "id": "yt:yQp2XzK9eyk",
+      "url": "https://www.youtube.com/watch?v=yQp2XzK9eyk",
+      "fuente": "Nintendo of America",
+      "titulo_original": "Fortnite Reload – Doomsday Trailer – Nintendo Switch 2",
+      "titular": "Fortnite Reload: ¡Nuevo tráiler Doomsday en Switch 2!",
+      "facebook_id": "122111831973573128",
+      "fecha": "2026-12-21 20:37 UTC",
+      "instagram_id": "18141184066754977"
     }
   ],
   "comentarios_vistos": [
@@ -10362,10 +10379,6 @@
   ],
   "clips_drive": [
     {
-      "id": "1sDRpNpbvJc8uAjcOCW2pBBodQ47L_yiC",
-      "ts": 1797280535
-    },
-    {
       "id": "1AGyE1yPB8l_SMOxwbeL_NPD-Xg9j03uf",
       "ts": 1797345569
     },
@@ -10428,6 +10441,10 @@
     {
       "id": "1oyhrub9VyxwdTCCPlJLgfHrWj6-oZchs",
       "ts": 1797885189
+    },
+    {
+      "id": "1DfMX2C1V87yG3io_soJZBp8gNBaJFhPe",
+      "ts": 1797885465
     }
   ],
   "conversacion": [
