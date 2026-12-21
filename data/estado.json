@@ -8627,6 +8627,22 @@
       "facebook_id": "122111803611573128",
       "fecha": "2026-12-21 18:40 UTC",
       "instagram_id": "18060584381585405"
+    },
+    {
+      "tema": "halo",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "gancho_tipo": null,
+      "ts": 1797881977,
+      "hora_utc": 19,
+      "id": "https://www.hobbyconsolas.com/videojuegos/nuevo-xbox-elite-series-3-tendra-carcasas-intercambiables-asegura-un-nuevo-informe-ya-se-han-filtrado-los-disenos-halo-fable-25o-aniversario-marca_7076368_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/nuevo-xbox-elite-series-3-tendra-carcasas-intercambiables-asegura-un-nuevo-informe-ya-se-han-filtrado-los-disenos-halo-fable-25o-aniversario-marca_7076368_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "El nuevo Xbox Elite Series 3 tendrá carcasas intercambiables, asegura un nuevo informe, y ya se han filtrado los diseños de Halo, Fable y el 25º aniversario de la marca",
+      "titular": "FILTRACIÓN: Xbox Elite Series 3 con carcasas intercambiables de Halo y Fable",
+      "facebook_id": "1469416036253963_122111821731573128",
+      "fecha": "2026-12-21 19:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9566,6 +9582,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797878476
+    },
+    "2026-12-21 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797882015
     }
   },
   "memes": [
