@@ -6,27 +6,27 @@
 - **Instagram @r4dargamer:** 11 · +0 en la semana (+0.0 %)
 
 ## 📊 Facebook esta semana
-- Personas alcanzadas: **2.942**
-- Visualizaciones del contenido: **3.728**
+- Personas alcanzadas: **2.951**
+- Visualizaciones del contenido: **3.739**
 - Interacciones: **57**
-- Reels publicados: **48** · vistas de esos Reels: **3.329** · media por Reel: **69**
+- Reels publicados: **47** · vistas de esos Reels: **3.317** · media por Reel: **70**
 - Compartidos de Reels: **0** (la señal que más valora Facebook)
 - Segundos que se ve cada Reel de media: **2.8 s** de unos 20 s (retención: cuanto más cerca del final, más lo reparte Facebook)
 
 ## 🎯 Metas de Meta para monetizar (creadores parecidos que ya cobran)
 - Reproducción media de los reels: **2.8 s** de **15,2 s** ⏳
-- Visualizaciones: **3.728** esta semana → unas **14.912** al mes de **2.900** ✅
+- Visualizaciones: **3.739** esta semana → unas **14.956** al mes de **2.900** ✅
 
 ## 📸 Instagram esta semana
-- Cuentas alcanzadas: **3.702** · visualizaciones: **4.706**
-- Visitas al perfil: **2** · interacciones: **46**
-- Publicaciones de la semana: **47**
+- Cuentas alcanzadas: **3.702** · visualizaciones: **4.714**
+- Visitas al perfil: **2** · interacciones: **47**
+- Publicaciones de la semana: **46**
 
 ## 🪝 Prueba de ganchos (primeros 3 segundos)
 
 | Gancho | Reels | Seg. vistos (media) | Vistas (media) | 🔁 |
 |---|---:|---:|---:|---:|
-| visual | 38 | 2.7 s | 71 | 0 |
+| visual | 37 | 2.7 s | 72 | 0 |
 
 Con 5 reels o más de cada tipo ya se puede elegir el ganador (el de más segundos vistos) y usarlo siempre.
 
@@ -34,7 +34,7 @@ Con 5 reels o más de cada tipo ya se puede elegir el ganador (el de más segund
 
 | Formato | Posts | 💬 Comentarios | 🔁 Compartidos | ❤️ Reacciones |
 |---|---:|---:|---:|---:|
-| noticia | 37 | 0.0 | 0.0 | 0.5 |
+| noticia | 37 | 0.0 | 0.0 | 0.4 |
 | debate | 4 | 0.0 | 0.0 | 0.2 |
 | nostalgia | 3 | 0.0 | 0.0 | 0.3 |
 | ofertas | 3 | 0.0 | 0.0 | 0.0 |
@@ -55,13 +55,13 @@ Objetivo del consejo: que cada formato de conversación saque **el doble** de co
 | 161 | 2.3 | 0 | 0 | 0 | [90 minutos de gameplay de Divinity en PAX East](https://www.facebook.com/reel/1760878972716269/) |
 
 ## 💡 Candidato para promocionar
-[Red Dead Redemption recibe mod gratuito que lleva el motor al límite tras 3 años](https://www.facebook.com/reel/2854862074915032/) tuvo 222 vistas, más del doble de la media (69). Si se quiere probar publicidad, es el que ya demostró que gusta.
+[Red Dead Redemption recibe mod gratuito que lleva el motor al límite tras 3 años](https://www.facebook.com/reel/2854862074915032/) tuvo 222 vistas, más del doble de la media (70). Si se quiere probar publicidad, es el que ya demostró que gusta.
 
 ## 🏆 Mejores de Instagram
 
 | Vistas | Alcance | 🔁 | 💾 | Tipo | Publicación |
 |---:|---:|---:|---:|---|---|
-| 171 | 118 | 0 | 1 | reel | [🎮 El único SSD de edición limitada de Cyberpunk 2077, valorado en $995.00, fue d](https://www.instagram.com/reel/DhA2EvdRSRO/) |
+| 171 | 119 | 0 | 1 | reel | [🎮 El único SSD de edición limitada de Cyberpunk 2077, valorado en $995.00, fue d](https://www.instagram.com/reel/DhA2EvdRSRO/) |
 | 145 | 115 | 0 | 0 | reel | [🎮 Archivos ocultos de Hollow Knight: Silksong revelan pistas sobre el regreso de](https://www.instagram.com/reel/Dg_yALKqxjo/) |
 | 143 | 113 | 0 | 0 | reel | [🚨 Incluye la espada Stormbreaker y el visor de Cyclops en el nuevo modo](https://www.instagram.com/reel/Dg8U0DMt_oq/) |
 | 142 | 114 | 1 | 0 | reel | [🚨 El trailer muestra a Superman con un nuevo poder devastador](https://www.instagram.com/reel/DhGSVzUyzNE/) |
