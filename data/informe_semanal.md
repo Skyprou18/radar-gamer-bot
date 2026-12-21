@@ -1,34 +1,32 @@
-# 📈 Informe semanal — 14/12/2026
-Últimos 7 días (07/12 → 14/12).
+# 📈 Informe semanal — 21/12/2026
+Últimos 7 días (14/12 → 21/12).
 
 ## 👥 Seguidores
-- **Facebook:** 28 · +3 en la semana (+12.0 %)
-- **Instagram @r4dargamer:** 11 · +3 en la semana (+37.5 %)
+- **Facebook:** 29 · +1 en la semana (+3.6 %)
+- **Instagram @r4dargamer:** 11 · +0 en la semana (+0.0 %)
 
 ## 📊 Facebook esta semana
-- Personas alcanzadas: **5.003**
-- Visualizaciones del contenido: **6.594**
-- Interacciones: **31**
-- Reels publicados: **100** · vistas de esos Reels: **3.435** · media por Reel: **34**
+- Personas alcanzadas: **2.942**
+- Visualizaciones del contenido: **3.728**
+- Interacciones: **57**
+- Reels publicados: **48** · vistas de esos Reels: **3.329** · media por Reel: **69**
 - Compartidos de Reels: **0** (la señal que más valora Facebook)
-- Segundos que se ve cada Reel de media: **3.3 s** de unos 20 s (retención: cuanto más cerca del final, más lo reparte Facebook)
+- Segundos que se ve cada Reel de media: **2.8 s** de unos 20 s (retención: cuanto más cerca del final, más lo reparte Facebook)
 
 ## 🎯 Metas de Meta para monetizar (creadores parecidos que ya cobran)
-- Reproducción media de los reels: **3.3 s** de **15,2 s** ⏳
-- Visualizaciones: **6.594** esta semana → unas **26.376** al mes de **2.900** ✅
+- Reproducción media de los reels: **2.8 s** de **15,2 s** ⏳
+- Visualizaciones: **3.728** esta semana → unas **14.912** al mes de **2.900** ✅
 
 ## 📸 Instagram esta semana
-- Cuentas alcanzadas: **10.670** · visualizaciones: **15.251**
-- Visitas al perfil: **23** · interacciones: **389**
-- Publicaciones de la semana: **60**
+- Cuentas alcanzadas: **3.702** · visualizaciones: **4.706**
+- Visitas al perfil: **2** · interacciones: **46**
+- Publicaciones de la semana: **47**
 
 ## 🪝 Prueba de ganchos (primeros 3 segundos)
 
 | Gancho | Reels | Seg. vistos (media) | Vistas (media) | 🔁 |
 |---|---:|---:|---:|---:|
-| dato | 63 | 2.8 s | 27 | 0 |
-| pregunta | 11 | 4.7 s | 15 | 0 |
-| visual | 12 | 5.0 s | 50 | 0 |
+| visual | 38 | 2.7 s | 71 | 0 |
 
 Con 5 reels o más de cada tipo ya se puede elegir el ganador (el de más segundos vistos) y usarlo siempre.
 
@@ -36,10 +34,10 @@ Con 5 reels o más de cada tipo ya se puede elegir el ganador (el de más segund
 
 | Formato | Posts | 💬 Comentarios | 🔁 Compartidos | ❤️ Reacciones |
 |---|---:|---:|---:|---:|
-| noticia | 55 | 0.0 | 0.0 | 0.0 |
-| debate | 2 | 0.0 | 0.0 | 0.0 |
-| nostalgia | 2 | 0.0 | 0.0 | 0.0 |
-| ofertas | 1 | 0.0 | 0.0 | 0.0 |
+| noticia | 37 | 0.0 | 0.0 | 0.5 |
+| debate | 4 | 0.0 | 0.0 | 0.2 |
+| nostalgia | 3 | 0.0 | 0.0 | 0.3 |
+| ofertas | 3 | 0.0 | 0.0 | 0.0 |
 
 Objetivo del consejo: que cada formato de conversación saque **el doble** de comentarios + compartidos por post que una noticia. El que no llegue en 2 semanas, se cambia.
 
@@ -47,41 +45,41 @@ Objetivo del consejo: que cada formato de conversación saque **el doble** de co
 
 | Vistas | Seg. vistos | 🔁 | 💬 | ❤️ | Reel |
 |---:|---:|---:|---:|---:|---|
-| 209 | 4.8 | 0 | 0 | 0 | [Digimon Story: expansión A Hero’s Eternal Legacy llega en 2027](https://www.facebook.com/reel/2219552595655534/) |
-| 209 | 4.2 | 0 | 0 | 0 | [Kingdom Hearts 4 revela su trailer en los Game Awards 2026](https://www.facebook.com/reel/1837701997179639/) |
-| 203 | 4.1 | 0 | 0 | 0 | [Veera presenta su primer tráiler oficial](https://www.facebook.com/reel/1225121076881994/) |
-| 191 | 3.6 | 0 | 0 | 1 | [The Witcher 4 alcanza 1 millón de wishlists en menos de 24 horas](https://www.facebook.com/reel/1879084553273560/) |
-| 189 | 4.6 | 0 | 0 | 0 | [El remake de BioShock recupera armas y plásmidos a la vez](https://www.facebook.com/reel/1867844327581351/) |
-| 177 | 3.6 | 0 | 0 | 1 | [The Simpsons: Hit and Run mostrará su gameplay el 19 de abril de 2027](https://www.facebook.com/reel/1458618246256239/) |
-| 168 | 5.1 | 0 | 0 | 0 | [PIRA_real lanza Wesker y dice: "¡Uchii, owae!"](https://www.facebook.com/reel/2218283045732361/) |
-| 166 | 5.2 | 0 | 0 | 1 | [Resident Evil Fragments cuenta el origen del zombie icónico en 2027](https://www.facebook.com/reel/1838730024029275/) |
+| 222 | 4.3 | 0 | 0 | 0 | [Red Dead Redemption recibe mod gratuito que lleva el motor al límite tras 3 años](https://www.facebook.com/reel/2854862074915032/) |
+| 212 | 3.8 | 0 | 0 | 1 | [The Witcher 4 muestra medallón Lynx que solo se ve 20 veces](https://www.facebook.com/reel/1678948777362451/) |
+| 212 | 2.7 | 0 | 0 | 0 | [ELDEN RING - 35% de descuento](https://www.facebook.com/reel/1207634261946388/) |
+| 206 | 4.4 | 0 | 0 | 0 | [Final Fantasy VII Revelation necesita 250 GB en PC](https://www.facebook.com/reel/1535231108494356/) |
+| 203 | 2.5 | 0 | 0 | 0 | [Stranger Than Heaven: demo gratis con arma exclusiva](https://www.facebook.com/reel/1523062243101368/) |
+| 193 | 3.7 | 0 | 0 | 0 | [Metal Gear Solid 1 ahora a 60 fps con el mod MGSM2Fix 4.0.5](https://www.facebook.com/reel/2055434715861320/) |
+| 193 | 2.9 | 0 | 0 | 0 | [FILTRACIÓN: Sauron y el Anillo Único llegan a Fortnite este 1 de enero](https://www.facebook.com/reel/2217316325559272/) |
+| 161 | 2.3 | 0 | 0 | 0 | [90 minutos de gameplay de Divinity en PAX East](https://www.facebook.com/reel/1760878972716269/) |
 
 ## 💡 Candidato para promocionar
-[Digimon Story: expansión A Hero’s Eternal Legacy llega en 2027](https://www.facebook.com/reel/2219552595655534/) tuvo 209 vistas, más del doble de la media (34). Si se quiere probar publicidad, es el que ya demostró que gusta.
+[Red Dead Redemption recibe mod gratuito que lleva el motor al límite tras 3 años](https://www.facebook.com/reel/2854862074915032/) tuvo 222 vistas, más del doble de la media (69). Si se quiere probar publicidad, es el que ya demostró que gusta.
 
 ## 🏆 Mejores de Instagram
 
 | Vistas | Alcance | 🔁 | 💾 | Tipo | Publicación |
 |---:|---:|---:|---:|---|---|
-| 219 | 175 | 2 | 3 | reel | [🎮 En The Game Awards 2026, Atlus mostró un breve vistazo del nuevo protagonista ](https://www.instagram.com/reel/Dg0nE2ohVit/) |
-| 163 | 124 | 0 | 2 | reel | [🚨 ÚLTIMA HORA](https://www.instagram.com/reel/DgzBhmdqx4X/) |
-| 157 | 117 | 0 | 0 | reel | [🤔 ¿Qué está pasando?](https://www.instagram.com/reel/Dg3MNDTIJqd/) |
-| 155 | 119 | 0 | 0 | reel | [🎮 Ali‑A dijo que con su código se desbloquea un token pirata ilimitado y la comu](https://www.instagram.com/reel/Dg5U_fIBwKA/) |
-| 152 | 119 | 0 | 0 | reel | [🎮 Jake Strasser pidió cancelar Game Pass y boicotear Xbox, y Microsoft respondió](https://www.instagram.com/reel/Dgz9uANBa9t/) |
+| 171 | 118 | 0 | 1 | reel | [🎮 El único SSD de edición limitada de Cyberpunk 2077, valorado en $995.00, fue d](https://www.instagram.com/reel/DhA2EvdRSRO/) |
+| 145 | 115 | 0 | 0 | reel | [🎮 Archivos ocultos de Hollow Knight: Silksong revelan pistas sobre el regreso de](https://www.instagram.com/reel/Dg_yALKqxjo/) |
+| 143 | 113 | 0 | 0 | reel | [🚨 Incluye la espada Stormbreaker y el visor de Cyclops en el nuevo modo](https://www.instagram.com/reel/Dg8U0DMt_oq/) |
+| 142 | 114 | 1 | 0 | reel | [🚨 El trailer muestra a Superman con un nuevo poder devastador](https://www.instagram.com/reel/DhGSVzUyzNE/) |
+| 142 | 118 | 0 | 0 | reel | [🎮 El tráiler debutó en The Game Awards 2026 y promete el mayor remake de la hist](https://www.instagram.com/reel/Dg-6LnPN64m/) |
 
 ## ⏰ Programado vs publicado
 
 | Día (UTC) | Publicaciones | Reels |
 |---|---:|---:|
-| 07/12 | 2/6 | 3/8 |
-| 08/12 | 6/6 | 8/8 |
-| 09/12 | 4/6 | 5/8 |
-| 10/12 | 6/6 | 8/8 |
-| 11/12 | 6/6 | 6/8 |
-| 12/12 | 6/6 | 8/8 |
-| 13/12 | 6/6 | 8/8 |
+| 14/12 | 6/6 | 3/3 |
+| 15/12 | 6/6 | 3/3 |
+| 16/12 | 6/6 | 3/3 |
+| 17/12 | 6/6 | 3/3 |
+| 18/12 | 6/6 | 3/3 |
+| 19/12 | 6/6 | 3/3 |
+| 20/12 | 6/6 | 3/3 |
 
-Total: **36/42 publicaciones** y **46/56 reels**. Lo que falta son ejecuciones que GitHub no lanzó a tiempo o franjas sin noticias con material.
+Total: **42/42 publicaciones** y **21/21 reels**. Lo que falta son ejecuciones que GitHub no lanzó a tiempo o franjas sin noticias con material.
 
 ## 🎯 Camino a la invitación de monetización
 Meta no publica cifras: invita a las páginas con **crecimiento constante**, **vistas en Reels que suben semana a semana**, contenido con aporte propio y la cuenta sin avisos. Lo que hay que vigilar aquí:
