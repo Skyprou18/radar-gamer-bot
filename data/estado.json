@@ -8521,6 +8521,19 @@
       "facebook_id": "122111541681573128",
       "fecha": "2026-12-21 02:48 UTC",
       "instagram_id": "17970670670983599"
+    },
+    {
+      "formato": "conversacion:debate",
+      "tema": "debate",
+      "ts": 1797824267,
+      "hora_utc": 3,
+      "id": "conversacion:debate:https://www.hobbyconsolas.com/videojuegos/epic-games-cambia-los-terminos-servicio-aplicables-fortnite-mas-juegos-hace-responsables-los-padres-que-hagan-sus-hijos-incluido-gastar-dinero-su-tarjeta_7075827_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/epic-games-cambia-los-terminos-servicio-aplicables-fortnite-mas-juegos-hace-responsables-los-padres-que-hagan-sus-hijos-incluido-gastar-dinero-su-tarjeta_7075827_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Epic Games cambia los términos de servicio, aplicables a Fortnite y más juegos, y hace responsables a los padres de lo que hagan sus hijos, incluido gastar dinero de su tarjeta",
+      "titular": "¿Es justo que Epic haga responsables a los padres de compras de Fortnite?",
+      "facebook_id": "1469416036253963_122111551203573128",
+      "fecha": "2026-12-21 03:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9440,6 +9453,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797821333
+    },
+    "2026-12-21 03:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797824267
     }
   },
   "memes": [
@@ -10422,6 +10440,11 @@
       "formato": "nostalgia",
       "id": "Need for Speed: Underground 2",
       "ts": 1797737864
+    },
+    {
+      "formato": "debate",
+      "id": "https://www.hobbyconsolas.com/videojuegos/epic-games-cambia-los-terminos-servicio-aplicables-fortnite-mas-juegos-hace-responsables-los-padres-que-hagan-sus-hijos-incluido-gastar-dinero-su-tarjeta_7075827_0.html",
+      "ts": 1797824267
     }
   ]
 }
