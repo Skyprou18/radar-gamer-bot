@@ -8642,7 +8642,30 @@
       "titulo_original": "El nuevo Xbox Elite Series 3 tendrá carcasas intercambiables, asegura un nuevo informe, y ya se han filtrado los diseños de Halo, Fable y el 25º aniversario de la marca",
       "titular": "FILTRACIÓN: Xbox Elite Series 3 con carcasas intercambiables de Halo y Fable",
       "facebook_id": "1469416036253963_122111821731573128",
-      "fecha": "2026-12-21 19:39 UTC"
+      "fecha": "2026-12-21 19:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797884622
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "gancho_tipo": null,
+      "ts": 1797884711,
+      "hora_utc": 20,
+      "id": "yt:1DIk-AHV9As",
+      "url": "https://www.youtube.com/watch?v=1DIk-AHV9As",
+      "fuente": "IGN",
+      "titulo_original": "Rainbow Six Siege x Doom: Official Teaser Trailer",
+      "titular": "Rainbow Six Siege x Doom revela el outfit Doom Slayer Elite para Tachanka",
+      "facebook_id": "1469416036253963_122111830137573128",
+      "fecha": "2026-12-21 20:25 UTC"
     }
   ],
   "comentarios_vistos": [
