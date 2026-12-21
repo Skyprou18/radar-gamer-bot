@@ -106,5 +106,35 @@
   "fecha": "2026-12-21",
   "facebook": 29,
   "instagram": 11
+ },
+ {
+  "ts": 1797877739,
+  "fecha": "2026-12-21",
+  "facebook": 29,
+  "instagram": 11,
+  "redes": {
+   "facebook": {
+    "seguidores": 29,
+    "alcance": 2951,
+    "vistas": 3739,
+    "reels": 47,
+    "vistas_por_reel": 70,
+    "segundos": 2.8,
+    "reacciones": 21,
+    "comentarios": 2,
+    "compartidos": 0
+   },
+   "instagram": {
+    "seguidores": 11,
+    "alcance": 3702,
+    "vistas": 4714,
+    "reels": 46,
+    "vistas_por_reel": 118,
+    "segundos": 4.9,
+    "reacciones": 44,
+    "comentarios": 0,
+    "compartidos": 10
+   }
+  }
  }
 ]

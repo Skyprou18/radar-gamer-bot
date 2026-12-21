@@ -5,11 +5,27 @@
 - **Facebook:** 29 · +1 en la semana (+3.6 %)
 - **Instagram @r4dargamer:** 11 · +0 en la semana (+0.0 %)
 
+## ⚖️ Facebook e Instagram por separado (esta semana · semana anterior)
+
+| | Facebook | FB sem. anterior | Instagram | IG sem. anterior |
+|---|---:|---:|---:|---:|
+| Seguidores | 29 ⬆️ | 28 | 11 = | 11 |
+| Personas alcanzadas | 2.951 ⬇️ | 5.003 | 3.702 ⬇️ | 10.670 |
+| Visualizaciones | 3.739 ⬇️ | 6.594 | 4.714 ⬇️ | 15.251 |
+| Reels publicados | 47 ⬇️ | 100 | 46 | — |
+| Vistas por Reel | 70 ⬆️ | 34 | 118 | — |
+| Segundos vistos por Reel | 2,8 s ⬇️ | 3,3 s | 4,9 s | — |
+| Reacciones en Reels | 21 | — | 44 | — |
+| Comentarios en Reels | 2 | — | 0 | — |
+| Compartidos de Reels | 0 = | 0 | 10 | — |
+
+⬆️ sube · ⬇️ baja · = igual, contra la semana anterior. Las cifras de cada Reel suman todo lo que lleva desde que salió.
+
 ## 📊 Facebook esta semana
 - Personas alcanzadas: **2.951**
 - Visualizaciones del contenido: **3.739**
 - Interacciones: **57**
-- Reels publicados: **47** · vistas de esos Reels: **3.317** · media por Reel: **70**
+- Reels publicados: **47** · vistas de esos Reels: **3.318** · media por Reel: **70**
 - Compartidos de Reels: **0** (la señal que más valora Facebook)
 - Segundos que se ve cada Reel de media: **2.8 s** de unos 20 s (retención: cuanto más cerca del final, más lo reparte Facebook)
 
