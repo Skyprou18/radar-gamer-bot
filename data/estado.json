@@ -8910,6 +8910,22 @@
       "facebook_id": "122112141963573128",
       "fecha": "2026-12-22 18:42 UTC",
       "instagram_id": "18093892253281427"
+    },
+    {
+      "tema": "gta",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "gancho_tipo": null,
+      "ts": 1797968378,
+      "hora_utc": 19,
+      "id": "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/",
+      "url": "https://www.polygon.com/gta-6-rockstar-action-figures-announced-sideshow-collectibles/",
+      "fuente": "Polygon",
+      "titulo_original": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
+      "titular": "GTA 6 llegará a PC en los primeros tres meses de 2027",
+      "facebook_id": "1469416036253963_122112155355573128",
+      "fecha": "2026-12-22 19:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9869,6 +9885,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797964969
+    },
+    "2026-12-22 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797968418
     }
   },
   "memes": [
