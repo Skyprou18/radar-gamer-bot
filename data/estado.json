@@ -8885,7 +8885,31 @@
       "titulo_original": "Twitch Streamer xQc Accused Of Vibe-Coding Rip-Off Of Unreleased Indie Game After Playing Its Steam Demo",
       "titular": "xQc acusado de copiar juego indie tras usar su demo",
       "facebook_id": "1469416036253963_122112121659573128",
-      "fecha": "2026-12-22 17:38 UTC"
+      "fecha": "2026-12-22 17:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797964648
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797964939,
+      "hora_utc": 18,
+      "id": "vandal/noticias/2026356026",
+      "url": "https://vandal.elespanol.com/noticia/2026356026/el-nuevo-juego-gratis-misterioso-de-epic-games-store-tiene-resenas-extremadamente-positivas-en-steam/",
+      "fuente": "Vandal",
+      "titulo_original": "El nuevo juego gratis misterioso de Epic Games Store tiene reseñas 'extremadamente positivas' en Steam",
+      "titular": "Dungeon Clawler llega gratis con 88% de reseñas positivas",
+      "facebook_id": "122112141963573128",
+      "fecha": "2026-12-22 18:42 UTC",
+      "instagram_id": "18093892253281427"
     }
   ],
   "comentarios_vistos": [
@@ -9840,6 +9864,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797961156
+    },
+    "2026-12-22 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797964969
     }
   },
   "memes": [
@@ -10543,24 +10572,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1797821299,
-      "h": [
-        "66229403916288",
-        "9137736855048224767",
-        "16150101860258378743",
-        "2170238161869631231",
-        "16186117812413521919",
-        "18431900398843264639"
-      ]
-    },
-    {
-      "ts": 1797878439,
-      "h": [
-        "3965152424242388739",
-        "13384143405567"
-      ]
-    },
-    {
       "ts": 1797900185,
       "h": [
         "6446929360499284096",
@@ -10575,6 +10586,13 @@
         "17363902077242973184",
         "17433699075310538944",
         "433474776225283041"
+      ]
+    },
+    {
+      "ts": 1797964939,
+      "h": [
+        "17355826487189321728",
+        "7090608132032778110"
       ]
     }
   ],
