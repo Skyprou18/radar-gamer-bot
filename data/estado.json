@@ -8762,7 +8762,31 @@
       "titulo_original": "Avatar Legends: The Fighting Game Gets Switch 2 Crossplay And Much More In Patch 5.0",
       "titular": "Avatar Legends añade crossplay Switch 2 y nuevo luchador Tagah",
       "facebook_id": "1469416036253963_122111897013573128",
-      "fecha": "2026-12-22 01:38 UTC"
+      "fecha": "2026-12-22 01:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797907056
+    },
+    {
+      "tema": "roblox",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797907293,
+      "hora_utc": 2,
+      "id": "https://www.dexerto.com/roblox/wwe-launches-official-roblox-game-where-players-battle-the-undertaker-3438635/",
+      "url": "https://www.dexerto.com/roblox/wwe-launches-official-roblox-game-where-players-battle-the-undertaker-3438635/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "WWE launches official Roblox game where players battle The Undertaker",
+      "titular": "WWE: Fight or Ride llega a Roblox con The Undertaker robando títulos",
+      "facebook_id": "122111908071573128",
+      "fecha": "2026-12-22 02:41 UTC",
+      "instagram_id": "17922957858508859"
     }
   ],
   "comentarios_vistos": [
@@ -9697,6 +9721,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797903545
+    },
+    "2026-12-22 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797907327
     }
   },
   "memes": [
@@ -10424,6 +10453,14 @@
         "1729433037167653600",
         "17363902077242973184",
         "18438850663562348552"
+      ]
+    },
+    {
+      "ts": 1797907293,
+      "h": [
+        "17363902077242973184",
+        "17433699075310538944",
+        "433474776225283041"
       ]
     }
   ],
