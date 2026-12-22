@@ -8892,7 +8892,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797964648
+      "medido_ts": 1797975464
     },
     {
       "tema": null,
@@ -9013,6 +9013,22 @@
       "facebook_id": "122112176841573128",
       "fecha": "2026-12-22 21:35 UTC",
       "instagram_id": "18069736913536849"
+    },
+    {
+      "tema": "roblox",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797975672,
+      "hora_utc": 21,
+      "id": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/",
+      "url": "https://www.polygon.com/roblox-lawsuit-ftc-child-safety-predators/",
+      "fuente": "Polygon",
+      "titulo_original": "The US Government Is Officially Suing Roblox",
+      "titular": "FTC demanda a Roblox por fallas en seguridad infantil",
+      "facebook_id": "1469416036253963_122112177525573128",
+      "fecha": "2026-12-22 21:41 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9977,6 +9993,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797968418
+    },
+    "2026-12-22 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797975710
     }
   },
   "memes": [
