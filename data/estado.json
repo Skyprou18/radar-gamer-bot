@@ -8948,7 +8948,31 @@
       "titulo_original": "Fortnite x Smiling Friends - Official Trailer",
       "titular": "Fortnite lanza el trailer oficial del crossover con Smiling Friends",
       "facebook_id": "1469416036253963_122112162753573128",
-      "fecha": "2026-12-22 20:12 UTC"
+      "fecha": "2026-12-22 20:12 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797970989
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797971105,
+      "hora_utc": 20,
+      "id": "yt:bW8b26CxEDA",
+      "url": "https://www.youtube.com/watch?v=bW8b26CxEDA",
+      "fuente": "IGN",
+      "titulo_original": "Fortnite x Smiling Friends - Official Trailer",
+      "titular": "Fortnite se une a Smiling Friends en nuevo tráiler oficial",
+      "facebook_id": "122112164871573128",
+      "fecha": "2026-12-22 20:25 UTC",
+      "instagram_id": "18450758389177736"
     }
   ],
   "comentarios_vistos": [
@@ -10704,6 +10728,10 @@
     {
       "id": "1KJNkuEPBkQ_H5klP4LL355SIZOjtDbGQ",
       "ts": 1797970374
+    },
+    {
+      "id": "1-XD76Le9toWQgm49nC6YHeqLcYJjJABA",
+      "ts": 1797971105
     }
   ],
   "conversacion": [
