@@ -8563,7 +8563,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797885051
+      "medido_ts": 1797899857
     },
     {
       "tema": "fortnite",
@@ -8649,7 +8649,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797884622
+      "medido_ts": 1797899857
     },
     {
       "tema": null,
@@ -8672,7 +8672,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797885051
+      "medido_ts": 1797899857
     },
     {
       "tema": null,
@@ -8722,7 +8722,31 @@
       "titulo_original": "Mientras se pelea en redes sociales defendiendo el uso de la IA, Tim Sweeney prohíbe que se use Fortnite para entrenar modelos generativos: \"eres un hipócrita\"",
       "titular": "Epic prohíbe entrenar IA con Fortnite y llama hipócrita a críticos",
       "facebook_id": "1469416036253963_122111852589573128",
-      "fecha": "2026-12-21 21:38 UTC"
+      "fecha": "2026-12-21 21:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797899857
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1797900185,
+      "hora_utc": 0,
+      "id": "steam:5246700:2026-12-22",
+      "url": "https://store.steampowered.com/app/5246700/",
+      "fuente": "Steam",
+      "titulo_original": "Defilade",
+      "titular": "Defilade lo más vendido en Steam",
+      "facebook_id": "122111886537573128",
+      "fecha": "2026-12-22 00:43 UTC",
+      "instagram_id": "17922157380501306"
     }
   ],
   "comentarios_vistos": [
@@ -8771,31 +8795,6 @@
     "122109436635573128_1144784628163815"
   ],
   "franjas": {
-    "2026-12-07 18:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796672374
-    },
-    "2026-12-07 19:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796672545
-    },
-    "2026-12-07 20:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796677032
-    },
-    "2026-12-07 21:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796679570
-    },
-    "2026-12-07 22:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1796683191
-    },
     "2026-12-08 00:37|reel": {
       "intentos": 1,
       "ok": true,
@@ -9672,6 +9671,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797889148
+    },
+    "2026-12-22 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797900214
     }
   },
   "memes": [
@@ -10366,19 +10370,14 @@
       "tipo": "steam",
       "id": "5335510",
       "ts": 1797821333
+    },
+    {
+      "tipo": "steam",
+      "id": "5246700",
+      "ts": 1797900214
     }
   ],
   "huellas_imagenes": [
-    {
-      "ts": 1797813705,
-      "h": [
-        "11447090582204218424",
-        "578994855501089743",
-        "3390936753951151873",
-        "1140260650024703",
-        "72342380488686575"
-      ]
-    },
     {
       "ts": 1797821299,
       "h": [
@@ -10395,6 +10394,15 @@
       "h": [
         "3965152424242388739",
         "13384143405567"
+      ]
+    },
+    {
+      "ts": 1797900185,
+      "h": [
+        "6446929360499284096",
+        "1729433037167653600",
+        "17363902077242973184",
+        "18438850663562348552"
       ]
     }
   ],
