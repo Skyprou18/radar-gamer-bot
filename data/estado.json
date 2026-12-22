@@ -8925,7 +8925,30 @@
       "titulo_original": "Grand Theft Auto 6 Officially Expands With a Surprise New Release",
       "titular": "GTA 6 llegará a PC en los primeros tres meses de 2027",
       "facebook_id": "1469416036253963_122112155355573128",
-      "fecha": "2026-12-22 19:39 UTC"
+      "fecha": "2026-12-22 19:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797970259
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797970374,
+      "hora_utc": 20,
+      "id": "yt:bW8b26CxEDA",
+      "url": "https://www.youtube.com/watch?v=bW8b26CxEDA",
+      "fuente": "IGN",
+      "titulo_original": "Fortnite x Smiling Friends - Official Trailer",
+      "titular": "Fortnite lanza el trailer oficial del crossover con Smiling Friends",
+      "facebook_id": "1469416036253963_122112162753573128",
+      "fecha": "2026-12-22 20:12 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10619,18 +10642,6 @@
   ],
   "clips_drive": [
     {
-      "id": "1AGyE1yPB8l_SMOxwbeL_NPD-Xg9j03uf",
-      "ts": 1797345569
-    },
-    {
-      "id": "1oUUJn0q_Bbo3HUwrk756kd-Tf6SjT2Yj",
-      "ts": 1797348306
-    },
-    {
-      "id": "11err7R-sBPA9duMtGS6bzPOmF4YzV7Lv",
-      "ts": 1797359100
-    },
-    {
       "id": "17oUpYfmdbcV8cKYT9raljQdIM1E0p-mt",
       "ts": 1797367548
     },
@@ -10689,6 +10700,10 @@
     {
       "id": "1qq0PapZ67woFzVtvoIbUCfRuRCJRBfFL",
       "ts": 1797950110
+    },
+    {
+      "id": "1KJNkuEPBkQ_H5klP4LL355SIZOjtDbGQ",
+      "ts": 1797970374
     }
   ],
   "conversacion": [
