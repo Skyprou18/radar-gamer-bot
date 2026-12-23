@@ -9135,7 +9135,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798051068
+      "medido_ts": 1798067635
     },
     {
       "tema": "zelda",
@@ -9181,7 +9181,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798051068
+      "medido_ts": 1798067635
     },
     {
       "tema": "xqc",
@@ -9260,7 +9260,31 @@
       "titulo_original": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
       "titular": "Fortnite transforma la disco ball en el Ojo de Sauron en Año Nuevo",
       "facebook_id": "1469416036253963_122112559359573128",
-      "fecha": "2026-12-23 21:39 UTC"
+      "fecha": "2026-12-23 21:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798067635
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798067776,
+      "hora_utc": 23,
+      "id": "yt:UCHx3fufL1U",
+      "url": "https://www.youtube.com/watch?v=UCHx3fufL1U",
+      "fuente": "IGN",
+      "titulo_original": "Fortnite x Murder Drones - Official Trailer",
+      "titular": "Fortnite presenta el tráiler oficial de Murder Drones",
+      "facebook_id": "122112580659573128",
+      "fecha": "2026-12-23 23:16 UTC",
+      "instagram_id": "18116751281185583"
     }
   ],
   "comentarios_vistos": [
@@ -10993,6 +11017,10 @@
     {
       "id": "1KJNkuEPBkQ_H5klP4LL355SIZOjtDbGQ",
       "ts": 1798058752
+    },
+    {
+      "id": "1ZDwLAkk427_EnEmgyZQwcVpoF9w6pbRk",
+      "ts": 1798067776
     }
   ],
   "conversacion": [
