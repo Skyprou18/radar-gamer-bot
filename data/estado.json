@@ -9135,7 +9135,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798040255
+      "medido_ts": 1798051068
     },
     {
       "tema": "zelda",
@@ -9174,7 +9174,31 @@
       "titulo_original": "Resident Evil Requiem Anniversary Edition confirma precio y contenidos, incluyendo el DLC Sombras de Spencer y otras sorpresas",
       "titular": "Resident Evil Requiem Anniversary Edition llega el 19 marzo 2027 por 69.99 €",
       "facebook_id": "1469416036253963_122112475239573128",
-      "fecha": "2026-12-23 17:38 UTC"
+      "fecha": "2026-12-23 17:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798051068
+    },
+    {
+      "tema": "xqc",
+      "formato": "reel con voz + clip de Twitch · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798051211,
+      "hora_utc": 18,
+      "id": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+      "url": "https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky",
+      "fuente": "Eurogamer",
+      "titulo_original": "Backlash erupts as popular streamer xQc AI-clones indie game live on camera",
+      "titular": "xQc clona Basement to the Sky con IA en su stream",
+      "facebook_id": "122112493755573128",
+      "fecha": "2026-12-23 18:40 UTC",
+      "instagram_id": "18087625523720629"
     }
   ],
   "comentarios_vistos": [
@@ -10104,6 +10128,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798047544
+    },
+    "2026-12-23 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798051248
     }
   },
   "memes": [
