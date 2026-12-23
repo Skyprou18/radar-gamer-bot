@@ -9128,7 +9128,30 @@
       "titulo_original": "Hollow Knight: Silksong - Steelslayer -- Official Teaser Trailer",
       "titular": "Hollow Knight: Silksword revela su nuevo teaser oficial",
       "facebook_id": "1469416036253963_122112414993573128",
-      "fecha": "2026-12-23 14:36 UTC"
+      "fecha": "2026-12-23 14:36 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798040255
+    },
+    {
+      "tema": "zelda",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798040303,
+      "hora_utc": 15,
+      "id": "https://www.hobbyconsolas.com/videojuegos/nintendo-confirma-que-saga-the-legend-of-zelda-ha-vendido-ya-mas-163-millones-juegos-tal-como-adelanta-web-oficial-pelicula_7077020_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/nintendo-confirma-que-saga-the-legend-of-zelda-ha-vendido-ya-mas-163-millones-juegos-tal-como-adelanta-web-oficial-pelicula_7077020_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Nintendo confirma que la saga The Legend of Zelda ha vendido ya más de 163 millones de juegos, tal y como adelanta la web oficial de la película",
+      "titular": "Zelda vende más de 163 millones de copias",
+      "facebook_id": "1469416036253963_122112430797573128",
+      "fecha": "2026-12-23 15:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10048,6 +10071,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797997079
+    },
+    "2026-12-23 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798040345
     }
   },
   "memes": [
