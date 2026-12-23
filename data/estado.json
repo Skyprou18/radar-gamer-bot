@@ -9237,7 +9237,30 @@
       "titulo_original": "Fortnite x Murder Drones - Official Trailer",
       "titular": "Fortnite presenta el TRAILER OFICIAL de Murder Drones",
       "facebook_id": "1469416036253963_122112537153573128",
-      "fecha": "2026-12-23 20:45 UTC"
+      "fecha": "2026-12-23 20:45 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798061859
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798061967,
+      "hora_utc": 21,
+      "id": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+      "url": "https://www.polygon.com/fortnite-lord-of-the-rings-lotr-release-date-leak/",
+      "fuente": "Polygon",
+      "titulo_original": "The Lord of the Rings Officially Heads to Fortnite in New Year's Event",
+      "titular": "Fortnite transforma la disco ball en el Ojo de Sauron en Año Nuevo",
+      "facebook_id": "1469416036253963_122112559359573128",
+      "fecha": "2026-12-23 21:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10177,6 +10200,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798054776
+    },
+    "2026-12-23 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798062004
     }
   },
   "memes": [
