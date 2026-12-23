@@ -9199,6 +9199,22 @@
       "facebook_id": "122112493755573128",
       "fecha": "2026-12-23 18:40 UTC",
       "instagram_id": "18087625523720629"
+    },
+    {
+      "tema": "gta",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1798054735,
+      "hora_utc": 19,
+      "id": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
+      "url": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Gun-wielding gamer arrested for stealing man’s Xbox and Air Jordans while playing GTA 6",
+      "titular": "RUMOR: GTA 6: 22‑añ. roba Xbox y Air Jordans con pistola",
+      "facebook_id": "1469416036253963_122112507039573128",
+      "fecha": "2026-12-23 19:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10133,6 +10149,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798051248
+    },
+    "2026-12-23 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798054776
     }
   },
   "memes": [
