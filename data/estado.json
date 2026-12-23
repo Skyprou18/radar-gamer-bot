@@ -9068,7 +9068,31 @@
       "titulo_original": "Fortnite threatens to ban players who use AI to play the game following Skydive 1v1s on Twitch",
       "titular": "Fortnite amenaza suspensiones a jugadores que usen Skydive",
       "facebook_id": "1469416036253963_122112228705573128",
-      "fecha": "2026-12-23 01:38 UTC"
+      "fecha": "2026-12-23 01:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1797993467
+    },
+    {
+      "tema": "sonic",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1797993903,
+      "hora_utc": 2,
+      "id": "https://www.gematsu.com/?p=1094394",
+      "url": "https://www.gematsu.com/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-launches-january-13-2027",
+      "fuente": "Gematsu",
+      "titulo_original": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ launches January 13, 2027",
+      "titular": "Sonic Racing lanza el EVANGELION Pack el 13 de enero",
+      "facebook_id": "122112241107573128",
+      "fecha": "2026-12-23 02:45 UTC",
+      "instagram_id": "18122232284154344"
     }
   ],
   "comentarios_vistos": [
@@ -9978,6 +10002,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797989947
+    },
+    "2026-12-23 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797993936
     }
   },
   "memes": [
@@ -10681,27 +10710,20 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1797900185,
-      "h": [
-        "6446929360499284096",
-        "1729433037167653600",
-        "17363902077242973184",
-        "18438850663562348552"
-      ]
-    },
-    {
-      "ts": 1797907293,
-      "h": [
-        "17363902077242973184",
-        "17433699075310538944",
-        "433474776225283041"
-      ]
-    },
-    {
       "ts": 1797964939,
       "h": [
         "17355826487189321728",
         "7090608132032778110"
+      ]
+    },
+    {
+      "ts": 1797993903,
+      "h": [
+        "940987404495163279",
+        "15618741817362048772",
+        "13898161298983221755",
+        "18392422714674709251",
+        "2026089997066311680"
       ]
     }
   ],
@@ -10773,6 +10795,10 @@
     {
       "id": "1p-Usv_AP3nUkYY4EhYEW21bBWJngqrWJ",
       "ts": 1797975304
+    },
+    {
+      "id": "1sZ0Fq0Sj98t1td2yOnNhYzszD7dcW3hU",
+      "ts": 1797993903
     }
   ],
   "conversacion": [
