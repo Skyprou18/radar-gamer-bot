@@ -8892,7 +8892,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1797975464
+      "medido_ts": 1797989859
     },
     {
       "tema": null,
@@ -9053,6 +9053,22 @@
       "facebook_id": "122112216699573128",
       "fecha": "2026-12-23 00:39 UTC",
       "instagram_id": "18030531923936386"
+    },
+    {
+      "tema": "twitch",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1797989910,
+      "hora_utc": 1,
+      "id": "https://www.dexerto.com/fortnite/fortnite-threatens-to-ban-players-who-use-ai-to-play-the-game-following-skydive-1v1s-on-twitch-3438849/",
+      "url": "https://www.dexerto.com/fortnite/fortnite-threatens-to-ban-players-who-use-ai-to-play-the-game-following-skydive-1v1s-on-twitch-3438849/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Fortnite threatens to ban players who use AI to play the game following Skydive 1v1s on Twitch",
+      "titular": "Fortnite amenaza suspensiones a jugadores que usen Skydive",
+      "facebook_id": "1469416036253963_122112228705573128",
+      "fecha": "2026-12-23 01:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9957,6 +9973,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1797986429
+    },
+    "2026-12-23 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1797989947
     }
   },
   "memes": [
