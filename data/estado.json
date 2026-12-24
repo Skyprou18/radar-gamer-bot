@@ -9442,6 +9442,19 @@
       "facebook_id": "122112861891573128",
       "fecha": "2026-12-24 18:41 UTC",
       "instagram_id": "18172829818468821"
+    },
+    {
+      "formato": "conversacion:ofertas",
+      "tema": "ofertas",
+      "ts": 1798141057,
+      "hora_utc": 19,
+      "id": "conversacion:ofertas:2026-12-24",
+      "url": "https://store.steampowered.com/specials",
+      "fuente": "Steam",
+      "titulo_original": "Ofertas del día",
+      "titular": "Ofertas del día",
+      "facebook_id": "1469416036253963_122112877527573128",
+      "fecha": "2026-12-24 19:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10376,6 +10389,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798137721
+    },
+    "2026-12-24 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798141057
     }
   },
   "memes": [
@@ -11379,6 +11397,21 @@
       "formato": "nostalgia",
       "id": "Diddy Kong Racing",
       "ts": 1798083462
+    },
+    {
+      "formato": "ofertas",
+      "id": "3764200",
+      "ts": 1798141057
+    },
+    {
+      "formato": "ofertas",
+      "id": "gp:3908",
+      "ts": 1798141057
+    },
+    {
+      "formato": "ofertas",
+      "id": "gp:3909",
+      "ts": 1798141057
     }
   ]
 }
