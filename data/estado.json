@@ -9130,12 +9130,12 @@
       "facebook_id": "1469416036253963_122112414993573128",
       "fecha": "2026-12-23 14:36 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1798067635
+      "puntos": 1,
+      "medido_ts": 1798079876
     },
     {
       "tema": "zelda",
@@ -9176,12 +9176,12 @@
       "facebook_id": "1469416036253963_122112475239573128",
       "fecha": "2026-12-23 17:38 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1798067635
+      "puntos": 1,
+      "medido_ts": 1798079876
     },
     {
       "tema": "xqc",
@@ -9267,7 +9267,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798067635
+      "medido_ts": 1798079876
     },
     {
       "tema": "fortnite",
@@ -9334,7 +9334,31 @@
       "titulo_original": "Roblox YouTubers trade accusations over 37-page doc in copycat feud",
       "titular": "Royale Dior lanza documento de 37 páginas que acusa a AshleyBunni de plagio",
       "facebook_id": "1469416036253963_122112608727573128",
-      "fecha": "2026-12-24 01:38 UTC"
+      "fecha": "2026-12-24 01:38 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1798079876
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798080392,
+      "hora_utc": 2,
+      "id": "steam:4435490:2026-12-24",
+      "url": "https://store.steampowered.com/app/4435490/",
+      "fuente": "Steam",
+      "titulo_original": "Call of Duty®: Modern Warfare® 4",
+      "titular": "Call of Duty: Modern Warfare 4 - 30% OFF",
+      "facebook_id": "122112620541573128",
+      "fecha": "2026-12-24 02:46 UTC",
+      "instagram_id": "18121951018817363"
     }
   ],
   "comentarios_vistos": [
@@ -10244,6 +10268,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798076367
+    },
+    "2026-12-24 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798080426
     }
   },
   "memes": [
@@ -10948,24 +10977,19 @@
       "tipo": "twitch",
       "id": "SlickSquareWatercressWOOP-pKeH5sgFuraBmkOl",
       "ts": 1798073045
+    },
+    {
+      "tipo": "steam",
+      "id": "4435490",
+      "ts": 1798080426
     }
   ],
   "huellas_imagenes": [
     {
-      "ts": 1797964939,
+      "ts": 1798080392,
       "h": [
-        "17355826487189321728",
-        "7090608132032778110"
-      ]
-    },
-    {
-      "ts": 1797993903,
-      "h": [
-        "940987404495163279",
-        "15618741817362048772",
-        "13898161298983221755",
-        "18392422714674709251",
-        "2026089997066311680"
+        "7233171806724096008",
+        "7926328936283772944"
       ]
     }
   ],
