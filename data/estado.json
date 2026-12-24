@@ -8168,7 +8168,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "league of legends",
@@ -8191,7 +8191,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "fortnite",
@@ -8214,7 +8214,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": null,
@@ -8254,7 +8254,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "halo",
@@ -8277,7 +8277,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "rockstar",
@@ -8317,7 +8317,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "metal gear",
@@ -8354,7 +8354,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "minecraft",
@@ -8377,7 +8377,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "gta",
@@ -8400,7 +8400,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "the witcher",
@@ -8440,7 +8440,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "pokemon",
@@ -8463,7 +8463,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "the witcher",
@@ -8503,7 +8503,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": null,
@@ -8540,7 +8540,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "zelda",
@@ -8563,7 +8563,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "fortnite",
@@ -8586,7 +8586,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "gta",
@@ -8609,7 +8609,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "hollow knight",
@@ -8649,7 +8649,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": null,
@@ -8672,7 +8672,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": null,
@@ -8729,7 +8729,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": null,
@@ -8769,7 +8769,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "roblox",
@@ -8806,7 +8806,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "zelda",
@@ -8829,7 +8829,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "zelda",
@@ -8869,7 +8869,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "xqc",
@@ -8892,7 +8892,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": null,
@@ -8927,12 +8927,12 @@
       "facebook_id": "1469416036253963_122112155355573128",
       "fecha": "2026-12-22 19:39 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1798072658
+      "puntos": 1,
+      "medido_ts": 1798126658
     },
     {
       "tema": "fortnite",
@@ -8955,7 +8955,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "fortnite",
@@ -8995,7 +8995,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": null,
@@ -9035,7 +9035,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "xqc",
@@ -9075,7 +9075,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "sonic",
@@ -9107,12 +9107,12 @@
       "facebook_id": "1469416036253963_122112251529573128",
       "fecha": "2026-12-23 03:37 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1798072658
+      "puntos": 1,
+      "medido_ts": 1798126658
     },
     {
       "tema": "hollow knight",
@@ -9135,7 +9135,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798079876
+      "medido_ts": 1798126658
     },
     {
       "tema": "zelda",
@@ -9153,12 +9153,12 @@
       "facebook_id": "1469416036253963_122112430797573128",
       "fecha": "2026-12-23 15:38 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1798072658
+      "puntos": 1,
+      "medido_ts": 1798126658
     },
     {
       "tema": "resident evil",
@@ -9181,7 +9181,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798079876
+      "medido_ts": 1798126658
     },
     {
       "tema": "xqc",
@@ -9221,7 +9221,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798072658
+      "medido_ts": 1798126658
     },
     {
       "tema": "fortnite",
@@ -9244,7 +9244,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798076270
+      "medido_ts": 1798126658
     },
     {
       "tema": "fortnite",
@@ -9267,7 +9267,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798079876
+      "medido_ts": 1798126658
     },
     {
       "tema": "fortnite",
@@ -9341,7 +9341,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798079876
+      "medido_ts": 1798126658
     },
     {
       "tema": null,
@@ -9371,7 +9371,30 @@
       "titulo_original": "Diddy Kong Racing",
       "titular": "¿TE ACUERDAS DE DIDDY KONG RACING?",
       "facebook_id": "1469416036253963_122112629583573128",
-      "fecha": "2026-12-24 03:37 UTC"
+      "fecha": "2026-12-24 03:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798126658
+    },
+    {
+      "tema": "gta",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798126789,
+      "hora_utc": 15,
+      "id": "https://www.hobbyconsolas.com/videojuegos/estrellas-show-gta-6-que-vips-es-mejor-sentar-las-mesas-quien-deberias-levantar-cuando-te-pidan-liberar-una_7077606_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/estrellas-show-gta-6-que-vips-es-mejor-sentar-las-mesas-quien-deberias-levantar-cuando-te-pidan-liberar-una_7077606_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Estrellas del show en GTA 6: a qué VIPs es mejor sentar en las mesas y a quién deberías levantar cuando te pidan liberar una",
+      "titular": "GTA 6: elige a Donatello, Jimmy y los devs para ganar hasta 50 000 dólares",
+      "facebook_id": "1469416036253963_122112802131573128",
+      "fecha": "2026-12-24 15:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10291,6 +10314,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798083462
+    },
+    "2026-12-24 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798126828
     }
   },
   "memes": [
