@@ -9401,7 +9401,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798133854
+      "medido_ts": 1798148255
     },
     {
       "tema": "minecraft",
@@ -9454,7 +9454,30 @@
       "titulo_original": "Ofertas del día",
       "titular": "Ofertas del día",
       "facebook_id": "1469416036253963_122112877527573128",
-      "fecha": "2026-12-24 19:37 UTC"
+      "fecha": "2026-12-24 19:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798148255
+    },
+    {
+      "tema": "pokemon",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798148296,
+      "hora_utc": 21,
+      "id": "b071aa90-1cc5-4436-9acf-9084bdebb192",
+      "url": "https://www.ign.com/articles/pokemon-winds-and-waves-could-completely-revitalize-the-franchise-in-2027",
+      "fuente": "IGN",
+      "titulo_original": "Pokémon Winds and Waves Could Completely Revitalize the Franchise in 2027",
+      "titular": "Pokémon Winds and Waves: más de 300 nuevos Pokémon y 100 islas en 2027",
+      "facebook_id": "1469416036253963_122112908667573128",
+      "fecha": "2026-12-24 21:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10394,6 +10417,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798141057
+    },
+    "2026-12-24 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798148332
     }
   },
   "memes": [
