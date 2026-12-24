@@ -9394,7 +9394,30 @@
       "titulo_original": "Estrellas del show en GTA 6: a qué VIPs es mejor sentar en las mesas y a quién deberías levantar cuando te pidan liberar una",
       "titular": "GTA 6: elige a Donatello, Jimmy y los devs para ganar hasta 50 000 dólares",
       "facebook_id": "1469416036253963_122112802131573128",
-      "fecha": "2026-12-24 15:39 UTC"
+      "fecha": "2026-12-24 15:39 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1798133854
+    },
+    {
+      "tema": "minecraft",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1798133953,
+      "hora_utc": 17,
+      "id": "https://www.hobbyconsolas.com/videojuegos/un-restaurante-japones-sushi-tiene-un-menu-minecraft-con-platos-inspirados-juego-incluido-un-bloque-tierra-juego-entre-otras-delicatessens_7077486_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/un-restaurante-japones-sushi-tiene-un-menu-minecraft-con-platos-inspirados-juego-incluido-un-bloque-tierra-juego-entre-otras-delicatessens_7077486_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Un restaurante japonés de sushi tiene un menú Minecraft con platos inspirados en el juego, incluido un bloque de tierra del juego, entre otras \"delicatessens\"",
+      "titular": "Kura Sushi lanza menú Minecraft con pastel de bloque de hierba",
+      "facebook_id": "1469416036253963_122112843765573128",
+      "fecha": "2026-12-24 17:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10319,6 +10342,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798126828
+    },
+    "2026-12-24 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798133992
     }
   },
   "memes": [
