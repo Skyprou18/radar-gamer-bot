@@ -9517,7 +9517,31 @@
       "titulo_original": "Este gran éxito de Nintendo vuelve a coronar la lista de los juegos más vendidos en Japón",
       "titular": "Rhythm Heaven Groove supera 38 000 unidades y lidera ventas en Japón",
       "facebook_id": "1469416036253963_122112955833573128",
-      "fecha": "2026-12-25 01:39 UTC"
+      "fecha": "2026-12-25 01:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798166253
+    },
+    {
+      "tema": "resident evil",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798166357,
+      "hora_utc": 2,
+      "id": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+      "url": "https://www.polygon.com/resident-evil-requiem-leon-kennedy-scared/",
+      "fuente": "Polygon",
+      "titulo_original": "Capcom Didn't Think Resident Evil Fans Wanted to See Leon Scared Anymore",
+      "titular": "Resident Evil: Requiem presenta a Leon sin miedo",
+      "facebook_id": "122112965181573128",
+      "fecha": "2026-12-25 02:39 UTC",
+      "instagram_id": "18383474401243160"
     }
   ],
   "comentarios_vistos": [
@@ -10402,6 +10426,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798162830
+    },
+    "2026-12-25 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798166388
     }
   },
   "memes": [
@@ -11124,18 +11153,6 @@
   ],
   "clips_drive": [
     {
-      "id": "1T5EzGulRyGCSfnuQJNzj51We2tcv_4cE",
-      "ts": 1797474327
-    },
-    {
-      "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
-      "ts": 1797518381
-    },
-    {
-      "id": "16AIYHmXrNTFAm0HDwUUjmqVx3w5zh9rR",
-      "ts": 1797554784
-    },
-    {
       "id": "1yEBJbsMrtTdBD4HbVophhvNUGpRusYcS",
       "ts": 1797614782
     },
@@ -11198,6 +11215,10 @@
     {
       "id": "1m45NMCZr-DvCr0WbE4dvsLMRoqk67BMO",
       "ts": 1798067984
+    },
+    {
+      "id": "1JPriC-jj8ebmCXomfmyYP0OCV_IY5KLA",
+      "ts": 1798166357
     }
   ],
   "conversacion": [
