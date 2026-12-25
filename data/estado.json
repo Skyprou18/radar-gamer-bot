@@ -9542,6 +9542,19 @@
       "facebook_id": "122112965181573128",
       "fecha": "2026-12-25 02:39 UTC",
       "instagram_id": "18383474401243160"
+    },
+    {
+      "formato": "conversacion:debate",
+      "tema": "debate",
+      "ts": 1798169866,
+      "hora_utc": 3,
+      "id": "conversacion:debate:https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
+      "url": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Gun-wielding gamer arrested for stealing man’s Xbox and Air Jordans while playing GTA 6",
+      "titular": "¿Es justo que un jugador sea arrestado por robar mientras juega GTA 6?",
+      "facebook_id": "1469416036253963_122112976407573128",
+      "fecha": "2026-12-25 03:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10431,6 +10444,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798166388
+    },
+    "2026-12-25 03:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798169866
     }
   },
   "memes": [
@@ -11441,6 +11459,11 @@
       "formato": "ofertas",
       "id": "gp:3909",
       "ts": 1798141057
+    },
+    {
+      "formato": "debate",
+      "id": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
+      "ts": 1798169866
     }
   ]
 }
