@@ -10514,9 +10514,9 @@
       "ts": 1798220428
     },
     "2026-12-25 18:37|reel": {
-      "intentos": 1,
+      "intentos": 2,
       "ok": false,
-      "ts": 1798224110,
+      "ts": 1798224415,
       "detalle": "sin publicar (código 0)"
     }
   },
