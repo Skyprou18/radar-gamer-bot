@@ -9577,7 +9577,30 @@
       "titulo_original": "Antes de que GTA se convirtiese en uno de las mejores sagas de la historia Rockstar estaba convencida de que sería un fracaso comercial",
       "titular": "GTA superó el millón de copias un año después de su lanzamiento",
       "facebook_id": "1469416036253963_122113169553573128",
-      "fecha": "2026-12-25 15:39 UTC"
+      "fecha": "2026-12-25 15:39 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1798220254
+    },
+    {
+      "tema": "god of war",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 8,
+      "gancho_tipo": null,
+      "ts": 1798220389,
+      "hora_utc": 17,
+      "id": "https://www.3djuegos.com/juegos/god-of-war-ragnarok/noticias/al-llegar-a-chispa-mundo-god-of-war-ragnarok-se-escucha-algo-parecido-a-tambor-corazon-nonato",
+      "url": "https://www.3djuegos.com/juegos/god-of-war-ragnarok/noticias/al-llegar-a-chispa-mundo-god-of-war-ragnarok-se-escucha-algo-parecido-a-tambor-corazon-nonato",
+      "fuente": "3DJuegos",
+      "titulo_original": "Al llegar a la Chispa del Mundo en God of War Ragnarök se escucha algo parecido a un tambor. Es el corazón de un nonato",
+      "titular": "God of War Ragnarök usa el latido de un nonato como tambor",
+      "facebook_id": "1469416036253963_122113211697573128",
+      "fecha": "2026-12-25 17:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10477,6 +10500,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798213182
+    },
+    "2026-12-25 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798220428
     }
   },
   "memes": [
