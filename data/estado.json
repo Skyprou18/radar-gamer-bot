@@ -9584,7 +9584,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798220254
+      "medido_ts": 1798234652
     },
     {
       "tema": "god of war",
@@ -9620,7 +9620,30 @@
       "titulo_original": "Ofertas del día",
       "titular": "Ofertas del día",
       "facebook_id": "1469416036253963_122113243917573128",
-      "fecha": "2026-12-25 19:37 UTC"
+      "fecha": "2026-12-25 19:37 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798234652
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 2,
+      "gancho_tipo": null,
+      "ts": 1798234747,
+      "hora_utc": 21,
+      "id": "https://www.hobbyconsolas.com/videojuegos/star-wars-jedi-3-tiene-listo-su-primer-trailer-saldra-venta-2027-segun-un-reputado-insider_7077565_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/star-wars-jedi-3-tiene-listo-su-primer-trailer-saldra-venta-2027-segun-un-reputado-insider_7077565_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Star Wars Jedi 3 tiene listo su primer tráiler y saldrá a la venta en 2027, según un reputado insider",
+      "titular": "RUMOR: Star Wars Jedi 3 llega en 2027 con nuevo tráiler",
+      "facebook_id": "1469416036253963_122113269255573128",
+      "fecha": "2026-12-25 21:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10536,6 +10559,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798227473
+    },
+    "2026-12-25 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798234787
     }
   },
   "memes": [
