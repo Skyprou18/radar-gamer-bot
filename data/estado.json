@@ -9608,6 +9608,19 @@
       },
       "puntos": 1,
       "medido_ts": 1798223855
+    },
+    {
+      "formato": "conversacion:ofertas",
+      "tema": "ofertas",
+      "ts": 1798227473,
+      "hora_utc": 19,
+      "id": "conversacion:ofertas:2026-12-25",
+      "url": "https://store.steampowered.com/specials",
+      "fuente": "Steam",
+      "titulo_original": "Ofertas del día",
+      "titular": "Ofertas del día",
+      "facebook_id": "1469416036253963_122113243917573128",
+      "fecha": "2026-12-25 19:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10518,6 +10531,11 @@
       "ok": false,
       "ts": 1798224415,
       "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-25 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798227473
     }
   },
   "memes": [
@@ -11533,6 +11551,26 @@
       "formato": "debate",
       "id": "https://www.dexerto.com/gta/gun-wielding-gamer-arrested-for-stealing-mans-xbox-and-air-jordans-while-playing-gta-6-3439058/",
       "ts": 1798169866
+    },
+    {
+      "formato": "ofertas",
+      "id": "1174180",
+      "ts": 1798227473
+    },
+    {
+      "formato": "ofertas",
+      "id": "1245620",
+      "ts": 1798227473
+    },
+    {
+      "formato": "ofertas",
+      "id": "gp:3910",
+      "ts": 1798227473
+    },
+    {
+      "formato": "ofertas",
+      "id": "gp:3183",
+      "ts": 1798227473
     }
   ]
 }
