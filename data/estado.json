@@ -10560,10 +10560,10 @@
       "detalle": "sin publicar (código 0)"
     },
     "2026-12-26 02:37|reel": {
-      "intentos": 1,
-      "ok": false,
-      "ts": 1798252893,
-      "detalle": "sin publicar (código 0)"
+      "intentos": 2,
+      "ok": true,
+      "ts": 1798252934,
+      "detalle": "sustituida por un reel de hace 1 min"
     }
   },
   "memes": [
