@@ -9731,7 +9731,14 @@
       "titulo_original": "Sonic iba a tener una novia humana, pero SEGA no quería copiar a Super Mario Bros.",
       "titular": "Sonic casi tuvo una novia humana en 1991 y SEGA la descartó",
       "facebook_id": "1469416036253963_122113512543573128",
-      "fecha": "2026-12-26 15:42 UTC"
+      "fecha": "2026-12-26 15:42 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1798306655
     }
   ],
   "comentarios_vistos": [
@@ -10612,6 +10619,12 @@
       "intentos": 2,
       "ok": false,
       "ts": 1798299755,
+      "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-26 17:37|post": {
+      "intentos": 1,
+      "ok": false,
+      "ts": 1798306923,
       "detalle": "sin publicar (código 0)"
     }
   },
