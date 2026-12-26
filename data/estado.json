@@ -9632,7 +9632,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798313872
+      "medido_ts": 1798325294
     },
     {
       "tema": "mario",
@@ -9690,12 +9690,12 @@
       "facebook_id": "1469416036253963_122113578351573128",
       "fecha": "2026-12-26 19:39 UTC",
       "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
+        "reacciones": 1,
+        "comentarios": 1,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1798314031
+      "puntos": 3,
+      "medido_ts": 1798325294
     },
     {
       "tema": "pokemon",
@@ -10637,9 +10637,9 @@
       "ts": 1798321157
     },
     "2026-12-26 22:37|reel": {
-      "intentos": 1,
+      "intentos": 2,
       "ok": false,
-      "ts": 1798325239,
+      "ts": 1798326080,
       "detalle": "sin publicar (código 0)"
     }
   },
