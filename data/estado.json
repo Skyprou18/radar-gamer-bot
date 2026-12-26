@@ -1,27 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "red dead",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "ts": 1796183795,
-      "hora_utc": 3,
-      "id": "https://tierragamer.com/?p=765549",
-      "url": "https://tierragamer.com/noticias/videojuegos/red-dead-online-temporada-festiva-recompensas/",
-      "fuente": "TierraGamer",
-      "titulo_original": "Red Dead Online celebra la temporada festiva con recompensas triples",
-      "titular": "Red Dead Online celebra la temporada festiva con recompensas triples",
-      "facebook_id": "1469416036253963_122096660583573128",
-      "fecha": "2026-12-02 03:56 UTC",
-      "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 0,
-      "medido_ts": 1796210638
-    },
-    {
       "tema": "kirby",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9676,7 +9655,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798306655
+      "medido_ts": 1798321068
     },
     {
       "tema": "gta",
@@ -9732,7 +9711,25 @@
       "titulo_original": "Dentist accepts Pokemon cards as payment for dental treatments",
       "titular": "Dentista mexicano paga con cartas Pokémon a 80 % de su valor",
       "facebook_id": "1469416036253963_122113579905573128",
-      "fecha": "2026-12-26 19:42 UTC"
+      "fecha": "2026-12-26 19:42 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798321068
+    },
+    {
+      "ts": 1798321127,
+      "hora_utc": 21,
+      "id": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
+      "url": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "YouTuber plays GTA 6 on a pregnancy test before PC release",
+      "titular": "GTA 6 se juega en test de embarazo con 12 fps",
+      "facebook_id": "historia:1913820822963161",
+      "fecha": "2026-12-26 21:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9778,7 +9775,8 @@
     "122109280107573128_1820053680123274",
     "122107841487573128_1941142930588073",
     "122109370215573128_1228525702832012",
-    "122109436635573128_1144784628163815"
+    "122109436635573128_1144784628163815",
+    "122113578351573128_1600470215252315"
   ],
   "franjas": {
     "2026-12-12 00:37|reel": {
@@ -10632,6 +10630,11 @@
       "ok": false,
       "ts": 1798314181,
       "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-26 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798321157
     }
   },
   "memes": [
