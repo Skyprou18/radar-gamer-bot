@@ -1011,8 +1011,16 @@ def publicar_en_instagram(config: dict, post: dict, reel, archivo, historia_img,
     return ig_post
 
 
+def _ultima_publicada(estado: dict) -> tuple | None:
+    """Identidad de lo último publicado. Para saber si una franja publicó algo se compara esto y NO el largo de
+    la lista: al llegar al tope (state.MAX_REGISTROS, el 25/12/2026) el largo ya no crece, la franja quedaba como
+    "sin publicar" y la siguiente ejecución la publicaba otra vez."""
+    lista = estado.get("publicadas") or []
+    return (lista[-1].get("ts"), lista[-1].get("id"), lista[-1].get("facebook_id")) if lista else None
+
+
 def _franja_automatica():
-    """Ejecuciones programadas (AUTO=true): qué franja toca. Devuelve (clave, publicadas_antes) o sale
+    """Ejecuciones programadas (AUTO=true): qué franja toca. Devuelve (clave, última_publicada_antes) o sale
     sin hacer nada si la franja de ahora ya está hecha (así una ejecución repetida nunca duplica)."""
     from . import franjas
     config, estado = pagina.cargar_config(), state.cargar()
@@ -1047,7 +1055,7 @@ def _franja_automatica():
     if tipo == "post" and formato:
         os.environ["QUE_PUBLICAR"] = f"Conversación: {formato}"
     print(f"[info] Horario: toca la franja {k} → {os.environ['QUE_PUBLICAR']}.")
-    return k, len(estado.get("publicadas", []))
+    return k, _ultima_publicada(estado)
 
 
 if __name__ == "__main__":
@@ -1133,7 +1141,7 @@ if __name__ == "__main__":
     if franja:
         from . import franjas
         estado = state.cargar()
-        ok = len(estado.get("publicadas", [])) > franja[1]
+        ok = _ultima_publicada(estado) != franja[1]
         franjas.marcar(estado, franja[0], ok, "" if ok else f"sin publicar (código {codigo})")
         state.guardar(estado)
         print(f"[info] Horario: franja {franja[0]} {'HECHA' if ok else 'sin publicar (se reintenta si hay tiempo)'}.")
