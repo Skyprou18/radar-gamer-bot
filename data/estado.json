@@ -1,25 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "counter-strike",
-      "formato": "imagen",
-      "ts": 1796145566,
-      "hora_utc": 17,
-      "id": "https://www.dexerto.com/sponsored/a-new-chapter-vavada-becomes-mouzs-official-partner-for-counter-strike-3432174/",
-      "url": "https://www.dexerto.com/sponsored/a-new-chapter-vavada-becomes-mouzs-official-partner-for-counter-strike-3432174/",
-      "fuente": "Dexerto (EN)",
-      "titulo_original": "A new chapter: Vavada becomes MOUZ’s official partner for Counter-Strike",
-      "titular": "OFICIAL: Vavada se convierte en socio oficial de MOUZ en Counter‑Strike",
-      "facebook_id": "1469416036253963_122096367531573128",
-      "fecha": "2026-12-01 17:19 UTC",
-      "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 0
-    },
-    {
       "tema": "call of duty",
       "formato": "tráiler oficial",
       "ts": 1796151624,
@@ -9725,6 +9706,22 @@
       "facebook_id": "122113510155573128",
       "fecha": "2026-12-26 15:35 UTC",
       "instagram_id": "18016603121771365"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798299597,
+      "hora_utc": 15,
+      "id": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
+      "url": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Fortnite players receive another $48 million in refunds from Epic Games settlement",
+      "titular": "Fortnite reparte 48 millones de dólares en reembolsos",
+      "facebook_id": "1469416036253963_122113511499573128",
+      "fecha": "2026-12-26 15:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10599,6 +10596,12 @@
       "intentos": 2,
       "ok": false,
       "ts": 1798256322,
+      "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-26 15:37|post": {
+      "intentos": 1,
+      "ok": false,
+      "ts": 1798299631,
       "detalle": "sin publicar (código 0)"
     }
   },
