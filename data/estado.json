@@ -1,27 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "zelda",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "ts": 1796182983,
-      "hora_utc": 3,
-      "id": "https://www.polygon.com/ocarina-remake-owes-twilight-princess/",
-      "url": "https://www.polygon.com/ocarina-remake-owes-twilight-princess/",
-      "fuente": "Polygon",
-      "titulo_original": "Zelda: Ocarina of Time owes everything to a neglected GameCube masterpiece",
-      "titular": "Zelda: Ocarina of Time rinde tributo a obra maestra de GameCube",
-      "facebook_id": "1469416036253963_122096653677573128",
-      "fecha": "2026-12-02 03:43 UTC",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 1,
-      "medido_ts": 1796402252
-    },
-    {
       "tema": "red dead",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9730,7 +9709,30 @@
       "titulo_original": "A Jacqueline, la señora de 82 años que disfrutaba de GTA 6 en una residencia, le han regalado una Xbox Series S para que juegue todo lo que quiera",
       "titular": "Regalan Xbox Series S a una abuela de 82 años fan de GTA 6",
       "facebook_id": "1469416036253963_122113578351573128",
-      "fecha": "2026-12-26 19:39 UTC"
+      "fecha": "2026-12-26 19:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798314031
+    },
+    {
+      "tema": "pokemon",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798314139,
+      "hora_utc": 19,
+      "id": "https://www.dexerto.com/entertainment/dentist-accepts-pokemon-cards-as-payment-for-dental-treatments-3439334/",
+      "url": "https://www.dexerto.com/entertainment/dentist-accepts-pokemon-cards-as-payment-for-dental-treatments-3439334/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Dentist accepts Pokemon cards as payment for dental treatments",
+      "titular": "Dentista mexicano paga con cartas Pokémon a 80 % de su valor",
+      "facebook_id": "1469416036253963_122113579905573128",
+      "fecha": "2026-12-26 19:42 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10626,9 +10628,9 @@
       "detalle": "sustituida por un reel de hace 1 min"
     },
     "2026-12-26 19:37|post": {
-      "intentos": 1,
+      "intentos": 2,
       "ok": false,
-      "ts": 1798313986,
+      "ts": 1798314181,
       "detalle": "sin publicar (código 0)"
     }
   },
