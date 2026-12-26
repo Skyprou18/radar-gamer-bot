@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "id": "1fc90a40-6663-4205-bf12-3ba8114eff2e",
-      "url": "https://www.ign.com/articles/100-percent-completed-gta-6-on-xbox",
-      "fuente": "IGN",
-      "titulo_original": "GTA 6 Xbox Player Grinds 150 Hours Since Launch to Claim World First Mythic Achievement for 100% Completion",
-      "titular": "Jugador de GTA 6 supera 150 horas y logra el primer logro mítico al 100 %",
-      "facebook_id": "1469416036253963_122096362257573128",
-      "fecha": "2026-12-01 17:03 UTC",
-      "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 0,
-      "medido_ts": 1796250038
-    },
-    {
       "id": "https://www.polygon.com/pokemon-go-tropical-paradise-event-shiny-pyukumuku/",
       "url": "https://www.polygon.com/pokemon-go-tropical-paradise-event-shiny-pyukumuku/",
       "fuente": "Polygon",
@@ -8509,7 +8493,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "fortnite",
@@ -8532,7 +8516,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "gta",
@@ -8555,7 +8539,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "hollow knight",
@@ -8595,7 +8579,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -8618,7 +8602,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -8675,7 +8659,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -8715,7 +8699,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "roblox",
@@ -8752,7 +8736,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "zelda",
@@ -8775,7 +8759,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "zelda",
@@ -8815,7 +8799,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "xqc",
@@ -8838,7 +8822,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -8878,7 +8862,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "fortnite",
@@ -8901,7 +8885,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "fortnite",
@@ -8941,7 +8925,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -8981,7 +8965,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "xqc",
@@ -9021,7 +9005,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "sonic",
@@ -9058,7 +9042,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "hollow knight",
@@ -9081,7 +9065,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "zelda",
@@ -9104,7 +9088,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "resident evil",
@@ -9127,7 +9111,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "xqc",
@@ -9167,7 +9151,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "fortnite",
@@ -9190,7 +9174,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "fortnite",
@@ -9213,7 +9197,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "fortnite",
@@ -9287,7 +9271,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -9324,7 +9308,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "gta",
@@ -9347,7 +9331,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "minecraft",
@@ -9370,7 +9354,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -9407,7 +9391,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "pokemon",
@@ -9430,7 +9414,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -9470,7 +9454,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "resident evil",
@@ -9507,7 +9491,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "gta",
@@ -9530,7 +9514,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": "god of war",
@@ -9553,7 +9537,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "formato": "conversacion:ofertas",
@@ -9573,7 +9557,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -9596,7 +9580,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798245457
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -9636,7 +9620,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798249202
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -9659,7 +9643,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798252653
+      "medido_ts": 1798298650
     },
     {
       "tema": null,
@@ -9689,7 +9673,14 @@
       "titulo_original": "Spyro",
       "titular": "¿TE ACUERDAS DE SPYRO?",
       "facebook_id": "1469416036253963_122113339659573128",
-      "fecha": "2026-12-26 03:37 UTC"
+      "fecha": "2026-12-26 03:37 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1798298650
     },
     {
       "formato": "conversacion:nostalgia",
@@ -9702,7 +9693,30 @@
       "titulo_original": "Mario Party 2",
       "titular": "¿TE ACUERDAS DE MARIO PARTY 2?",
       "facebook_id": "1469416036253963_122113340025573128",
-      "fecha": "2026-12-26 03:38 UTC"
+      "fecha": "2026-12-26 03:38 UTC",
+      "metricas": {
+        "reacciones": 1,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 1,
+      "medido_ts": 1798298650
+    },
+    {
+      "tema": "fortnite",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798298796,
+      "hora_utc": 15,
+      "id": "yt:RW_E9K0k9NQ",
+      "url": "https://www.youtube.com/watch?v=RW_E9K0k9NQ",
+      "fuente": "IGN",
+      "titulo_original": "Fortnite x Lord of the Rings - Official Trailer",
+      "titular": "Fortnite lanza trailer oficial de colaboración con El Señor de los Anillos",
+      "facebook_id": "1469416036253963_122113507143573128",
+      "fecha": "2026-12-26 15:26 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -11300,18 +11314,6 @@
   ],
   "clips_drive": [
     {
-      "id": "1yEBJbsMrtTdBD4HbVophhvNUGpRusYcS",
-      "ts": 1797614782
-    },
-    {
-      "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
-      "ts": 1797615639
-    },
-    {
-      "id": "1bqPjtaRvdOKTFfNaIGX0FExchQDYUxwR",
-      "ts": 1797618916
-    },
-    {
       "id": "1CchOv9BNeYmh8FXXSowgW5tK76JEp7P1",
       "ts": 1797734805
     },
@@ -11366,6 +11368,10 @@
     {
       "id": "1JPriC-jj8ebmCXomfmyYP0OCV_IY5KLA",
       "ts": 1798166357
+    },
+    {
+      "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
+      "ts": 1798298796
     }
   ],
   "conversacion": [
