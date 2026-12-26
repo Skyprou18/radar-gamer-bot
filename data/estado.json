@@ -1,27 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "mario",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "ts": 1796181740,
-      "hora_utc": 3,
-      "id": "https://www.polygon.com/super-mario-galaxy-movie-streaming-success-netflix-december-2026/",
-      "url": "https://www.polygon.com/super-mario-galaxy-movie-streaming-success-netflix-december-2026/",
-      "fuente": "Polygon",
-      "titulo_original": "'The Super Mario Galaxy Movie’ Soars to No. 1 on Netflix After Just One Day",
-      "titular": "Super Mario Galaxy rompe récord en Netflix y lidera el top",
-      "facebook_id": "1469416036253963_122096646123573128",
-      "fecha": "2026-12-02 03:22 UTC",
-      "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 0,
-      "medido_ts": 1796389654
-    },
-    {
       "tema": "pokemon",
       "formato": "imagen",
       "categoria": "gaming",
@@ -8531,7 +8510,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -8554,7 +8533,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -8611,7 +8590,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -8651,7 +8630,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "roblox",
@@ -8688,7 +8667,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "zelda",
@@ -8711,7 +8690,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "zelda",
@@ -8751,7 +8730,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "xqc",
@@ -8774,7 +8753,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -8814,7 +8793,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "fortnite",
@@ -8837,7 +8816,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "fortnite",
@@ -8877,7 +8856,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -8917,7 +8896,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "xqc",
@@ -8957,7 +8936,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "sonic",
@@ -8994,7 +8973,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "hollow knight",
@@ -9017,7 +8996,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "zelda",
@@ -9040,7 +9019,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "resident evil",
@@ -9063,7 +9042,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "xqc",
@@ -9103,7 +9082,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "fortnite",
@@ -9126,7 +9105,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "fortnite",
@@ -9149,7 +9128,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "fortnite",
@@ -9223,7 +9202,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -9260,7 +9239,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "gta",
@@ -9283,7 +9262,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "minecraft",
@@ -9306,7 +9285,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -9343,7 +9322,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "pokemon",
@@ -9366,7 +9345,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -9406,7 +9385,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "resident evil",
@@ -9443,7 +9422,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "gta",
@@ -9466,7 +9445,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "god of war",
@@ -9489,7 +9468,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "formato": "conversacion:ofertas",
@@ -9509,7 +9488,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -9532,7 +9511,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -9572,7 +9551,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -9590,12 +9569,12 @@
       "facebook_id": "1469416036253963_122113318131573128",
       "fecha": "2026-12-26 01:42 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1798298650
+      "puntos": 1,
+      "medido_ts": 1798310284
     },
     {
       "tema": null,
@@ -9632,7 +9611,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "formato": "conversacion:nostalgia",
@@ -9652,7 +9631,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798298650
+      "medido_ts": 1798310284
     },
     {
       "tema": "fortnite",
@@ -9670,12 +9649,12 @@
       "facebook_id": "1469416036253963_122113507143573128",
       "fecha": "2026-12-26 15:26 UTC",
       "metricas": {
-        "reacciones": 0,
+        "reacciones": 1,
         "comentarios": 0,
         "compartidos": 0
       },
-      "puntos": 0,
-      "medido_ts": 1798299210
+      "puntos": 1,
+      "medido_ts": 1798310284
     },
     {
       "tema": "fortnite",
@@ -9739,6 +9718,23 @@
       },
       "puntos": 1,
       "medido_ts": 1798306655
+    },
+    {
+      "tema": "gta",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798310416,
+      "hora_utc": 18,
+      "id": "https://www.hobbyconsolas.com/videojuegos/5-ubicaciones-secretas-gta-6-para-conseguir-dinero-facil-coches-coleccionables-hasta-un-easter-egg-red-dead-redemption-2_7076650_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/5-ubicaciones-secretas-gta-6-para-conseguir-dinero-facil-coches-coleccionables-hasta-un-easter-egg-red-dead-redemption-2_7076650_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "5 ubicaciones secretas de GTA 6 para conseguir dinero fácil, coches, coleccionables y hasta un easter egg de Red Dead Redemption 2",
+      "titular": "21,000 dólares en alijo de drogas en GTA 6",
+      "facebook_id": "122113563489573128",
+      "fecha": "2026-12-26 18:40 UTC",
+      "instagram_id": "17943392553127094"
     }
   ],
   "comentarios_vistos": [
@@ -10626,6 +10622,12 @@
       "ok": false,
       "ts": 1798307051,
       "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-26 18:37|reel": {
+      "intentos": 1,
+      "ok": false,
+      "ts": 1798310447,
+      "detalle": "sin publicar (código 0)"
     }
   },
   "memes": [
@@ -11410,6 +11412,10 @@
     {
       "id": "1gz7spLuw7En2BJ2nDLFyzlXMqIapKs1l",
       "ts": 1798299337
+    },
+    {
+      "id": "1lsJ6lnhJ671OAFVJC-WLEkq4nixLOFkk",
+      "ts": 1798310416
     }
   ],
   "conversacion": [
