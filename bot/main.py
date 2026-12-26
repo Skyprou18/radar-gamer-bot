@@ -242,6 +242,15 @@ def _aparece(palabra: str, texto: str) -> bool:
     return re.search(rf"(?<![a-z0-9]){re.escape(palabra)}(?![a-z0-9])", texto) is not None
 
 
+def es_grande(titulo: str, config: dict) -> bool:
+    """¿El título nombra un juego, saga o streamer MASIVO? (las consolas y palabras como "twitch" no cuentan)."""
+    fuera = {_normalizar(x) for x in config.get("marcas_masivas") or []} | {"twitch", "streamer", "youtuber", "tiktoker"}
+    nombres = (list(config.get("juegos_masivos") or []) + list(config.get("streamers_masivos") or [])
+               + list((config.get("vigia") or {}).get("franquicias") or []))
+    norm = _normalizar(titulo)
+    return any(_aparece(x, norm) for x in map(_normalizar, nombres) if x not in fuera)
+
+
 def _tema(texto: str, config: dict) -> str | None:
     """El streamer o juego masivo protagonista ("gta", "ibai"…), para aprender qué temas funcionan."""
     norm = _normalizar(texto)
@@ -554,6 +563,13 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
         print("[info] Modo: TODO (post con imagen + reel + historia de la misma noticia).")
         config["_solo_reel"] = True  # que la IA elija una noticia con material para el reel
 
+    # Sin noticia válida para el reel → SIN_REEL (entra el respaldo). Antes (25/12) la franja se quedaba sin reel.
+    sin_noticia = SIN_REEL if solo_reel and not config.get("_tema_manual") else 0
+    if solo_reel and os.environ.get("REEL_SOLO_GRANDES") == "1" and not config.get("_tema_manual"):
+        antes = len(candidatas)
+        candidatas = [n for n in candidatas if es_grande(n.titulo, config)]
+        print(f"[info] Reel solo de juegos grandes: {len(candidatas)} de {antes} noticias.")
+
     if prueba:
         # Las pruebas no se guardan en la memoria: para no ver siempre la misma noticia,
         # se barajan (entre noticias igual de masivas, el orden cambia en cada prueba).
@@ -563,7 +579,7 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
     candidatas = candidatas[:MAX_CANDIDATAS]
     if not candidatas:
         print("[info] No hay noticias nuevas. Nada que publicar.")
-        return 0
+        return sin_noticia
 
     recientes = state.titulares_recientes(estado, config["publicacion"]["memoria_titulares"])
     if config.get("_tema_manual"):
@@ -646,7 +662,7 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
         print(f"[info] Para no quedarse sin publicar: se usa '{post['noticia'].titulo}' aunque el tema ya salió.")
     if post is None:
         print("[info] La IA decidió no publicar en esta ejecución.")
-        return 0
+        return sin_noticia
 
     # Noticia definitiva: se reescribe con el artículo completo (todos los datos, sin depender del enlace)
     post = writer.completar(config, post)
@@ -1044,6 +1060,8 @@ def _franja_automatica():
                   f"(«{str(recientes[-1].get('titular') or '')[:60]}»). No se suma otro reel.")
             sys.exit(0)
     os.environ["QUE_PUBLICAR"] = "Solo reel" if tipo == "reel" else "Noticia + historia"
+    if tipo == "reel" and k[11:16] in ((config.get("horario") or {}).get("reels_solo_grandes") or []):
+        os.environ["REEL_SOLO_GRANDES"] = "1"
     # Franjas de conversación (consejo 07/12/2026): ofertas, debate o nostalgia en vez de una noticia
     formato = ((config.get("horario") or {}).get("conversacion") or {}).get(k[11:16])
     if tipo == "post" and formato and not facebook.permite("foto", config):

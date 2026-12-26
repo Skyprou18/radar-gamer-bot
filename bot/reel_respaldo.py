@@ -299,6 +299,10 @@ def juego_del_momento(config: dict, estado: dict, prueba: bool) -> bool:
         descriptores = set((ficha.get("content_descriptors") or {}).get("ids") or [])
         if ficha.get("type") != "game" or descriptores & SIN_CONTENIDO_ADULTO:
             continue
+        if os.environ.get("REEL_SOLO_GRANDES") == "1":  # franja solo para juegos grandes
+            from .main import es_grande
+            if not es_grande(ficha.get("name") or "", config):
+                continue
         nombre = {t for t in _tokens(ficha.get("name") or "") if not t.isdigit()}
         if nombre and any(nombre <= r or len(nombre & r) >= 3 for r in recientes):
             print(f"[info] Respaldo: '{ficha.get('name')}' ya salió en las últimas 48 h; se busca otro.")

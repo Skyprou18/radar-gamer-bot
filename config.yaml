@@ -94,7 +94,11 @@ horario:
   # Todo a los :37 para que cron-job.org use una sola línea: 37 8-16,18-22 * * * (hora de México)
   # 18/12/2026 (decisión del usuario tras el análisis de métricas): solo 3 reels al día, de noticias grandes.
   # México 12:37, 18:37, 20:37. Antes (8 al día): ["14:37", "16:37", "18:37", "20:37", "22:37", "00:37", "02:37", "04:37"]
-  reels: ["18:37", "00:37", "02:37"]
+  # 26/12/2026 (decisión del usuario): 4 al día; se añade 16:37 México (22:37 UTC), la hora con más interacción.
+  reels: ["18:37", "22:37", "00:37", "02:37"]
+  # Franjas de reel que SOLO admiten juegos o streamers grandes (juegos_masivos, streamers_masivos, franquicias
+  # del vigía), también en el respaldo. Si ese día no hay nada grande con vídeo, esa franja no publica.
+  reels_solo_grandes: ["22:37"]
   # Conversación (consejo 07/12/2026): 2 de las 6 publicaciones dejan de ser noticia pura para buscar
   # comentarios y compartidos. Si un día no hay material, esa franja publica una noticia normal.
   #   19:37 UTC = 13:37 México → ofertas del día (Steam MX + Epic gratis, carrusel)

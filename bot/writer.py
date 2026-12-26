@@ -97,7 +97,7 @@ def _system(config: dict) -> str:
         if (config.get("reels") or {}).get("solo_grandes"):
             grandes = list(config.get("juegos_masivos") or []) + list(config.get("streamers_masivos") or [])
             grandes += list((config.get("vigia") or {}).get("franquicias") or [])
-            texto += ("\n\nSolo hay 3 reels al día: elige SOLO una noticia GRANDE, de una saga o juego masivo, un "
+            texto += ("\n\nSolo hay 4 reels al día: elige SOLO una noticia GRANDE, de una saga o juego masivo, un "
                       "streamer muy conocido o un anuncio que mucha gente esté buscando (por ejemplo: "
                       + ", ".join(dict.fromkeys(str(g) for g in grandes[:60])) + "). Nada de juegos de nicho.")
     if config.get("_sin_resultado"):
