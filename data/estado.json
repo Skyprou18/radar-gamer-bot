@@ -1,15 +1,6 @@
 {
   "publicadas": [
     {
-      "id": "https://www.3djuegos.com/tv-series/noticias/trailer-star-wars-starfighter-me-ha-gustado-temo-que-acabe-como-skeleton-crew-convencer-a-nadie",
-      "url": "https://www.3djuegos.com/tv-series/noticias/trailer-star-wars-starfighter-me-ha-gustado-temo-que-acabe-como-skeleton-crew-convencer-a-nadie",
-      "fuente": "3DJuegos",
-      "titulo_original": "El tráiler de Star Wars: Starfighter me ha gustado, pero temo que acabe como Skeleton Crew: sin convencer a nadie",
-      "titular": "Star Wars: Starfighter revela su primer tráiler y ya genera polémica",
-      "facebook_id": "122096209299573128",
-      "fecha": "2026-12-01 11:22 UTC"
-    },
-    {
       "id": "vandal/noticias/2026335024",
       "url": "https://vandal.elespanol.com/noticia/2026335024/el-profesor-layton-y-el-nuevo-mundo-a-vapor-deslumbra-con-su-espectacular-trailer-de-lanzamiento/",
       "fuente": "Vandal",
@@ -9665,7 +9656,30 @@
       "titulo_original": "The 25 Best Switch 2 Games",
       "titular": "Ocarina of Time 2026: la mejor Zelda de siempre llega a Switch 2",
       "facebook_id": "1469416036253963_122113317333573128",
-      "fecha": "2026-12-26 01:38 UTC"
+      "fecha": "2026-12-26 01:38 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798249202
+    },
+    {
+      "tema": null,
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798249344,
+      "hora_utc": 1,
+      "id": "https://tierragamer.com/?p=768938",
+      "url": "https://tierragamer.com/noticias/videojuegos/nintendo-los-juegos-confirmados-para-switch-2-en-2027/",
+      "fuente": "TierraGamer",
+      "titulo_original": "Nintendo: Los juegos confirmados para Switch 2 en 2027",
+      "titular": "Nintendo anuncia 15 juegos exclusivos para Switch 2 en 2027",
+      "facebook_id": "1469416036253963_122113318131573128",
+      "fecha": "2026-12-26 01:42 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10525,9 +10539,9 @@
       "detalle": "sustituida por un reel de hace 1 min"
     },
     "2026-12-26 01:37|post": {
-      "intentos": 1,
+      "intentos": 2,
       "ok": false,
-      "ts": 1798249153,
+      "ts": 1798249381,
       "detalle": "sin publicar (código 0)"
     }
   },
