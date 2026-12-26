@@ -1,15 +1,6 @@
 {
   "publicadas": [
     {
-      "id": "vandal/noticias/2026335024",
-      "url": "https://vandal.elespanol.com/noticia/2026335024/el-profesor-layton-y-el-nuevo-mundo-a-vapor-deslumbra-con-su-espectacular-trailer-de-lanzamiento/",
-      "fuente": "Vandal",
-      "titulo_original": "El Profesor Layton y el Nuevo Mundo a vapor deslumbra con su espectacular tráiler de lanzamiento",
-      "titular": "ÉPICO: El Profesor Layton y el Nuevo Mundo a vapor deslumbra con su tráiler",
-      "facebook_id": "122096260935573128",
-      "fecha": "2026-12-01 13:10 UTC"
-    },
-    {
       "id": "https://www.dexerto.com/gta/youtuber-reveals-what-gta-6-police-do-when-theyre-not-chasing-you-3432984/",
       "url": "https://www.dexerto.com/gta/youtuber-reveals-what-gta-6-police-do-when-theyre-not-chasing-you-3432984/",
       "fuente": "Dexerto (EN)",
@@ -9679,7 +9670,31 @@
       "titulo_original": "Nintendo: Los juegos confirmados para Switch 2 en 2027",
       "titular": "Nintendo anuncia 15 juegos exclusivos para Switch 2 en 2027",
       "facebook_id": "1469416036253963_122113318131573128",
-      "fecha": "2026-12-26 01:42 UTC"
+      "fecha": "2026-12-26 01:42 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798252653
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798252862,
+      "hora_utc": 2,
+      "id": "https://www.nintendolife.com/#article-210297",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/schrodingers-call",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Review: Schrödinger's Call (Switch 2) - A Thrillingly Well-Told Narrative, Weird & Heavy",
+      "titular": "Schrödinger's Call llega a Switch 2 en octubre y promete 12 horas de narrativa",
+      "facebook_id": "122113329861573128",
+      "fecha": "2026-12-26 02:41 UTC",
+      "instagram_id": "18130396358295150"
     }
   ],
   "comentarios_vistos": [
@@ -10542,6 +10557,12 @@
       "intentos": 2,
       "ok": false,
       "ts": 1798249381,
+      "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-26 02:37|reel": {
+      "intentos": 1,
+      "ok": false,
+      "ts": 1798252893,
       "detalle": "sin publicar (código 0)"
     }
   },
