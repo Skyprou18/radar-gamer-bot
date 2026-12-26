@@ -10512,10 +10512,10 @@
       "ts": 1798234787
     },
     "2026-12-26 00:37|reel": {
-      "intentos": 1,
-      "ok": false,
-      "ts": 1798245630,
-      "detalle": "sin publicar (código 0)"
+      "intentos": 2,
+      "ok": true,
+      "ts": 1798245668,
+      "detalle": "sustituida por un reel de hace 1 min"
     }
   },
   "memes": [
