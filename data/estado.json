@@ -1,15 +1,6 @@
 {
   "publicadas": [
     {
-      "id": "https://www.polygon.com/fortnite-lego-odyssey-avengers-doomsday/",
-      "url": "https://www.polygon.com/fortnite-lego-odyssey-avengers-doomsday/",
-      "fuente": "Polygon",
-      "titulo_original": "Avengers: Doomsday Is Officially Coming to Fortnite",
-      "titular": "Avengers: Doomsday llega a Fortnite en colaboración con Lego Odyssey",
-      "facebook_id": "1469416036253963_122096196513573128",
-      "fecha": "2026-12-01 11:02 UTC"
-    },
-    {
       "id": "https://www.3djuegos.com/tv-series/noticias/trailer-star-wars-starfighter-me-ha-gustado-temo-que-acabe-como-skeleton-crew-convencer-a-nadie",
       "url": "https://www.3djuegos.com/tv-series/noticias/trailer-star-wars-starfighter-me-ha-gustado-temo-que-acabe-como-skeleton-crew-convencer-a-nadie",
       "fuente": "3DJuegos",
@@ -9659,6 +9650,22 @@
       "facebook_id": "122113307007573128",
       "fecha": "2026-12-26 00:39 UTC",
       "instagram_id": "17891518674503074"
+    },
+    {
+      "tema": "zelda",
+      "formato": "galería",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798249118,
+      "hora_utc": 1,
+      "id": "https://www.polygon.com/best-switch-2-games-december-2026/",
+      "url": "https://www.polygon.com/best-switch-2-games-december-2026/",
+      "fuente": "Polygon",
+      "titulo_original": "The 25 Best Switch 2 Games",
+      "titular": "Ocarina of Time 2026: la mejor Zelda de siempre llega a Switch 2",
+      "facebook_id": "1469416036253963_122113317333573128",
+      "fecha": "2026-12-26 01:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10516,6 +10523,12 @@
       "ok": true,
       "ts": 1798245668,
       "detalle": "sustituida por un reel de hace 1 min"
+    },
+    "2026-12-26 01:37|post": {
+      "intentos": 1,
+      "ok": false,
+      "ts": 1798249153,
+      "detalle": "sin publicar (código 0)"
     }
   },
   "memes": [
