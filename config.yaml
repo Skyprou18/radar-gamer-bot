@@ -37,6 +37,12 @@ publicacion:
   # SOLO reels; ni carruseles (noticias con galería, ofertas, series) ni imágenes sueltas (memes) van al perfil.
   # Añade "carrusel" o "imagen" para volver a subirlos.
   instagram_formatos: ["reel"]
+  # Qué se publica en el MURO de Facebook (las historias van aparte y siguen igual). Desde el 26/12/2026
+  # (decisión del usuario): SOLO reels, ninguna publicación de foto (noticias con imagen o galería, ofertas del
+  # día, debate, nostalgia, tienda de Fortnite, juegos gratis de Epic, memes).
+  # Las franjas de "publicaciones" sacan solo la historia de la noticia; las de "conversacion" se saltan.
+  # Añade "foto" para volver a como estaba: ["reel", "foto"]
+  facebook_formatos: ["reel"]
   # Duración máxima del tráiler dentro del Reel (segundos)
   segundos_trailer: 30
   # Solo se consideran noticias publicadas en las últimas N horas

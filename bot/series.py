@@ -412,6 +412,9 @@ def serie_fortnite(prueba: bool = False, paginas: int = 4) -> None:
 def main() -> int:
     args = [a.lower() for a in sys.argv[1:]]
     prueba = "--prueba" in args or os.environ.get("MODO_PRUEBA", "").lower() == "true"
+    if not prueba and not facebook.permite("foto"):
+        print("[info] Las series son fotos y Facebook va solo con reels (config facebook_formatos): no se publica.")
+        return 0
     DATOS.mkdir(exist_ok=True)
     if "epic" in args:
         serie_epic(prueba)

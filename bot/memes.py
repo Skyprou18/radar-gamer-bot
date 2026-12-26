@@ -194,6 +194,9 @@ def crear_imagen(meme: dict, foto: Image.Image, destino: Path) -> Path:
 def main() -> int:
     prueba = "--prueba" in sys.argv or os.environ.get("MODO_PRUEBA", "").lower() == "true"
     config = pagina.cargar_config()
+    if not prueba and not facebook.permite("foto", config):
+        print("[info] Los memes son fotos y Facebook va solo con reels (config facebook_formatos): no se publica.")
+        return 0
     imagen.aplicar_marca(config)
     estado = state.cargar()
     hechos = [f"{m.get('titulo', '')} → {m.get('texto', '')}" for m in estado.setdefault("memes", [])]

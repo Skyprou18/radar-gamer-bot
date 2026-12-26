@@ -536,6 +536,15 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
     hacer_post = "solo historia" not in que
     hacer_historia = ("solo noticia" not in que and not solo_reel
                       and config["publicacion"].get("historias", True))
+    # 26/12/2026 (decisión del usuario): en el muro de Facebook solo reels, ninguna foto. Una publicación que iba
+    # a salir con imagen se queda en su historia (igual que el botón "Solo historia").
+    if (hacer_post and not solo_reel and not todo and not facebook.permite("foto", config)
+            and (os.environ.get("SOLO_IMAGEN") == "1" or not (config.get("reels") or {}).get("en_posts", True))):
+        print("[info] Facebook: solo reels en el muro (config facebook_formatos); no se publica la foto.")
+        hacer_post = False
+        if not hacer_historia:
+            print("[info] Esta publicación era solo una foto: no hay nada que publicar.")
+            return 0
     if not hacer_post:
         print("[info] Modo: solo historia (no se publica en el muro).")
     if solo_reel:
@@ -785,6 +794,11 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
             _TODO_SIN_REEL.append(True)  # modo Todo: el reel de respaldo sigue saliendo
         return 0
 
+    # Iba a ser reel pero no salió: sin fotos en el muro de Facebook, se queda en la historia
+    if hacer_post and not reel and not todo and not facebook.permite("foto", config):
+        print("[info] Sin reel y sin fotos en el muro de Facebook: solo va la historia.")
+        hacer_post = False
+
     # 2) Historia: vídeo vertical con música (si falla el vídeo, historia con foto)
     historia_img, historia_mp4 = None, None
     if (archivo and hacer_historia and imagen.ULTIMA_CON_FONDO_MARCA
@@ -793,6 +807,8 @@ def _publicar(config: dict, estado: dict, vistos, prueba: bool, tendencias: list
         # y se veía fea. Esas historias ya no se publican (el post y el reel siguen igual).
         print("[info] Sin foto real de la noticia: no se hace historia (solo saldría el logo de Radar Gamer).")
         hacer_historia = False
+        if not hacer_post:
+            return 0  # solo iba la historia: no queda nada que publicar (no es un error)
     if archivo and hacer_historia:
         if not hacer_post:
             aviso = "SÍGUENOS PARA MÁS NOTICIAS"
@@ -860,7 +876,15 @@ def publicar_contenido(config: dict, estado: dict, c: dict) -> int:
                 print(f"[aviso] La historia en vídeo falló ({exc}); se sube con foto.")
         return facebook.publicar_historia(str(historia_img))
 
-    if not c.get("hacer_post", True):
+    foto_ok = facebook.permite("foto", config)
+    hacer_post = c.get("hacer_post", True)
+    if hacer_post and not reel and not foto_ok:  # p. ej. un borrador con foto guardado antes del cambio
+        print("[info] Facebook: solo reels en el muro (config facebook_formatos); no se publica la foto.")
+        hacer_post = False
+        if not historia_img:
+            return 0
+
+    if not hacer_post:
         # Solo historia: aquí la historia es lo principal, así que si falla sí es un error
         if not historia_img:
             print("[error] No se pudo crear la historia de esta noticia.")
@@ -878,9 +902,12 @@ def publicar_contenido(config: dict, estado: dict, c: dict) -> int:
             fb_id = facebook.publicar_reel(str(reel), post["mensaje"])
             print(f"[ok] Reel publicado ({tipo_reel}): {fb_id}")
         except Exception as exc:
+            if not foto_ok:  # sin foto de repuesto: es un error y la franja se reintenta
+                print(f"[error] No se pudo publicar el Reel ({exc}).")
+                return 1
             print(f"[aviso] No se pudo publicar el Reel ({exc}); se publica con imagen.")
             reel = None
-    if fb_id and c.get("todo"):
+    if fb_id and c.get("todo") and foto_ok:
         # Modo TODO: el reel queda registrado aparte (para medirlo y contestar sus comentarios) y
         # además se publica el post con imagen de la misma noticia
         state.registrar(estado, noticia, post["titular"], fb_id, tema=c.get("tema"), formato=tipo_reel,
@@ -1011,6 +1038,12 @@ def _franja_automatica():
     os.environ["QUE_PUBLICAR"] = "Solo reel" if tipo == "reel" else "Noticia + historia"
     # Franjas de conversación (consejo 07/12/2026): ofertas, debate o nostalgia en vez de una noticia
     formato = ((config.get("horario") or {}).get("conversacion") or {}).get(k[11:16])
+    if tipo == "post" and formato and not facebook.permite("foto", config):
+        # Ofertas, debate y nostalgia son fotos: con Facebook solo en reels, la franja se da por cubierta
+        franjas.marcar(estado, k, True, f"{formato}: sin fotos en Facebook")
+        state.guardar(estado)
+        print(f"[info] Horario: la franja {k} ({formato}) era una foto y Facebook va solo con reels. No se publica.")
+        sys.exit(0)
     if tipo == "post" and formato:
         os.environ["QUE_PUBLICAR"] = f"Conversación: {formato}"
     print(f"[info] Horario: toca la franja {k} → {os.environ['QUE_PUBLICAR']}.")
@@ -1071,7 +1104,11 @@ if __name__ == "__main__":
             from . import conversacion
             _prueba = os.environ.get("MODO_PRUEBA", "").lower() in ("1", "true", "si", "sí") or "--prueba" in sys.argv
             _formato = _qp.split(":", 1)[1].strip() if ":" in _qp else "auto"
-            if conversacion.publicar(_formato, _prueba):
+            if not facebook.permite("foto"):
+                print("[info] Conversación (ofertas, debate, nostalgia) son fotos y Facebook va solo con reels "
+                      "(config facebook_formatos): no se publica nada.")
+                codigo = 0
+            elif conversacion.publicar(_formato, _prueba):
                 codigo = 0
             else:
                 print("\n[info] Conversación sin material hoy: en esta franja va una noticia normal.\n")

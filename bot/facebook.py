@@ -64,6 +64,15 @@ def _post(ruta: str, datos: dict, archivos: dict | None = None) -> dict:
     raise FacebookError("Facebook no respondió bien tras los reintentos.")
 
 
+def permite(formato: str, config: dict | None = None) -> bool:
+    """¿Se publica este formato ("reel", "foto") en el muro de Facebook? (config: publicacion.facebook_formatos).
+    Sin esa opción en la configuración se permite todo. Las historias no dependen de esto."""
+    if config is None:
+        from . import pagina
+        config = pagina.cargar_config()
+    return formato in (config.get("publicacion") or {}).get("facebook_formatos", ["reel", "foto"])
+
+
 def publicar(mensaje: str, enlace: str, archivo_imagen: str) -> str:
     """Publica la imagen propia de Radar Gamer con el texto (el enlace va como texto al final).
 
