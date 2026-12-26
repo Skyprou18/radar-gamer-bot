@@ -1,19 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "call of duty",
-      "formato": "tráiler oficial",
-      "ts": 1796151624,
-      "hora_utc": 19,
-      "id": "https://news.xbox.com/en-us/?p=228607",
-      "url": "https://news.xbox.com/en-us/2026/12/01/call-of-duty-modern-warfare-4-and-call-of-duty-warzone-season-1-reloaded/",
-      "fuente": "Xbox Wire",
-      "titulo_original": "Call of Duty: Modern Warfare 4 and Call of Duty: Warzone Season 1 Reloaded",
-      "titular": "OFICIAL: Call of Duty lanza Modern Warfare 4 y Warzone Season 1 Reloaded",
-      "facebook_id": "122096410647573128",
-      "fecha": "2026-12-01 19:00 UTC"
-    },
-    {
       "tema": "mario",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9721,7 +9708,30 @@
       "titulo_original": "Fortnite players receive another $48 million in refunds from Epic Games settlement",
       "titular": "Fortnite reparte 48 millones de dólares en reembolsos",
       "facebook_id": "1469416036253963_122113511499573128",
-      "fecha": "2026-12-26 15:39 UTC"
+      "fecha": "2026-12-26 15:39 UTC",
+      "metricas": {
+        "reacciones": 0,
+        "comentarios": 0,
+        "compartidos": 0
+      },
+      "puntos": 0,
+      "medido_ts": 1798299676
+    },
+    {
+      "tema": "mario",
+      "formato": "imagen",
+      "categoria": "gaming",
+      "nota_visual": 9,
+      "gancho_tipo": null,
+      "ts": 1798299720,
+      "hora_utc": 15,
+      "id": "https://www.vidaextra.com/aventura-plataformas/parezca-mentira-sonic-iba-a-tener-novia-humana-sega-no-queria-copiar-a-super-mario-bros-1",
+      "url": "https://www.vidaextra.com/aventura-plataformas/parezca-mentira-sonic-iba-a-tener-novia-humana-sega-no-queria-copiar-a-super-mario-bros-1",
+      "fuente": "VidaExtra",
+      "titulo_original": "Sonic iba a tener una novia humana, pero SEGA no quería copiar a Super Mario Bros.",
+      "titular": "Sonic casi tuvo una novia humana en 1991 y SEGA la descartó",
+      "facebook_id": "1469416036253963_122113512543573128",
+      "fecha": "2026-12-26 15:42 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10599,9 +10609,9 @@
       "detalle": "sin publicar (código 0)"
     },
     "2026-12-26 15:37|post": {
-      "intentos": 1,
+      "intentos": 2,
       "ok": false,
-      "ts": 1798299631,
+      "ts": 1798299755,
       "detalle": "sin publicar (código 0)"
     }
   },
