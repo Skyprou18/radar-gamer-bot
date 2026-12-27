@@ -1,0 +1,35 @@
+name: Prueba temporal respaldo (no publica)
+on:
+  push:
+    branches: [prueba-respaldo-tmp]
+permissions:
+  contents: read
+jobs:
+  p:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MODO_PRUEBA: "true"
+          REEL_SOLO_GRANDES: "1"
+        run: |
+          python - <<'P'
+          from bot import reel_respaldo as r, pagina
+          for i in r._candidatos_grandes(pagina.cargar_config()): print("cand", i)
+          print("RESULTADO", r.publicar(True))
+          P
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prueba
+          path: data/ultima_*
+          retention-days: 1
