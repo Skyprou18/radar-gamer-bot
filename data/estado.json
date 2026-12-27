@@ -1,29 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "fortnite",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 2,
-      "ts": 1796210654,
-      "hora_utc": 11,
-      "id": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/",
-      "url": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/",
-      "fuente": "Polygon",
-      "titulo_original": "Fortnite Officially Raises Pirate Shop Token Odds for Final Treasure Hour",
-      "titular": "Fortnite aumenta las probabilidades del token pirata en la Hora del Tesoro",
-      "facebook_id": "1469416036253963_122096926347573128",
-      "fecha": "2026-12-02 11:24 UTC",
-      "instagram_id": "17917293267486000",
-      "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 0,
-      "medido_ts": 1796413058
-    },
-    {
       "tema": "call of duty",
       "formato": "reel con voz + tráiler oficial",
       "categoria": "gaming",
@@ -9708,6 +9685,23 @@
       "titular": "xQc revela que revisa su móvil bajo la ducha",
       "facebook_id": "historia:2065229701064002",
       "fecha": "2026-12-27 21:38 UTC"
+    },
+    {
+      "tema": "fortnite",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798411167,
+      "hora_utc": 22,
+      "id": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/",
+      "url": "https://www.polygon.com/fortnite-final-fantasy-7-ff7-remake-collab-january-2027/",
+      "fuente": "Polygon",
+      "titulo_original": "Fortnite's Final Fantasy 7 Remake Collab Is Packed with Skins, Insider Says",
+      "titular": "RUMOR: Fortnite lanza skins de Final Fantasy VII Remake",
+      "facebook_id": "122113934313573128",
+      "fecha": "2026-12-27 22:39 UTC",
+      "instagram_id": "18097029749238998"
     }
   ],
   "comentarios_vistos": [
@@ -10596,6 +10590,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798407541
+    },
+    "2026-12-27 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798411202
     }
   },
   "memes": [
