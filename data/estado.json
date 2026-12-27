@@ -1,21 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": null,
-      "formato": "reel con voz + tráiler oficial",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796194556,
-      "hora_utc": 6,
-      "id": "https://tierragamer.com/?p=765487",
-      "url": "https://tierragamer.com/noticias/videojuegos/marvel-cosmic-invasion-dos-millones-jugadores-aniversario/",
-      "fuente": "TierraGamer",
-      "titulo_original": "Marvel Cosmic Invasion celebra un año y supera los 2 millones de jugadores",
-      "titular": "Marvel Cosmic Invasion supera 2 millones de jugadores y anuncia novedades 2027",
-      "facebook_id": "122096747793573128",
-      "fecha": "2026-12-02 06:55 UTC"
-    },
-    {
       "tema": "gta",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9721,6 +9706,17 @@
       "titular": "Kirby and the World Beyond será un mundo abierto en 3D",
       "facebook_id": "historia:1165100896433225",
       "fecha": "2026-12-27 15:42 UTC"
+    },
+    {
+      "ts": 1798393249,
+      "hora_utc": 17,
+      "id": "vandal/noticias/2026361005",
+      "url": "https://vandal.elespanol.com/noticia/2026361005/los-26-del-26-call-of-duty-modern-warfare-4-el-regreso-del-shooter-por-todo-lo-alto/",
+      "fuente": "Vandal",
+      "titulo_original": "Los 26 del 26: Call of Duty Modern Warfare 4, el regreso del shooter por todo lo alto",
+      "titular": "Call of Duty Modern Warfare 4 llega con campaña premiada y DMZ mejorado",
+      "facebook_id": "historia:1687856119505130",
+      "fecha": "2026-12-27 17:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10588,6 +10584,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798386173
+    },
+    "2026-12-27 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798393282
     }
   },
   "memes": [
