@@ -1,27 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "kirby",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "ts": 1796185295,
-      "hora_utc": 4,
-      "id": "https://www.nintendolife.com/#article-209891",
-      "url": "https://www.nintendolife.com/news/2026/12/poll-so-will-you-be-getting-kirby-and-the-world-beyond-for-switch-2",
-      "fuente": "Nintendo Life",
-      "titulo_original": "Poll: So, Will You Be Getting Kirby And The World Beyond For Switch 2?",
-      "titular": "OFICIAL: Kirby and the World Beyond llega a Switch 2 en marzo 2027",
-      "facebook_id": "1469416036253963_122096671491573128",
-      "fecha": "2026-12-02 04:21 UTC",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 1,
-      "medido_ts": 1796413058
-    },
-    {
       "tema": null,
       "formato": "reel con voz + tráiler oficial",
       "categoria": "gaming",
@@ -9730,6 +9709,23 @@
       "titular": "GTA 6 se juega en test de embarazo con 12 fps",
       "facebook_id": "historia:1913820822963161",
       "fecha": "2026-12-26 21:38 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798332201,
+      "hora_utc": 0,
+      "id": "steam:1203620:2026-12-27",
+      "url": "https://store.steampowered.com/app/1203620/",
+      "fuente": "Steam",
+      "titulo_original": "Enshrouded",
+      "titular": "Enshrouded -20% de descuento",
+      "facebook_id": "122113634727573128",
+      "fecha": "2026-12-27 00:43 UTC",
+      "instagram_id": "18398094937227960"
     }
   ],
   "comentarios_vistos": [
@@ -9779,76 +9775,6 @@
     "122113578351573128_1600470215252315"
   ],
   "franjas": {
-    "2026-12-12 00:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797036181
-    },
-    "2026-12-12 01:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797039706
-    },
-    "2026-12-12 02:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797043214
-    },
-    "2026-12-12 03:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797046657
-    },
-    "2026-12-12 04:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797050570
-    },
-    "2026-12-12 14:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797086422
-    },
-    "2026-12-12 15:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797089927
-    },
-    "2026-12-12 16:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797093617
-    },
-    "2026-12-12 17:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797097138
-    },
-    "2026-12-12 18:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797100923
-    },
-    "2026-12-12 19:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797104346
-    },
-    "2026-12-12 20:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797108282
-    },
-    "2026-12-12 21:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797111550
-    },
-    "2026-12-12 22:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797115280
-    },
     "2026-12-13 00:37|reel": {
       "intentos": 1,
       "ok": true,
@@ -10641,6 +10567,11 @@
       "ok": false,
       "ts": 1798326080,
       "detalle": "sin publicar (código 0)"
+    },
+    "2026-12-27 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798332226
     }
   },
   "memes": [
@@ -11350,14 +11281,22 @@
       "tipo": "steam",
       "id": "4435490",
       "ts": 1798080426
+    },
+    {
+      "tipo": "steam",
+      "id": "1203620",
+      "ts": 1798332226
     }
   ],
   "huellas_imagenes": [
     {
-      "ts": 1798080392,
+      "ts": 1798332201,
       "h": [
-        "7233171806724096008",
-        "7926328936283772944"
+        "506381192737529679",
+        "55394275419549776",
+        "282591263966147",
+        "4611684362700587008",
+        "4548375690403348728"
       ]
     }
   ],
