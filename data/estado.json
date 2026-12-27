@@ -1,28 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "gta",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796197724,
-      "hora_utc": 7,
-      "id": "b22f079e-76f5-4965-86e1-3ce7ab413fb5",
-      "url": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
-      "fuente": "IGN",
-      "titulo_original": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-      "titular": "GTA 6 deja boquiabiertos a expertos por su realismo extremo",
-      "facebook_id": "1469416036253963_122096775975573128",
-      "fecha": "2026-12-02 07:48 UTC",
-      "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 0,
-      "medido_ts": 1796413058
-    },
-    {
       "tema": "pokemon",
       "formato": "reel propio",
       "categoria": "gaming",
@@ -9717,6 +9695,23 @@
       "titular": "Call of Duty Modern Warfare 4 llega con campaña premiada y DMZ mejorado",
       "facebook_id": "historia:1687856119505130",
       "fecha": "2026-12-27 17:40 UTC"
+    },
+    {
+      "tema": "cyberpunk",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798396962,
+      "hora_utc": 18,
+      "id": "https://www.hobbyconsolas.com/videojuegos/cyberpunk-2077-anade-iconica-chaqueta-samurai-e3-2018-concept-car-silver-lightning-mercedes-opciones-para-maximizar-todos-los-atributos-con-estos-mods_7077732_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/cyberpunk-2077-anade-iconica-chaqueta-samurai-e3-2018-concept-car-silver-lightning-mercedes-opciones-para-maximizar-todos-los-atributos-con-estos-mods_7077732_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Cyberpunk 2077 añade la icónica chaqueta Samurái del E3 2018, el concept car Silver Lightning de Mercedes y opciones para maximizar todos los atributos con estos mods",
+      "titular": "Cyberpunk 2077: chaqueta Samurái E3 2018 y coche de Mercedes",
+      "facebook_id": "122113892373573128",
+      "fecha": "2026-12-27 18:42 UTC",
+      "instagram_id": "18061919120581977"
     }
   ],
   "comentarios_vistos": [
@@ -10589,6 +10584,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798393282
+    },
+    "2026-12-27 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798396993
     }
   },
   "memes": [
@@ -11321,17 +11321,18 @@
       "h": [
         "9440405803658426592"
       ]
+    },
+    {
+      "ts": 1798396962,
+      "h": [
+        "3978682649946030851",
+        "2125101923141419012",
+        "17361482154926196864",
+        "9226780560898717920"
+      ]
     }
   ],
   "clips_drive": [
-    {
-      "id": "1CchOv9BNeYmh8FXXSowgW5tK76JEp7P1",
-      "ts": 1797734805
-    },
-    {
-      "id": "1oT9pE-SWv45nagY5m2Q_nIvQsOfRtEFC",
-      "ts": 1797792038
-    },
     {
       "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
       "ts": 1797873924
@@ -11391,6 +11392,10 @@
     {
       "id": "1lsJ6lnhJ671OAFVJC-WLEkq4nixLOFkk",
       "ts": 1798310416
+    },
+    {
+      "id": "1bylRRlKTdsSwEwfoVr_3_bA8uwIO5Gt7",
+      "ts": 1798396962
     }
   ],
   "conversacion": [
