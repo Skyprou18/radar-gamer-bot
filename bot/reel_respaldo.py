@@ -275,9 +275,26 @@ def _candidatos_steam() -> list[tuple[int, str]]:
             + [(i, "oferta") for i in resto])
 
 
+def _candidatos_grandes(config: dict) -> list[tuple[int, str]]:
+    """Los juegos MASIVOS que están entre los 100 más vendidos de Steam, en ese orden (franja solo de juegos
+    grandes). La portada de Steam (_candidatos_steam) trae ~20 juegos y casi nunca hay uno masivo."""
+    from .main import es_grande
+    r = requests.get("https://store.steampowered.com/search/results/", headers=H, timeout=20,
+                     params={"filter": "topsellers", "category1": "998", "json": "1", "cc": "us", "l": "spanish",
+                             "start": 0, "count": 100}).json()
+    res = []
+    for it in r.get("items", []):
+        nombre, app = it.get("name") or "", re.search(r"/apps/(\d+)/", it.get("logo") or "")
+        if app and es_grande(nombre, config) and not _NO_ES_JUEGO.search(nombre):
+            res.append((int(app.group(1)), "top_100"))
+    print(f"[info] Respaldo: {len(res)} juegos grandes entre los 100 más vendidos de Steam.")
+    return res
+
+
 def juego_del_momento(config: dict, estado: dict, prueba: bool) -> bool:
+    solo_grandes = os.environ.get("REEL_SOLO_GRANDES") == "1"
     try:
-        candidatos = _candidatos_steam()
+        candidatos = _candidatos_grandes(config) if solo_grandes else _candidatos_steam()
     except Exception as exc:
         print(f"[aviso] Respaldo: Steam no responde ({exc}).")
         return False
@@ -299,7 +316,7 @@ def juego_del_momento(config: dict, estado: dict, prueba: bool) -> bool:
         descriptores = set((ficha.get("content_descriptors") or {}).get("ids") or [])
         if ficha.get("type") != "game" or descriptores & SIN_CONTENIDO_ADULTO:
             continue
-        if os.environ.get("REEL_SOLO_GRANDES") == "1":  # franja solo para juegos grandes
+        if solo_grandes:  # el nombre de la ficha manda
             from .main import es_grande
             if not es_grande(ficha.get("name") or "", config):
                 continue
@@ -314,7 +331,8 @@ def juego_del_momento(config: dict, estado: dict, prueba: bool) -> bool:
             continue
         precio = ficha.get("price_overview") or {}
         datos = {
-            "juego": ficha.get("name"), "motivo": "está en OFERTA en Steam" if motivo == "oferta" and precio.get("discount_percent")
+            "juego": ficha.get("name"), "motivo": "está en OFERTA en Steam" if motivo != "mas_vendido" and precio.get("discount_percent")
+            else "está entre los 100 juegos MÁS VENDIDOS de Steam ahora mismo" if motivo == "top_100"
             else "está entre lo MÁS VENDIDO de Steam ahora mismo",
             "descripcion": re.sub(r"<[^>]+>", " ", ficha.get("short_description") or "")[:400],
             "generos": [g.get("description") for g in ficha.get("genres") or []][:3],
