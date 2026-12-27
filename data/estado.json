@@ -4,20 +4,6 @@
       "tema": null,
       "formato": "reel con voz + tráiler oficial",
       "categoria": "gaming",
-      "ts": 1796187932,
-      "hora_utc": 5,
-      "id": "d665e1d3-7fc2-4693-8053-7acb2e95799c",
-      "url": "https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
-      "fuente": "IGN",
-      "titulo_original": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
-      "titular": "BioShock llega a Xbox Game Pass este mes",
-      "facebook_id": "122096688999573128",
-      "fecha": "2026-12-02 05:05 UTC"
-    },
-    {
-      "tema": null,
-      "formato": "reel con voz + tráiler oficial",
-      "categoria": "gaming",
       "nota_visual": null,
       "ts": 1796193441,
       "hora_utc": 6,
@@ -9634,7 +9620,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798321068
+      "medido_ts": 1798335430
     },
     {
       "tema": "gta",
@@ -9697,7 +9683,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798321068
+      "medido_ts": 1798335430
     },
     {
       "ts": 1798321127,
@@ -9726,6 +9712,17 @@
       "facebook_id": "122113634727573128",
       "fecha": "2026-12-27 00:43 UTC",
       "instagram_id": "18398094937227960"
+    },
+    {
+      "ts": 1798335468,
+      "hora_utc": 1,
+      "id": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
+      "url": "https://www.dexerto.com/gta/gta-6-patch-add-long-requested-vignette-setting-but-its-hidden-from-players-3439303/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "GTA 6 patch finally adds vignette setting but it’s hidden from players",
+      "titular": "RUMOR: GTA 6 agrega ajuste oculto para reducir viñetas",
+      "facebook_id": "historia:2572485876495264",
+      "fecha": "2026-12-27 01:37 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10572,6 +10569,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798332226
+    },
+    "2026-12-27 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798335496
     }
   },
   "memes": [
