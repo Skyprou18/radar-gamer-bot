@@ -1,29 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "gta",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796228532,
-      "hora_utc": 16,
-      "id": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
-      "fuente": "Eurogamer",
-      "titulo_original": "What happens if you block the roads in GTA 6? Someone has decided to find out",
-      "titular": "¿Qué pasa si bloqueas las carreteras en GTA 6? Un fan lo prueba",
-      "facebook_id": "1469416036253963_122097106743573128",
-      "fecha": "2026-12-02 16:22 UTC",
-      "instagram_id": "18244721746319936",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 1,
-        "compartidos": 0
-      },
-      "puntos": 3,
-      "medido_ts": 1796441847
-    },
-    {
       "tema": "kirby",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9675,6 +9652,23 @@
       "titular": "MrBeast genera 3.7 millones de dólares con su vídeo del juego del calamar",
       "facebook_id": "historia:4702768233303144",
       "fecha": "2026-12-28 17:38 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798483282,
+      "hora_utc": 18,
+      "id": "steam:1174180:2026-12-28",
+      "url": "https://store.steampowered.com/app/1174180/",
+      "fuente": "Steam",
+      "titulo_original": "Red Dead Redemption 2",
+      "titular": "Red Dead Redemption 2: 75% de descuento",
+      "facebook_id": "122114194491573128",
+      "fecha": "2026-12-28 18:41 UTC",
+      "instagram_id": "17920637718491054"
     }
   ],
   "comentarios_vistos": [
@@ -10530,6 +10524,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798479548
+    },
+    "2026-12-28 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798483312
     }
   },
   "memes": [
@@ -11244,15 +11243,14 @@
       "tipo": "steam",
       "id": "1203620",
       "ts": 1798332226
+    },
+    {
+      "tipo": "steam",
+      "id": "1174180",
+      "ts": 1798483312
     }
   ],
   "huellas_imagenes": [
-    {
-      "ts": 1798339536,
-      "h": [
-        "9440405803658426592"
-      ]
-    },
     {
       "ts": 1798396962,
       "h": [
@@ -11270,6 +11268,13 @@
         "16373514239",
         "18374402926937389072",
         "18212768555550177791"
+      ]
+    },
+    {
+      "ts": 1798483282,
+      "h": [
+        "3747068846111195135",
+        "97016742443128"
       ]
     }
   ],
