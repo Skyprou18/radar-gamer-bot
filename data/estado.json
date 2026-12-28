@@ -2,22 +2,6 @@
   "publicadas": [
     {
       "tema": null,
-      "formato": "reel con voz + tráiler oficial",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796216053,
-      "hora_utc": 12,
-      "id": "https://www.nintendolife.com/#article-209906",
-      "url": "https://www.nintendolife.com/news/2026/12/panzer-dragoon-zwei-remake-finally-gets-a-release-date-moves-to-switch-2",
-      "fuente": "Nintendo Life",
-      "titulo_original": "Panzer Dragoon Zwei: Remake Finally Gets A Release Date, Moves To Switch 2",
-      "titular": "OFICIAL: Panzer Dragoon regresa a Switch 2 en 2027",
-      "facebook_id": "122096979561573128",
-      "fecha": "2026-12-02 12:54 UTC",
-      "instagram_id": "17959902939326762"
-    },
-    {
-      "tema": null,
       "formato": "imagen",
       "categoria": "gaming",
       "nota_visual": 8,
@@ -9691,6 +9675,23 @@
       "titular": "ACEP exige a Rockstar eliminar misiones violentas en hospitales de GTA 6",
       "facebook_id": "historia:1917877369390674",
       "fecha": "2026-12-28 01:38 UTC"
+    },
+    {
+      "tema": "sonic",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798425669,
+      "hora_utc": 2,
+      "id": "https://www.nintendolife.com/#article-211038",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-year-two-might-be-getting-more-free-characters-than-expected",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Sonic Racing: CrossWorlds 'Year Two' Might Be Getting More Free Characters Than Expected",
+      "titular": "RUMOR: Sonic Racing: CrossWorlds añade un noveno personaje gratis",
+      "facebook_id": "122113972857573128",
+      "fecha": "2026-12-28 02:41 UTC",
+      "instagram_id": "18129865856470296"
     }
   ],
   "comentarios_vistos": [
@@ -10524,6 +10525,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798421919
+    },
+    "2026-12-28 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798425702
     }
   },
   "memes": [
@@ -11242,16 +11248,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1798332201,
-      "h": [
-        "506381192737529679",
-        "55394275419549776",
-        "282591263966147",
-        "4611684362700587008",
-        "4548375690403348728"
-      ]
-    },
-    {
       "ts": 1798339536,
       "h": [
         "9440405803658426592"
@@ -11264,6 +11260,16 @@
         "2125101923141419012",
         "17361482154926196864",
         "9226780560898717920"
+      ]
+    },
+    {
+      "ts": 1798425669,
+      "h": [
+        "108228094862358783",
+        "28134251916361984",
+        "16373514239",
+        "18374402926937389072",
+        "18212768555550177791"
       ]
     }
   ],
@@ -11335,6 +11341,10 @@
     {
       "id": "1pVM28SuMXfsuz_oDBdxkfTDvgSuMlmAB",
       "ts": 1798418580
+    },
+    {
+      "id": "1rmznfnB0UurxHagWYgg6ZGv56NcMUExF",
+      "ts": 1798425669
     }
   ],
   "conversacion": [
