@@ -136,5 +136,35 @@
     "compartidos": 10
    }
   }
+ },
+ {
+  "ts": 1798472658,
+  "fecha": "2026-12-28",
+  "facebook": 29,
+  "instagram": 12,
+  "redes": {
+   "facebook": {
+    "seguidores": 29,
+    "alcance": 3740,
+    "vistas": 4596,
+    "reels": 29,
+    "vistas_por_reel": 150,
+    "segundos": 4.0,
+    "reacciones": 28,
+    "comentarios": 0,
+    "compartidos": 0
+   },
+   "instagram": {
+    "seguidores": 12,
+    "alcance": 2389,
+    "vistas": 3109,
+    "reels": 29,
+    "vistas_por_reel": 122,
+    "segundos": 4.5,
+    "reacciones": 26,
+    "comentarios": 2,
+    "compartidos": 2
+   }
+  }
  }
 ]
