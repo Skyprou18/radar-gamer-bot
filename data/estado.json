@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "rockstar",
-      "formato": "reel con voz + tráiler oficial",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796226656,
-      "hora_utc": 15,
-      "id": "https://www.polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse/",
-      "url": "https://www.polygon.com/rockstar-games-dan-houser-new-open-world-game-absurdaverse/",
-      "fuente": "Polygon",
-      "titulo_original": "Rockstar Co-Founder Announces New Satirical Open-World Adventure Game",
-      "titular": "Dan Houser arrasa: nuevo juego de mundo abierto confirmado",
-      "facebook_id": "122097092895573128",
-      "fecha": "2026-12-02 15:50 UTC",
-      "instagram_id": "18120896684321158"
-    },
-    {
       "tema": "gta",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9680,6 +9664,17 @@
       "titular": "Fortnite lanza lote completo de El Señor de los Anillos por 4500 paVos",
       "facebook_id": "historia:2072866746973639",
       "fecha": "2026-12-28 15:40 UTC"
+    },
+    {
+      "ts": 1798479516,
+      "hora_utc": 17,
+      "id": "https://www.hobbyconsolas.com/entretenimiento/mrbeast-revela-cuanto-dinero-ha-ingresado-con-su-video-que-recrea-juego-calamar-tras-alcanzar-las-mil-millones-visitas-5-anos_7078420_0.html",
+      "url": "https://www.hobbyconsolas.com/entretenimiento/mrbeast-revela-cuanto-dinero-ha-ingresado-con-su-video-que-recrea-juego-calamar-tras-alcanzar-las-mil-millones-visitas-5-anos_7078420_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "MrBeast revela cuánto dinero ha ingresado con su vídeo que recrea El juego del calamar, tras alcanzar las mil millones de visitas en 5 años",
+      "titular": "MrBeast genera 3.7 millones de dólares con su vídeo del juego del calamar",
+      "facebook_id": "historia:4702768233303144",
+      "fecha": "2026-12-28 17:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10530,6 +10525,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798472435
+    },
+    "2026-12-28 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798479548
     }
   },
   "memes": [
