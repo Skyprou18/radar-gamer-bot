@@ -1,29 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": null,
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 8,
-      "ts": 1796217133,
-      "hora_utc": 13,
-      "id": "vandal/noticias/2026336002",
-      "url": "https://vandal.elespanol.com/noticia/2026336002/microsoft-encuentra-un-comprador-para-arkane-lyon-y-salvaria-marvels-blade-que-se-retrasaria-hasta-2028/",
-      "fuente": "Vandal",
-      "titulo_original": "Microsoft encuentra un comprador para Arkane Lyon y salvaría Marvel's Blade, que se retrasaría hasta 2028",
-      "titular": "Xbox salva el juego de Marvel's Blade tras vender Arkane Lyon",
-      "facebook_id": "1469416036253963_122096990985573128",
-      "fecha": "2026-12-02 13:12 UTC",
-      "instagram_id": "18158048482548779",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 1,
-        "compartidos": 0
-      },
-      "puntos": 3,
-      "medido_ts": 1796425651
-    },
-    {
       "tema": "rockstar",
       "formato": "reel con voz + tráiler oficial",
       "categoria": "gaming",
@@ -8559,7 +8536,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "fortnite",
@@ -8599,7 +8576,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": null,
@@ -8639,7 +8616,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "xqc",
@@ -8679,7 +8656,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "sonic",
@@ -8716,7 +8693,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "hollow knight",
@@ -8739,7 +8716,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "zelda",
@@ -8762,7 +8739,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "resident evil",
@@ -8785,7 +8762,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "xqc",
@@ -8825,7 +8802,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "fortnite",
@@ -8848,7 +8825,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "fortnite",
@@ -8871,7 +8848,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "fortnite",
@@ -8945,7 +8922,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": null,
@@ -8982,7 +8959,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "gta",
@@ -9005,7 +8982,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "minecraft",
@@ -9028,7 +9005,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": null,
@@ -9065,7 +9042,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "pokemon",
@@ -9088,7 +9065,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": null,
@@ -9128,7 +9105,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "resident evil",
@@ -9165,7 +9142,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "gta",
@@ -9188,7 +9165,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "god of war",
@@ -9211,7 +9188,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "formato": "conversacion:ofertas",
@@ -9231,7 +9208,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": null,
@@ -9254,7 +9231,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": null,
@@ -9294,7 +9271,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": null,
@@ -9317,7 +9294,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": null,
@@ -9354,7 +9331,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "formato": "conversacion:nostalgia",
@@ -9374,7 +9351,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "fortnite",
@@ -9397,7 +9374,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "fortnite",
@@ -9437,7 +9414,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "mario",
@@ -9460,7 +9437,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "gta",
@@ -9500,7 +9477,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "tema": "pokemon",
@@ -9523,7 +9500,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798418276
+      "medido_ts": 1798472267
     },
     {
       "ts": 1798321127,
@@ -9692,6 +9669,17 @@
       "facebook_id": "122113972857573128",
       "fecha": "2026-12-28 02:41 UTC",
       "instagram_id": "18129865856470296"
+    },
+    {
+      "ts": 1798472407,
+      "hora_utc": 15,
+      "id": "vandal/noticias/2026362003",
+      "url": "https://vandal.elespanol.com/noticia/2026362003/el-senor-de-los-anillos-llega-a-fortnite-con-trajes-gestos-y-mas-de-sus-personajes-mas-iconicos/",
+      "fuente": "Vandal",
+      "titulo_original": "El Señor de los Anillos llega a Fortnite con trajes, gestos y más de sus personajes más icónicos",
+      "titular": "Fortnite lanza lote completo de El Señor de los Anillos por 4500 paVos",
+      "facebook_id": "historia:2072866746973639",
+      "fecha": "2026-12-28 15:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -9738,7 +9726,8 @@
     "122107841487573128_1941142930588073",
     "122109370215573128_1228525702832012",
     "122109436635573128_1144784628163815",
-    "122113578351573128_1600470215252315"
+    "122113578351573128_1600470215252315",
+    "17926226328494222"
   ],
   "franjas": {
     "2026-12-14 00:37|reel": {
@@ -10536,6 +10525,11 @@
       "ok": true,
       "ts": 1798429064,
       "detalle": "debate_nostalgia: sin fotos en Facebook"
+    },
+    "2026-12-28 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798472435
     }
   },
   "memes": [
@@ -11351,6 +11345,10 @@
     {
       "id": "1rmznfnB0UurxHagWYgg6ZGv56NcMUExF",
       "ts": 1798425669
+    },
+    {
+      "id": "1KJNkuEPBkQ_H5klP4LL355SIZOjtDbGQ",
+      "ts": 1798472407
     }
   ],
   "conversacion": [
