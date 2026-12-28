@@ -10529,6 +10529,12 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798483312
+    },
+    "2026-12-28 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798486662,
+      "detalle": "ofertas: sin fotos en Facebook"
     }
   },
   "memes": [
