@@ -2,22 +2,6 @@
   "publicadas": [
     {
       "tema": "fortnite",
-      "formato": "reel con voz + tráiler oficial",
-      "categoria": "gaming",
-      "nota_visual": 8,
-      "ts": 1796246046,
-      "hora_utc": 21,
-      "id": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/#de-nuevo",
-      "url": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/",
-      "fuente": "Polygon",
-      "titulo_original": "Fortnite Officially Raises Pirate Shop Token Odds for Final Treasure Hour",
-      "titular": "Fortnite multiplica x10 la probabilidad del token Pirate Shop Access",
-      "facebook_id": "122097260085573128",
-      "fecha": "2026-12-02 21:14 UTC",
-      "instagram_id": "18081053402775971"
-    },
-    {
-      "tema": "fortnite",
       "formato": "imagen",
       "categoria": "gaming",
       "nota_visual": 8,
@@ -9657,6 +9641,23 @@
       "titular": "Michael Jai White dice que no jugará GTA 6",
       "facebook_id": "historia:1517150707037290",
       "fecha": "2026-12-28 21:39 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798497718,
+      "hora_utc": 22,
+      "id": "vandal/noticias/2026362011",
+      "url": "https://vandal.elespanol.com/noticia/2026362011/square-enix-insiste-kingdom-hearts-4-sera-uno-de-los-juegos-mas-grandes-de-la-saga-y-llegara-en-2027/",
+      "fuente": "Vandal",
+      "titulo_original": "Square Enix insiste: Kingdom Hearts 4 será uno de los juegos más grandes de la saga y llegará en 2027",
+      "titular": "Kingdom Hearts 4 llegará en 2027 y será de los más grandes",
+      "facebook_id": "122114238369573128",
+      "fecha": "2026-12-28 22:41 UTC",
+      "instagram_id": "17900250393653799"
     }
   ],
   "comentarios_vistos": [
@@ -10528,6 +10529,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798494029
+    },
+    "2026-12-28 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798497749
     }
   },
   "memes": [
@@ -11251,15 +11257,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1798396962,
-      "h": [
-        "3978682649946030851",
-        "2125101923141419012",
-        "17361482154926196864",
-        "9226780560898717920"
-      ]
-    },
-    {
       "ts": 1798425669,
       "h": [
         "108228094862358783",
@@ -11274,6 +11271,15 @@
       "h": [
         "3747068846111195135",
         "97016742443128"
+      ]
+    },
+    {
+      "ts": 1798497718,
+      "h": [
+        "578959808668827623",
+        "1746336950358261372",
+        "16211267579464442080",
+        "18414127157798850816"
       ]
     }
   ],
