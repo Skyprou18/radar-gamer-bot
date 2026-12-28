@@ -1,29 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "youtuber",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796215882,
-      "hora_utc": 12,
-      "id": "https://www.dexerto.com/league-of-legends/league-players-rally-around-small-youtuber-who-is-still-low-rank-after-almost-1000-games-3433324/",
-      "url": "https://www.dexerto.com/league-of-legends/league-players-rally-around-small-youtuber-who-is-still-low-rank-after-almost-1000-games-3433324/",
-      "fuente": "Dexerto (EN)",
-      "titulo_original": "League players rally around small YouTuber who is still low rank after almost 1000 games",
-      "titular": "Llega a 1000 partidas en League y sigue en Bronce",
-      "facebook_id": "1469416036253963_122096977863573128",
-      "fecha": "2026-12-02 12:51 UTC",
-      "instagram_id": "18357102016255700",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 1,
-      "medido_ts": 1796425651
-    },
-    {
       "tema": null,
       "formato": "reel con voz + tráiler oficial",
       "categoria": "gaming",
@@ -9703,6 +9680,17 @@
       "facebook_id": "122113954023573128",
       "fecha": "2026-12-28 00:43 UTC",
       "instagram_id": "18105564221412996"
+    },
+    {
+      "ts": 1798421892,
+      "hora_utc": 1,
+      "id": "69b2afd8-9b06-4fb6-8431-6cc2f49f4772",
+      "url": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+      "fuente": "IGN",
+      "titulo_original": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+      "titular": "ACEP exige a Rockstar eliminar misiones violentas en hospitales de GTA 6",
+      "facebook_id": "historia:1917877369390674",
+      "fecha": "2026-12-28 01:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10531,6 +10519,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798418608
+    },
+    "2026-12-28 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798421919
     }
   },
   "memes": [
