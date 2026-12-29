@@ -1,29 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "spider-man",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796250150,
-      "hora_utc": 22,
-      "id": "https://www.polygon.com/avengers-doomsday-leak-spider-man-brand-new-day-post-credits/",
-      "url": "https://www.polygon.com/avengers-doomsday-leak-spider-man-brand-new-day-post-credits/",
-      "fuente": "Polygon",
-      "titulo_original": "New Spider-Man: Brand New Day Post-Credits Scene Leaks With Big Doomsday Reveal",
-      "titular": "Doctor Doom aparece en el post‑créditos de Spider‑Man",
-      "facebook_id": "1469416036253963_122097281181573128",
-      "fecha": "2026-12-02 22:22 UTC",
-      "instagram_id": "17967261828256226",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 1,
-        "compartidos": 0
-      },
-      "puntos": 3,
-      "medido_ts": 1796488648
-    },
-    {
       "tema": "pokemon",
       "formato": "reel con voz",
       "categoria": "gaming",
@@ -8560,7 +8537,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "hollow knight",
@@ -8583,7 +8560,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "zelda",
@@ -8606,7 +8583,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "resident evil",
@@ -8629,7 +8606,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "xqc",
@@ -8669,7 +8646,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "fortnite",
@@ -8692,7 +8669,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "fortnite",
@@ -8715,7 +8692,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "fortnite",
@@ -8789,7 +8766,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": null,
@@ -8826,7 +8803,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "gta",
@@ -8849,7 +8826,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "minecraft",
@@ -8872,7 +8849,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": null,
@@ -8909,7 +8886,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "pokemon",
@@ -8932,7 +8909,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": null,
@@ -8972,7 +8949,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "resident evil",
@@ -9009,7 +8986,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "gta",
@@ -9032,7 +9009,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "god of war",
@@ -9055,7 +9032,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "formato": "conversacion:ofertas",
@@ -9075,7 +9052,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": null,
@@ -9098,7 +9075,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": null,
@@ -9138,7 +9115,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": null,
@@ -9161,7 +9138,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": null,
@@ -9198,7 +9175,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "formato": "conversacion:nostalgia",
@@ -9218,7 +9195,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "fortnite",
@@ -9241,7 +9218,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "fortnite",
@@ -9281,7 +9258,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "mario",
@@ -9304,7 +9281,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "gta",
@@ -9344,7 +9321,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "tema": "pokemon",
@@ -9367,7 +9344,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798508266
+      "medido_ts": 1798558655
     },
     {
       "ts": 1798321127,
@@ -9648,6 +9625,17 @@
       "facebook_id": "122114276613573128",
       "fecha": "2026-12-29 02:43 UTC",
       "instagram_id": "17982205500187217"
+    },
+    {
+      "ts": 1798558771,
+      "hora_utc": 15,
+      "id": "vandal/noticias/2026363020",
+      "url": "https://vandal.elespanol.com/noticia/2026363020/este-juego-de-xbox-nunca-ha-estado-tan-barato-en-steam-la-edicion-de-2026-cuesta-menos-de-10-euros/",
+      "fuente": "Vandal",
+      "titulo_original": "Este juego de XBOX nunca ha estado tan barato en Steam: la edición de 2026 cuesta menos de 10 euros",
+      "titular": "Sea of Thieves 2026 Edition a 9.99 € en Steam",
+      "facebook_id": "historia:1199327519486007",
+      "fecha": "2026-12-29 15:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10471,6 +10459,11 @@
       "ok": true,
       "ts": 1798515458,
       "detalle": "debate_nostalgia: sin fotos en Facebook"
+    },
+    "2026-12-29 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798558799
     }
   },
   "memes": [
