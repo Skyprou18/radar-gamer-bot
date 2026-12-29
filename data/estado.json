@@ -1,29 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "streamer",
-      "formato": "galería",
-      "categoria": "gaming",
-      "nota_visual": 8,
-      "ts": 1796252764,
-      "hora_utc": 23,
-      "id": "https://www.dexerto.com/kick/kick-streamer-onlyusemeblade-goes-live-after-having-his-leg-amputated-3433401/",
-      "url": "https://www.dexerto.com/kick/kick-streamer-onlyusemeblade-goes-live-after-having-his-leg-amputated-3433401/",
-      "fuente": "Dexerto (EN)",
-      "titulo_original": "Kick streamer OnlyUseMeBlade goes live after having his leg amputated",
-      "titular": "OnlyUseMeBlade vuelve a transmitir tras amputarse una pierna",
-      "facebook_id": "1469416036253963_122097294825573128",
-      "fecha": "2026-12-02 23:06 UTC",
-      "instagram_id": "17946405495388646",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 1,
-        "compartidos": 0
-      },
-      "puntos": 3,
-      "medido_ts": 1796499459
-    },
-    {
       "tema": "ishowspeed",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9625,6 +9602,17 @@
       "facebook_id": "122114492697573128",
       "fecha": "2026-12-29 18:40 UTC",
       "instagram_id": "18127004156075581"
+    },
+    {
+      "ts": 1798580421,
+      "hora_utc": 21,
+      "id": "https://www.nintendolife.com/#article-211074",
+      "url": "https://www.nintendolife.com/news/2026/12/sonic-4-movie-toys-are-already-showing-up-in-stores",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Sonic 4 Movie Toys Are Already Showing Up In Stores",
+      "titular": "Figuras de Sonic 4 ya en tiendas con pre‑venta el 1 de enero",
+      "facebook_id": "historia:4725752774232401",
+      "fecha": "2026-12-29 21:40 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10469,6 +10457,11 @@
       "ok": true,
       "ts": 1798573060,
       "detalle": "ofertas: sin fotos en Facebook"
+    },
+    "2026-12-29 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798580452
     }
   },
   "memes": [
