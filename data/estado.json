@@ -2,29 +2,6 @@
   "publicadas": [
     {
       "tema": "fortnite",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 8,
-      "ts": 1796246079,
-      "hora_utc": 21,
-      "id": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/#de-nuevo",
-      "url": "https://www.polygon.com/fortnite-final-treasure-hour-pirate-shop-token-odds-dec-5/",
-      "fuente": "Polygon",
-      "titulo_original": "Fortnite Officially Raises Pirate Shop Token Odds for Final Treasure Hour",
-      "titular": "Fortnite multiplica x10 la probabilidad del token Pirate Shop Access",
-      "facebook_id": "1469416036253963_122097260469573128",
-      "fecha": "2026-12-02 21:14 UTC",
-      "instagram_id": "18121202773803808",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 1,
-        "compartidos": 0
-      },
-      "puntos": 3,
-      "medido_ts": 1796476047
-    },
-    {
-      "tema": "fortnite",
       "formato": "reel con voz + tráiler oficial",
       "categoria": "gaming",
       "nota_visual": null,
@@ -9658,6 +9635,23 @@
       "facebook_id": "122114238369573128",
       "fecha": "2026-12-28 22:41 UTC",
       "instagram_id": "17900250393653799"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798504773,
+      "hora_utc": 0,
+      "id": "https://www.nintendolife.com/#article-211049",
+      "url": "https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy",
+      "titular": "Slime Rancher 2 llega a Switch 2 el 13 de enero",
+      "facebook_id": "122114255871573128",
+      "fecha": "2026-12-29 00:39 UTC",
+      "instagram_id": "17972231538240373"
     }
   ],
   "comentarios_vistos": [
@@ -9708,80 +9702,6 @@
     "17926226328494222"
   ],
   "franjas": {
-    "2026-12-14 00:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797208949
-    },
-    "2026-12-14 01:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797212411
-    },
-    "2026-12-14 02:37|reel": {
-      "intentos": 2,
-      "ok": true,
-      "ts": 1797216239,
-      "detalle": "sin publicar (código 0)"
-    },
-    "2026-12-14 03:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797219460
-    },
-    "2026-12-14 04:37|reel": {
-      "intentos": 2,
-      "ok": false,
-      "ts": 1797223789,
-      "detalle": "sin publicar (código 0)"
-    },
-    "2026-12-14 14:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797259053,
-      "detalle": "sustituida por un reel de hace 10 min"
-    },
-    "2026-12-14 15:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797262747
-    },
-    "2026-12-14 16:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797266456
-    },
-    "2026-12-14 17:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797269992
-    },
-    "2026-12-14 18:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797273734
-    },
-    "2026-12-14 19:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797277207
-    },
-    "2026-12-14 20:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797280652,
-      "detalle": "sustituida por un reel de hace 1 min"
-    },
-    "2026-12-14 21:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797284455
-    },
-    "2026-12-14 22:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797288053
-    },
     "2026-12-15 00:37|reel": {
       "intentos": 1,
       "ok": true,
@@ -10534,6 +10454,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798497749
+    },
+    "2026-12-29 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798504798
     }
   },
   "memes": [
