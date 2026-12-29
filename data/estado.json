@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "gta",
-      "formato": "reel con voz",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796248528,
-      "hora_utc": 21,
-      "id": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-      "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-      "fuente": "Eurogamer",
-      "titulo_original": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
-      "titular": "GTA 6 supera a Zelda en ventas físicas en Estados Unidos",
-      "facebook_id": "122097273543573128",
-      "fecha": "2026-12-02 21:55 UTC",
-      "instagram_id": "17968419204237395"
-    },
-    {
       "tema": "spider-man",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9647,6 +9631,23 @@
       "titular": "Pokémon Pokopia lidera descargas de Switch 2 en Japón 2026",
       "facebook_id": "historia:29840414352277778",
       "fecha": "2026-12-29 01:40 UTC"
+    },
+    {
+      "tema": "cyberpunk",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798512195,
+      "hora_utc": 2,
+      "id": "https://www.dexerto.com/youtube/seagate-apologizes-for-destroying-youtubers-1000-cyberpunk-ssd-but-hes-still-calling-them-out-3439721/",
+      "url": "https://www.dexerto.com/youtube/seagate-apologizes-for-destroying-youtubers-1000-cyberpunk-ssd-but-hes-still-calling-them-out-3439721/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Seagate apologizes for destroying YouTuber’s $1,000 Cyberpunk SSD but he’s still calling them out",
+      "titular": "Seagate reemplaza el SSD de Cyberpunk 2077 de 1,000 dólares destruido por error",
+      "facebook_id": "122114276613573128",
+      "fecha": "2026-12-29 02:43 UTC",
+      "instagram_id": "17982205500187217"
     }
   ],
   "comentarios_vistos": [
@@ -10459,6 +10460,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798508440
+    },
+    "2026-12-29 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798512220
     }
   },
   "memes": [
@@ -11182,16 +11188,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1798425669,
-      "h": [
-        "108228094862358783",
-        "28134251916361984",
-        "16373514239",
-        "18374402926937389072",
-        "18212768555550177791"
-      ]
-    },
-    {
       "ts": 1798483282,
       "h": [
         "3747068846111195135",
@@ -11205,6 +11201,13 @@
         "1746336950358261372",
         "16211267579464442080",
         "18414127157798850816"
+      ]
+    },
+    {
+      "ts": 1798512195,
+      "h": [
+        "105226649054",
+        "9764252277515287038"
       ]
     }
   ],
@@ -11276,6 +11279,10 @@
     {
       "id": "1JzF83vt4ZAcR2fKgooCOsV3slDFvYy6O",
       "ts": 1798508410
+    },
+    {
+      "id": "18iY-78aZ1319P8nTtKczd9CG2fIZBAl8",
+      "ts": 1798512195
     }
   ],
   "conversacion": [
