@@ -1,29 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "ishowspeed",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 8,
-      "ts": 1796252949,
-      "hora_utc": 23,
-      "id": "https://www.dexerto.com/youtube/survey-reveals-where-mrbeast-ishowspeed-nick-fuentes-rank-among-teen-boys-favorite-creators-3433539/",
-      "url": "https://www.dexerto.com/youtube/survey-reveals-where-mrbeast-ishowspeed-nick-fuentes-rank-among-teen-boys-favorite-creators-3433539/",
-      "fuente": "Dexerto (EN)",
-      "titulo_original": "Survey reveals where MrBeast, IShowSpeed & Nick Fuentes rank among teen boys’ favorite creators",
-      "titular": "MrBeast lidera con 36 % entre favoritos de 12‑17 años",
-      "facebook_id": "1469416036253963_122097295899573128",
-      "fecha": "2026-12-02 23:09 UTC",
-      "instagram_id": "18363862477217758",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 1,
-        "compartidos": 0
-      },
-      "puntos": 3,
-      "medido_ts": 1796499459
-    },
-    {
       "tema": null,
       "formato": "reel con voz + tráiler oficial",
       "categoria": "gaming",
@@ -8584,7 +8561,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "fortnite",
@@ -8607,7 +8584,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "fortnite",
@@ -8630,7 +8607,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "fortnite",
@@ -8704,7 +8681,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": null,
@@ -8741,7 +8718,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "gta",
@@ -8764,7 +8741,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "minecraft",
@@ -8787,7 +8764,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": null,
@@ -8824,7 +8801,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "pokemon",
@@ -8847,7 +8824,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": null,
@@ -8887,7 +8864,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "resident evil",
@@ -8924,7 +8901,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "gta",
@@ -8947,7 +8924,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "god of war",
@@ -8970,7 +8947,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "formato": "conversacion:ofertas",
@@ -8990,7 +8967,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": null,
@@ -9013,7 +8990,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": null,
@@ -9053,7 +9030,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": null,
@@ -9076,7 +9053,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": null,
@@ -9113,7 +9090,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "formato": "conversacion:nostalgia",
@@ -9133,7 +9110,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "fortnite",
@@ -9156,7 +9133,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "fortnite",
@@ -9196,7 +9173,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "mario",
@@ -9219,7 +9196,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "gta",
@@ -9259,7 +9236,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "tema": "pokemon",
@@ -9282,7 +9259,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798569477
+      "medido_ts": 1798583851
     },
     {
       "ts": 1798321127,
@@ -9613,6 +9590,22 @@
       "titular": "Figuras de Sonic 4 ya en tiendas con pre‑venta el 1 de enero",
       "facebook_id": "historia:4725752774232401",
       "fecha": "2026-12-29 21:40 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798584124,
+      "hora_utc": 22,
+      "id": "twitch:CredulousBrightArtichokeBrainSlug-Q5_BRDCKsX1ozh1V",
+      "url": "https://www.twitch.tv/burn/clip/CredulousBrightArtichokeBrainSlug-Q5_BRDCKsX1ozh1V",
+      "fuente": "Twitch (Burn)",
+      "titulo_original": "Jason fixes the pipes",
+      "titular": "Burn repara las tuberías en vivo",
+      "facebook_id": "122114541045573128",
+      "fecha": "2026-12-29 22:42 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10462,6 +10455,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798580452
+    },
+    "2026-12-29 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798584156
     }
   },
   "memes": [
@@ -11181,6 +11179,11 @@
       "tipo": "steam",
       "id": "1174180",
       "ts": 1798483312
+    },
+    {
+      "tipo": "twitch",
+      "id": "CredulousBrightArtichokeBrainSlug-Q5_BRDCKsX1ozh1V",
+      "ts": 1798584156
     }
   ],
   "huellas_imagenes": [
