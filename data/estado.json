@@ -1,29 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": null,
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796252391,
-      "hora_utc": 22,
-      "id": "https://www.gematsu.com/?p=1089685",
-      "url": "https://www.gematsu.com/2026/12/marvels-iron-man-announced-for-ps5-xbox-series-and-pc",
-      "fuente": "Gematsu",
-      "titulo_original": "Marvel’s Iron Man announced for PS5, Xbox Series, and PC",
-      "titular": "Marvel’s Iron Man anuncia su primer tráiler oficial",
-      "facebook_id": "1469416036253963_122097293469573128",
-      "fecha": "2026-12-02 22:59 UTC",
-      "instagram_id": "18112548746628749",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 1,
-        "compartidos": 0
-      },
-      "puntos": 3,
-      "medido_ts": 1796488648
-    },
-    {
       "tema": "streamer",
       "formato": "galería",
       "categoria": "gaming",
@@ -8567,7 +8544,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "resident evil",
@@ -8590,7 +8567,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "xqc",
@@ -8630,7 +8607,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "fortnite",
@@ -8653,7 +8630,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "fortnite",
@@ -8676,7 +8653,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "fortnite",
@@ -8750,7 +8727,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": null,
@@ -8787,7 +8764,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "gta",
@@ -8810,7 +8787,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "minecraft",
@@ -8833,7 +8810,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": null,
@@ -8870,7 +8847,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "pokemon",
@@ -8893,7 +8870,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": null,
@@ -8933,7 +8910,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "resident evil",
@@ -8970,7 +8947,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "gta",
@@ -8993,7 +8970,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "god of war",
@@ -9016,7 +8993,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "formato": "conversacion:ofertas",
@@ -9036,7 +9013,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": null,
@@ -9059,7 +9036,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": null,
@@ -9099,7 +9076,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": null,
@@ -9122,7 +9099,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": null,
@@ -9159,7 +9136,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "formato": "conversacion:nostalgia",
@@ -9179,7 +9156,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "fortnite",
@@ -9202,7 +9179,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "fortnite",
@@ -9242,7 +9219,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "mario",
@@ -9265,7 +9242,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "gta",
@@ -9305,7 +9282,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "tema": "pokemon",
@@ -9328,7 +9305,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798558655
+      "medido_ts": 1798569477
     },
     {
       "ts": 1798321127,
@@ -9631,6 +9608,23 @@
       "titular": "Spider‑Man: Brand New Day añade 10 minutos extra en Netflix",
       "facebook_id": "historia:2231274914089097",
       "fecha": "2026-12-29 17:38 UTC"
+    },
+    {
+      "tema": "silent hill",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798569621,
+      "hora_utc": 18,
+      "id": "vandal/noticias/2026363023",
+      "url": "https://vandal.elespanol.com/noticia/2026363023/konami-seguira-apostando-fuerte-por-silent-hill-y-quiere-que-haya-una-segunda-y-tercera-oleada-de-juegos/",
+      "fuente": "Vandal",
+      "titulo_original": "Konami seguirá apostando fuerte por Silent Hill y quiere que haya una segunda y tercera oleada de juegos",
+      "titular": "Konami promete segunda y tercera oleada de Silent Hill",
+      "facebook_id": "122114492697573128",
+      "fecha": "2026-12-29 18:40 UTC",
+      "instagram_id": "18127004156075581"
     }
   ],
   "comentarios_vistos": [
@@ -10464,6 +10458,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798565945
+    },
+    "2026-12-29 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798569657
     }
   },
   "memes": [
