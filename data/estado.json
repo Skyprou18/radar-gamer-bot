@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": null,
-      "formato": "reel con voz",
-      "categoria": "geek",
-      "nota_visual": null,
-      "ts": 1796261369,
-      "hora_utc": 1,
-      "id": "https://tierragamer.com/?p=765725",
-      "url": "https://tierragamer.com/noticias/anime/anime/the-one-piece-confirma-su-estreno-para-febrero-de-2027-con-nuevo-trailer-de-wit-studio-y-anuncios-del-30-aniversario/",
-      "fuente": "TierraGamer",
-      "titulo_original": "The One Piece confirma su estreno para febrero de 2027 con nuevo tráiler de Wit Studio y anuncios del 30 aniversario",
-      "titular": "One Piece confirma estreno en febrero 2027 con nuevo tráiler",
-      "facebook_id": "122097353493573128",
-      "fecha": "2026-12-03 01:29 UTC",
-      "instagram_id": "18110633333634778"
-    },
-    {
       "tema": "pokemon",
       "formato": "reel con voz",
       "categoria": "gaming",
@@ -8626,7 +8610,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": null,
@@ -8663,7 +8647,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "gta",
@@ -8686,7 +8670,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "minecraft",
@@ -8709,7 +8693,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": null,
@@ -8746,7 +8730,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "pokemon",
@@ -8769,7 +8753,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": null,
@@ -8809,7 +8793,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "resident evil",
@@ -8846,7 +8830,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "gta",
@@ -8869,7 +8853,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "god of war",
@@ -8892,7 +8876,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "formato": "conversacion:ofertas",
@@ -8912,7 +8896,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": null,
@@ -8935,7 +8919,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": null,
@@ -8975,7 +8959,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": null,
@@ -8998,7 +8982,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": null,
@@ -9035,7 +9019,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "formato": "conversacion:nostalgia",
@@ -9055,7 +9039,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "fortnite",
@@ -9078,7 +9062,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "fortnite",
@@ -9118,7 +9102,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "mario",
@@ -9141,7 +9125,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "gta",
@@ -9181,7 +9165,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "tema": "pokemon",
@@ -9204,7 +9188,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798594675
+      "medido_ts": 1798645070
     },
     {
       "ts": 1798321127,
@@ -9596,6 +9580,17 @@
       "facebook_id": "122114591811573128",
       "fecha": "2026-12-30 02:40 UTC",
       "instagram_id": "17986016817134506"
+    },
+    {
+      "ts": 1798645283,
+      "hora_utc": 15,
+      "id": "vandal/noticias/2026364026",
+      "url": "https://vandal.elespanol.com/noticia/2026364026/los-fans-de-gta-6-sospechan-que-rockstar-ha-empeorado-en-secreto-el-sistema-de-relacion-de-jason-y-lucia/",
+      "fuente": "Vandal",
+      "titulo_original": "Los fans de GTA 6 sospechan que Rockstar ha empeorado en secreto el sistema de relación de Jason y Lucía",
+      "titular": "GTA 6 reduce a la mitad el tiempo de pérdida de relación",
+      "facebook_id": "historia:30311428221796293",
+      "fecha": "2026-12-30 15:41 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10400,6 +10395,11 @@
       "ok": true,
       "ts": 1798601855,
       "detalle": "debate_nostalgia: sin fotos en Facebook"
+    },
+    "2026-12-30 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798645315
     }
   },
   "memes": [
