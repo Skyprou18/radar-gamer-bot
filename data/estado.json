@@ -1,29 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "fortnite",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796263677,
-      "hora_utc": 2,
-      "id": "https://www.dexerto.com/fortnite/hololive-vtubers-pekora-fubuki-are-coming-to-fortnite-3433396/",
-      "url": "https://www.dexerto.com/fortnite/hololive-vtubers-pekora-fubuki-are-coming-to-fortnite-3433396/",
-      "fuente": "Dexerto (EN)",
-      "titulo_original": "Hololive VTubers Pekora & Fubuki are coming to Fortnite",
-      "titular": "Pekora y Fubuki llegan a Fortnite, 4.º y 5.º VTubers",
-      "facebook_id": "1469416036253963_122097366567573128",
-      "fecha": "2026-12-03 02:07 UTC",
-      "instagram_id": "18042689087892435",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 1,
-        "compartidos": 0
-      },
-      "puntos": 3,
-      "medido_ts": 1796528248
-    },
-    {
       "tema": "twitch",
       "formato": "reel con voz",
       "categoria": "gaming",
@@ -8578,7 +8555,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": null,
@@ -8615,7 +8592,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "gta",
@@ -8638,7 +8615,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "minecraft",
@@ -8661,7 +8638,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": null,
@@ -8698,7 +8675,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "pokemon",
@@ -8721,7 +8698,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": null,
@@ -8761,7 +8738,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "resident evil",
@@ -8798,7 +8775,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "gta",
@@ -8821,7 +8798,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "god of war",
@@ -8844,7 +8821,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "formato": "conversacion:ofertas",
@@ -8864,7 +8841,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": null,
@@ -8887,7 +8864,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": null,
@@ -8927,7 +8904,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": null,
@@ -8950,7 +8927,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": null,
@@ -8987,7 +8964,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "formato": "conversacion:nostalgia",
@@ -9007,7 +8984,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "fortnite",
@@ -9030,7 +9007,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "fortnite",
@@ -9070,7 +9047,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "mario",
@@ -9093,7 +9070,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "gta",
@@ -9133,7 +9110,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "tema": "pokemon",
@@ -9156,7 +9133,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798645070
+      "medido_ts": 1798666653
     },
     {
       "ts": 1798321127,
@@ -9587,6 +9564,17 @@
       "facebook_id": "122114785359573128",
       "fecha": "2026-12-30 18:45 UTC",
       "instagram_id": "18139021519794924"
+    },
+    {
+      "ts": 1798666692,
+      "hora_utc": 21,
+      "id": "https://www.dexerto.com/gaming/ai-discovers-super-mario-bros-glitch-to-beat-41-year-old-nes-game-in-under-a-minute-3440205/",
+      "url": "https://www.dexerto.com/gaming/ai-discovers-super-mario-bros-glitch-to-beat-41-year-old-nes-game-in-under-a-minute-3440205/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "AI discovers Super Mario Bros glitch to beat 41-year-old NES game in under a minute",
+      "titular": "Super Mario Bros. termina en 56.8 s con glitch AI",
+      "facebook_id": "historia:4106236313017051",
+      "fecha": "2026-12-30 21:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10412,6 +10400,11 @@
       "ok": true,
       "ts": 1798659455,
       "detalle": "ofertas: sin fotos en Facebook"
+    },
+    "2026-12-30 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798666722
     }
   },
   "memes": [
