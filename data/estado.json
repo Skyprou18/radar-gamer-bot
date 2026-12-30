@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "pokemon",
-      "formato": "reel con voz",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796261430,
-      "hora_utc": 1,
-      "id": "https://www.nintendolife.com/#article-209926",
-      "url": "https://www.nintendolife.com/news/2026/12/pokemon-pokopia-dazzling-decoration-dlc-introduces-galcremie",
-      "fuente": "Nintendo Life",
-      "titulo_original": "Pokémon Pokopia 'Dazzling Decoration' DLC Introduces 'Galcremie'",
-      "titular": "Galcremie llega a Pokopia el 9 de diciembre",
-      "facebook_id": "122097354405573128",
-      "fecha": "2026-12-03 01:30 UTC",
-      "instagram_id": "18084499400757802"
-    },
-    {
       "tema": "fortnite",
       "formato": "reel con voz + tráiler oficial",
       "categoria": "gaming",
@@ -9591,6 +9575,17 @@
       "titular": "GTA 6 reduce a la mitad el tiempo de pérdida de relación",
       "facebook_id": "historia:30311428221796293",
       "fecha": "2026-12-30 15:41 UTC"
+    },
+    {
+      "ts": 1798652295,
+      "hora_utc": 17,
+      "id": "c8d9dc1a-0159-45bf-9b62-dba2f8c5712c",
+      "url": "https://www.ign.com/articles/youtuber-travels-to-real-key-lento-meets-gta-6-npcs",
+      "fuente": "IGN",
+      "titulo_original": "YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring Iconic Locations",
+      "titular": "The Scenic Gamer visita Key Largo y replica a Key Lento de GTA 6",
+      "facebook_id": "historia:1931592244955179",
+      "fecha": "2026-12-30 17:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10400,6 +10395,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798645315
+    },
+    "2026-12-30 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798652330
     }
   },
   "memes": [
