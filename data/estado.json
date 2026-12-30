@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "twitch",
-      "formato": "reel con voz",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796269125,
-      "hora_utc": 3,
-      "id": "https://www.3djuegos.com/streamers/noticias/twitch-vive-fin-era-dan-clancy-ceo-plataforma-streaming-ha-anunciado-que-abandonara-puesto",
-      "url": "https://www.3djuegos.com/streamers/noticias/twitch-vive-fin-era-dan-clancy-ceo-plataforma-streaming-ha-anunciado-que-abandonara-puesto",
-      "fuente": "3DJuegos",
-      "titulo_original": "Twitch vive el fin de una era. Dan Clancy, CEO de la plataforma de streaming, ha anunciado que abandonará el puesto",
-      "titular": "Dan Clancy deja su cargo como CEO de Twitch tras cuatro años",
-      "facebook_id": "122097407193573128",
-      "fecha": "2026-12-03 03:38 UTC",
-      "instagram_id": "17947830828364023"
-    },
-    {
       "tema": "spider-man",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9575,6 +9559,23 @@
       "titular": "Super Mario Bros. termina en 56.8 s con glitch AI",
       "facebook_id": "historia:4106236313017051",
       "fecha": "2026-12-30 21:38 UTC"
+    },
+    {
+      "tema": "minecraft",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798670539,
+      "hora_utc": 22,
+      "id": "https://www.hobbyconsolas.com/videojuegos/las-12-mejores-semillas-minecraft-2026_7078759_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/las-12-mejores-semillas-minecraft-2026_7078759_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Las 12 mejores semillas de Minecraft de 2026",
+      "titular": "Las 12 mejores semillas de Minecraft para jugar en 2026",
+      "facebook_id": "122114823513573128",
+      "fecha": "2026-12-30 22:42 UTC",
+      "instagram_id": "18163911814516638"
     }
   ],
   "comentarios_vistos": [
@@ -10405,6 +10406,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798666722
+    },
+    "2026-12-30 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798670570
     }
   },
   "memes": [
@@ -11148,13 +11154,6 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1798512195,
-      "h": [
-        "105226649054",
-        "9764252277515287038"
-      ]
-    },
-    {
       "ts": 1798591323,
       "h": [
         "9259614965507026942"
@@ -11164,6 +11163,15 @@
       "ts": 1798598431,
       "h": [
         "4882396508970012671"
+      ]
+    },
+    {
+      "ts": 1798670539,
+      "h": [
+        "17364182763065769984",
+        "13862212140424727529",
+        "2391749809851533830",
+        "2366915352463210744"
       ]
     }
   ],
