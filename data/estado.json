@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": null,
-      "formato": "reel con voz + tráiler oficial",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796254715,
-      "hora_utc": 23,
-      "id": "https://news.xbox.com/en-us/?p=228710",
-      "url": "https://news.xbox.com/en-us/2026/12/02/state-of-decay-3-xbox-pc-game-preview-march-2-2027/",
-      "fuente": "Xbox Wire",
-      "titulo_original": "State of Decay 3 is Coming to XBOX PC Game Preview on March 2, 2027",
-      "titular": "State of Decay 3 llega a Early Access el 2 de marzo",
-      "facebook_id": "122097309507573128",
-      "fecha": "2026-12-02 23:38 UTC",
-      "instagram_id": "18119062010606581"
-    },
-    {
       "tema": "gta",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9606,6 +9590,23 @@
       "titular": "Burn repara las tuberías en vivo",
       "facebook_id": "122114541045573128",
       "fecha": "2026-12-29 22:42 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798591323,
+      "hora_utc": 0,
+      "id": "steam:3764200:2026-12-30",
+      "url": "https://store.steampowered.com/app/3764200/",
+      "fuente": "Steam",
+      "titulo_original": "Resident Evil Requiem",
+      "titular": "Resident Evil Requiem - 43% OFF",
+      "facebook_id": "122114573421573128",
+      "fecha": "2026-12-30 00:42 UTC",
+      "instagram_id": "18116746628637681"
     }
   ],
   "comentarios_vistos": [
@@ -9656,77 +9657,6 @@
     "17926226328494222"
   ],
   "franjas": {
-    "2026-12-15 00:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797295354
-    },
-    "2026-12-15 01:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797298750
-    },
-    "2026-12-15 02:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797302459
-    },
-    "2026-12-15 03:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797305867
-    },
-    "2026-12-15 04:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797309594
-    },
-    "2026-12-15 14:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797345608
-    },
-    "2026-12-15 15:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797349180
-    },
-    "2026-12-15 16:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797352839
-    },
-    "2026-12-15 17:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797356436
-    },
-    "2026-12-15 18:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797359855,
-      "detalle": "sustituida por un reel de hace 12 min"
-    },
-    "2026-12-15 19:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797363543
-    },
-    "2026-12-15 20:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797367268
-    },
-    "2026-12-15 21:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797370764
-    },
-    "2026-12-15 22:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797374507
-    },
     "2026-12-16 00:37|reel": {
       "intentos": 1,
       "ok": true,
@@ -10460,6 +10390,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798584156
+    },
+    "2026-12-30 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798591357
     }
   },
   "memes": [
@@ -11184,30 +11119,25 @@
       "tipo": "twitch",
       "id": "CredulousBrightArtichokeBrainSlug-Q5_BRDCKsX1ozh1V",
       "ts": 1798584156
+    },
+    {
+      "tipo": "steam",
+      "id": "3764200",
+      "ts": 1798591357
     }
   ],
   "huellas_imagenes": [
-    {
-      "ts": 1798483282,
-      "h": [
-        "3747068846111195135",
-        "97016742443128"
-      ]
-    },
-    {
-      "ts": 1798497718,
-      "h": [
-        "578959808668827623",
-        "1746336950358261372",
-        "16211267579464442080",
-        "18414127157798850816"
-      ]
-    },
     {
       "ts": 1798512195,
       "h": [
         "105226649054",
         "9764252277515287038"
+      ]
+    },
+    {
+      "ts": 1798591323,
+      "h": [
+        "9259614965507026942"
       ]
     }
   ],
