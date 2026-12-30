@@ -5,22 +5,6 @@
       "formato": "reel con voz",
       "categoria": "geek",
       "nota_visual": null,
-      "ts": 1796256219,
-      "hora_utc": 0,
-      "id": "https://www.hobbyconsolas.com/hobbycine/the-one-piece-remake-anime-netflix-calienta-motores-con-su-trailer-oficial_7068850_0.html",
-      "url": "https://www.hobbyconsolas.com/hobbycine/the-one-piece-remake-anime-netflix-calienta-motores-con-su-trailer-oficial_7068850_0.html",
-      "fuente": "Hobby Consolas",
-      "titulo_original": "The One Piece, el remake del anime en Netflix, calienta motores con su tráiler oficial",
-      "titular": "The One Piece llega a Netflix el 4 de febrero de 2027",
-      "facebook_id": "122097318957573128",
-      "fecha": "2026-12-03 00:03 UTC",
-      "instagram_id": "18129279755474295"
-    },
-    {
-      "tema": null,
-      "formato": "reel con voz",
-      "categoria": "geek",
-      "nota_visual": null,
       "ts": 1796261369,
       "hora_utc": 1,
       "id": "https://tierragamer.com/?p=765725",
@@ -9595,6 +9579,23 @@
       "titular": "Elden Ring estrenará su película el 3 de marzo de 2028",
       "facebook_id": "historia:2676319212883510",
       "fecha": "2026-12-30 01:41 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798598431,
+      "hora_utc": 2,
+      "id": "steam:3164500:2026-12-30",
+      "url": "https://store.steampowered.com/app/3164500/",
+      "fuente": "Steam",
+      "titulo_original": "Schedule I",
+      "titular": "Schedule I OFERTA 40 %",
+      "facebook_id": "122114591811573128",
+      "fecha": "2026-12-30 02:40 UTC",
+      "instagram_id": "17986016817134506"
     }
   ],
   "comentarios_vistos": [
@@ -10388,6 +10389,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798594900
+    },
+    "2026-12-30 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798598461
     }
   },
   "memes": [
@@ -11117,6 +11123,11 @@
       "tipo": "steam",
       "id": "3764200",
       "ts": 1798591357
+    },
+    {
+      "tipo": "steam",
+      "id": "3164500",
+      "ts": 1798598461
     }
   ],
   "huellas_imagenes": [
@@ -11131,6 +11142,12 @@
       "ts": 1798591323,
       "h": [
         "9259614965507026942"
+      ]
+    },
+    {
+      "ts": 1798598431,
+      "h": [
+        "4882396508970012671"
       ]
     }
   ],
