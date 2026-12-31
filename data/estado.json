@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": null,
-      "formato": "reel con voz · estilo B",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796316141,
-      "hora_utc": 16,
-      "id": "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/",
-      "url": "https://www.polygon.com/marvel-iron-man-game-first-official-trailer-ea-motive/",
-      "fuente": "Polygon",
-      "titulo_original": "Marvel’s Iron Man Game Looks Spectacular in First Official Trailer",
-      "titular": "Marvel’s Iron Man lanzará su juego en 2027",
-      "facebook_id": "122097866751573128",
-      "fecha": "2026-12-03 16:42 UTC",
-      "instagram_id": "18453616105192332"
-    },
-    {
       "tema": "halo",
       "formato": "reel con voz + tráiler oficial · estilo B",
       "categoria": "gaming",
@@ -9546,6 +9530,17 @@
       "facebook_id": "122115079191573128",
       "fecha": "2026-12-31 18:40 UTC",
       "instagram_id": "18403368100207712"
+    },
+    {
+      "ts": 1798753341,
+      "hora_utc": 21,
+      "id": "https://www.dexerto.com/elden-ring/elden-ring-director-had-the-cast-watch-him-play-the-game-as-prep-for-movie-3440435/",
+      "url": "https://www.dexerto.com/elden-ring/elden-ring-director-had-the-cast-watch-him-play-the-game-as-prep-for-movie-3440435/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Elden Ring director had the cast watch him play the game as prep for movie",
+      "titular": "Director de Elden Ring puso a su elenco a verlo jugar",
+      "facebook_id": "historia:1231964976161565",
+      "fecha": "2026-12-31 21:42 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10352,6 +10347,11 @@
       "ok": true,
       "ts": 1798745857,
       "detalle": "ofertas: sin fotos en Facebook"
+    },
+    "2026-12-31 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798753370
     }
   },
   "memes": [
