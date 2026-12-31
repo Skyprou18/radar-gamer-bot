@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "call of duty",
-      "formato": "reel con voz + tráiler oficial · estilo B",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796312403,
-      "hora_utc": 15,
-      "id": "https://tierragamer.com/?p=765762",
-      "url": "https://tierragamer.com/noticias/videojuegos/call-of-duty-modern-warfare-4-ahora-te-dejara-tener-tu-perro-pero-tiene-su-costo/",
-      "fuente": "TierraGamer",
-      "titulo_original": "Call of Duty: Modern Warfare 4 ahora te dejará tener tu perro, pero tiene su costo",
-      "titular": "Modern Warfare 4 vende perros por $30 con paquete BlackCell",
-      "facebook_id": "122097830061573128",
-      "fecha": "2026-12-03 15:40 UTC",
-      "instagram_id": "18117023399133545"
-    },
-    {
       "tema": null,
       "formato": "reel con voz · estilo B",
       "categoria": "gaming",
@@ -8584,7 +8568,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": null,
@@ -8624,7 +8608,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": "resident evil",
@@ -8661,7 +8645,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": "gta",
@@ -8684,7 +8668,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": "god of war",
@@ -8707,7 +8691,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "formato": "conversacion:ofertas",
@@ -8727,7 +8711,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": null,
@@ -8750,7 +8734,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": null,
@@ -8790,7 +8774,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": null,
@@ -8813,7 +8797,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": null,
@@ -8850,7 +8834,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "formato": "conversacion:nostalgia",
@@ -8870,7 +8854,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": "fortnite",
@@ -8893,7 +8877,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": "fortnite",
@@ -8933,7 +8917,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": "mario",
@@ -8956,7 +8940,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": "gta",
@@ -8996,7 +8980,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "tema": "pokemon",
@@ -9019,7 +9003,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798731456
+      "medido_ts": 1798742280
     },
     {
       "ts": 1798321127,
@@ -9545,6 +9529,23 @@
       "titular": "Payday 3 gratis en Epic Games Store hasta el 1 de enero",
       "facebook_id": "historia:1663817888187427",
       "fecha": "2026-12-31 17:39 UTC"
+    },
+    {
+      "tema": "call of duty",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798742417,
+      "hora_utc": 18,
+      "id": "vandal/noticias/2026365017",
+      "url": "https://vandal.elespanol.com/noticia/2026365017/call-of-duty-black-ops-ii-entra-en-el-top-10-de-ventas-de-videojuegos-de-2026/",
+      "fuente": "Vandal",
+      "titulo_original": "Call of Duty: Black Ops II entra en el Top 10 de ventas de videojuegos de 2026",
+      "titular": "Call of Duty: Black Ops II vende 10.5 millones de unidades en 2026",
+      "facebook_id": "122115079191573128",
+      "fecha": "2026-12-31 18:40 UTC",
+      "instagram_id": "18403368100207712"
     }
   ],
   "comentarios_vistos": [
@@ -10340,6 +10341,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798738769
+    },
+    "2026-12-31 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798742448
     }
   },
   "memes": [
@@ -11116,38 +11122,6 @@
   ],
   "clips_drive": [
     {
-      "id": "1qq0PapZ67woFzVtvoIbUCfRuRCJRBfFL",
-      "ts": 1797950110
-    },
-    {
-      "id": "1KJNkuEPBkQ_H5klP4LL355SIZOjtDbGQ",
-      "ts": 1797970374
-    },
-    {
-      "id": "1-XD76Le9toWQgm49nC6YHeqLcYJjJABA",
-      "ts": 1797971105
-    },
-    {
-      "id": "1p-Usv_AP3nUkYY4EhYEW21bBWJngqrWJ",
-      "ts": 1797975304
-    },
-    {
-      "id": "1sZ0Fq0Sj98t1td2yOnNhYzszD7dcW3hU",
-      "ts": 1797993903
-    },
-    {
-      "id": "1KJNkuEPBkQ_H5klP4LL355SIZOjtDbGQ",
-      "ts": 1798058752
-    },
-    {
-      "id": "1ZDwLAkk427_EnEmgyZQwcVpoF9w6pbRk",
-      "ts": 1798067776
-    },
-    {
-      "id": "1m45NMCZr-DvCr0WbE4dvsLMRoqk67BMO",
-      "ts": 1798067984
-    },
-    {
       "id": "1JPriC-jj8ebmCXomfmyYP0OCV_IY5KLA",
       "ts": 1798166357
     },
@@ -11186,6 +11160,10 @@
     {
       "id": "18iY-78aZ1319P8nTtKczd9CG2fIZBAl8",
       "ts": 1798512195
+    },
+    {
+      "id": "1YbeDfgrvjeOjvTnjS2zaYruCdp80leYC",
+      "ts": 1798742417
     }
   ],
   "conversacion": [
