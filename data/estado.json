@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "gta",
-      "formato": "reel con voz · estilo B",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796275453,
-      "hora_utc": 5,
-      "id": "https://www.hobbyconsolas.com/videojuegos/esta-averiando-gta-6-los-modelos-mas-antiguos-ps5-una-cadena-reparacion-avisa-situacion-con-juego-rockstar_7068952_0.html",
-      "url": "https://www.hobbyconsolas.com/videojuegos/esta-averiando-gta-6-los-modelos-mas-antiguos-ps5-una-cadena-reparacion-avisa-situacion-con-juego-rockstar_7068952_0.html",
-      "fuente": "Hobby Consolas",
-      "titulo_original": "¿Está averiando GTA 6 los modelos más antiguos de PS5? Una cadena de reparación avisa de la situación con el juego de Rockstar",
-      "titular": "GTA 6 causa aluvión de averías en las PS5 más antiguas según taller",
-      "facebook_id": "122097452817573128",
-      "fecha": "2026-12-03 05:24 UTC",
-      "instagram_id": "18444886276198779"
-    },
-    {
       "tema": null,
       "formato": "imagen",
       "categoria": "gaming",
@@ -8577,7 +8561,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "minecraft",
@@ -8600,7 +8584,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": null,
@@ -8637,7 +8621,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "pokemon",
@@ -8660,7 +8644,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": null,
@@ -8700,7 +8684,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "resident evil",
@@ -8737,7 +8721,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "gta",
@@ -8760,7 +8744,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "god of war",
@@ -8783,7 +8767,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "formato": "conversacion:ofertas",
@@ -8803,7 +8787,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": null,
@@ -8826,7 +8810,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": null,
@@ -8866,7 +8850,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": null,
@@ -8889,7 +8873,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": null,
@@ -8926,7 +8910,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "formato": "conversacion:nostalgia",
@@ -8946,7 +8930,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "fortnite",
@@ -8969,7 +8953,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "fortnite",
@@ -9009,7 +8993,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "mario",
@@ -9032,7 +9016,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "gta",
@@ -9072,7 +9056,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "tema": "pokemon",
@@ -9095,7 +9079,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798666653
+      "medido_ts": 1798681055
     },
     {
       "ts": 1798321127,
@@ -9571,6 +9555,17 @@
       "facebook_id": "122114841807573128",
       "fecha": "2026-12-31 00:43 UTC",
       "instagram_id": "17968234581270212"
+    },
+    {
+      "ts": 1798681091,
+      "hora_utc": 1,
+      "id": "https://www.3djuegos.com/ps5/noticias/playstation-anuncia-4-juegos-ps4-ps5-enero-2027-para-miembros-ps-plus",
+      "url": "https://www.3djuegos.com/ps5/noticias/playstation-anuncia-4-juegos-ps4-ps5-enero-2027-para-miembros-ps-plus",
+      "fuente": "3DJuegos",
+      "titulo_original": "PlayStation anuncia los 4 juegos de PS4 y PS5 de enero de 2027 para miembros de PS Plus",
+      "titular": "PlayStation ofrece 4 juegos gratis de PS Plus Essential en enero 2027",
+      "facebook_id": "historia:2423832001776343",
+      "fecha": "2026-12-31 01:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10340,6 +10335,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798677852
+    },
+    "2026-12-31 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798681121
     }
   },
   "memes": [
