@@ -2,28 +2,6 @@
   "publicadas": [
     {
       "tema": null,
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 8,
-      "ts": 1796303302,
-      "hora_utc": 13,
-      "id": "vandal/noticias/2026337004",
-      "url": "https://vandal.elespanol.com/noticia/2026337004/microsoft-quiere-exprimir-xbox-series-x-y-s-con-nuevas-tecnologias-para-mejorar-sus-graficos-y-su-rendimiento/",
-      "fuente": "Vandal",
-      "titulo_original": "Microsoft quiere exprimir XBOX Series X y S con nuevas tecnologías para mejorar sus gráficos y su rendimiento",
-      "titular": "Nuevo compilador de shaders acelera 4‑5x y mejora rendimiento hasta 16 % en Xbox Series",
-      "facebook_id": "1469416036253963_122097736695573128",
-      "fecha": "2026-12-03 13:08 UTC",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 1,
-      "medido_ts": 1796562449
-    },
-    {
-      "tema": null,
       "formato": "reel con voz · estilo B",
       "categoria": "gaming",
       "nota_visual": null,
@@ -9566,6 +9544,23 @@
       "titular": "PlayStation ofrece 4 juegos gratis de PS Plus Essential en enero 2027",
       "facebook_id": "historia:2423832001776343",
       "fecha": "2026-12-31 01:38 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798684887,
+      "hora_utc": 2,
+      "id": "twitch:YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu",
+      "url": "https://www.twitch.tv/caseoh_/clip/YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu",
+      "fuente": "Twitch (caseoh_)",
+      "titulo_original": "woman elevator",
+      "titular": "caseoh_ y el misterioso ascensor de la mujer",
+      "facebook_id": "122114862801573128",
+      "fecha": "2026-12-31 02:41 UTC",
+      "instagram_id": "18137278018752966"
     }
   ],
   "comentarios_vistos": [
@@ -10340,6 +10335,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798681121
+    },
+    "2026-12-31 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798684925
     }
   },
   "memes": [
@@ -11084,6 +11084,11 @@
       "tipo": "twitch",
       "id": "VibrantOptimisticTermitePermaSmug-3doa9goDbqRrMEmR",
       "ts": 1798677852
+    },
+    {
+      "tipo": "twitch",
+      "id": "YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu",
+      "ts": 1798684925
     }
   ],
   "huellas_imagenes": [
