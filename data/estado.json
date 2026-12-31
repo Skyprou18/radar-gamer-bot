@@ -1,28 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "spider-man",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 2,
-      "ts": 1796270937,
-      "hora_utc": 4,
-      "id": "https://kotaku.com/?p=2001002649",
-      "url": "https://kotaku.com/spider-man-brand-new-day-post-credits-scene-re-release-doctor-strange-2001002649",
-      "fuente": "Kotaku",
-      "titulo_original": "There’s A New Spider-Man: Brand New Day Post-Credits Scene That Ties Into Avengers: Doomsday",
-      "titular": "Doctor Strange y Wong aparecen en la escena post‑créditos de Spider‑Man: Brand New Day",
-      "facebook_id": "1469416036253963_122097420801573128",
-      "fecha": "2026-12-03 04:08 UTC",
-      "metricas": {
-        "reacciones": 2,
-        "comentarios": 1,
-        "compartidos": 0
-      },
-      "puntos": 4,
-      "medido_ts": 1796562449
-    },
-    {
       "tema": "gta",
       "formato": "reel con voz · estilo B",
       "categoria": "gaming",
@@ -9576,6 +9554,23 @@
       "facebook_id": "122114823513573128",
       "fecha": "2026-12-30 22:42 UTC",
       "instagram_id": "18163911814516638"
+    },
+    {
+      "tema": null,
+      "formato": "clip de Twitch",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798677821,
+      "hora_utc": 0,
+      "id": "twitch:VibrantOptimisticTermitePermaSmug-3doa9goDbqRrMEmR",
+      "url": "https://www.twitch.tv/peereira7/clip/VibrantOptimisticTermitePermaSmug-3doa9goDbqRrMEmR",
+      "fuente": "Twitch (Peereira7)",
+      "titulo_original": "EL TRAIDOR 51 SE MUERE EN EL MEJOR TRY",
+      "titular": "Peereira7 ve morir al traidor 51 en su mejor try",
+      "facebook_id": "122114841807573128",
+      "fecha": "2026-12-31 00:43 UTC",
+      "instagram_id": "17968234581270212"
     }
   ],
   "comentarios_vistos": [
@@ -9626,77 +9621,6 @@
     "17926226328494222"
   ],
   "franjas": {
-    "2026-12-16 00:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797381657
-    },
-    "2026-12-16 01:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797385254
-    },
-    "2026-12-16 02:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797388976
-    },
-    "2026-12-16 03:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797392262
-    },
-    "2026-12-16 04:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797396535
-    },
-    "2026-12-16 14:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797432221
-    },
-    "2026-12-16 15:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797435545
-    },
-    "2026-12-16 16:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797439438
-    },
-    "2026-12-16 17:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797442767
-    },
-    "2026-12-16 18:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797446250,
-      "detalle": "sustituida por un reel de hace 11 min"
-    },
-    "2026-12-16 19:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797449870
-    },
-    "2026-12-16 20:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797453985
-    },
-    "2026-12-16 21:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797457272
-    },
-    "2026-12-16 22:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797461005
-    },
     "2026-12-17 00:37|reel": {
       "intentos": 1,
       "ok": true,
@@ -10411,6 +10335,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798670570
+    },
+    "2026-12-31 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798677852
     }
   },
   "memes": [
@@ -11150,6 +11079,11 @@
       "tipo": "twitch",
       "id": "SassyEnchantingRadishPrimeMe-oc-ORyTk2vFxNzeP",
       "ts": 1798656335
+    },
+    {
+      "tipo": "twitch",
+      "id": "VibrantOptimisticTermitePermaSmug-3doa9goDbqRrMEmR",
+      "ts": 1798677852
     }
   ],
   "huellas_imagenes": [
