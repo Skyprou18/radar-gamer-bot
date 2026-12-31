@@ -1,28 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "streamer",
-      "formato": "galería",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796310481,
-      "hora_utc": 15,
-      "id": "https://www.dexerto.com/twitch/gta-rp-streamer-ripoozi-making-miraculous-recovery-after-car-crash-left-him-in-coma-3433640/",
-      "url": "https://www.dexerto.com/twitch/gta-rp-streamer-ripoozi-making-miraculous-recovery-after-car-crash-left-him-in-coma-3433640/",
-      "fuente": "Dexerto (EN)",
-      "titulo_original": "GTA RP streamer Ripoozi making “miraculous” recovery after car crash left him in coma",
-      "titular": "Ripoozi sale del coma y recupera la vida tras accidente en TwitchCon",
-      "facebook_id": "1469416036253963_122097810999573128",
-      "fecha": "2026-12-03 15:08 UTC",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 1,
-      "medido_ts": 1796575046
-    },
-    {
       "tema": "call of duty",
       "formato": "reel con voz + tráiler oficial · estilo B",
       "categoria": "gaming",
@@ -9556,6 +9534,17 @@
       "titular": "AdmiralBahroo gana $300,000 con reruns 24/7",
       "facebook_id": "historia:1176572238588878",
       "fecha": "2026-12-31 15:38 UTC"
+    },
+    {
+      "ts": 1798738741,
+      "hora_utc": 17,
+      "id": "vandal/noticias/2026365018",
+      "url": "https://vandal.elespanol.com/noticia/2026365018/epic-games-store-regala-para-siempre-este-juego-de-atracos-cooperativos-consigue-gratis-payday-3-solo-hoy/",
+      "fuente": "Vandal",
+      "titulo_original": "Epic Games Store regala para siempre este juego de atracos cooperativos: consigue gratis Payday 3 solo hoy",
+      "titular": "Payday 3 gratis en Epic Games Store hasta el 1 de enero",
+      "facebook_id": "historia:1663817888187427",
+      "fecha": "2026-12-31 17:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10346,6 +10335,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798731526
+    },
+    "2026-12-31 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798738769
     }
   },
   "memes": [
