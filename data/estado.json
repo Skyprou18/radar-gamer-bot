@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": null,
-      "formato": "reel con voz · estilo B",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796305114,
-      "hora_utc": 13,
-      "id": "vandal/noticias/2026337018",
-      "url": "https://vandal.elespanol.com/noticia/2026337018/nintendo-analizaria-caso-por-caso-sus-juegos-para-utilizar-el-formato-de-tarjeta-llave-segun-un-rumor/",
-      "fuente": "Vandal",
-      "titulo_original": "Nintendo analizaría 'caso por caso' sus juegos para utilizar el formato de tarjeta llave, según un rumor",
-      "titular": "Nintendo usará Tarjetas llave en futuros juegos, según rumor",
-      "facebook_id": "122097754947573128",
-      "fecha": "2026-12-03 13:38 UTC",
-      "instagram_id": "18156590680550433"
-    },
-    {
       "tema": "streamer",
       "formato": "galería",
       "categoria": "gaming",
@@ -8599,7 +8583,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": "pokemon",
@@ -8622,7 +8606,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": null,
@@ -8662,7 +8646,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": "resident evil",
@@ -8699,7 +8683,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": "gta",
@@ -8722,7 +8706,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": "god of war",
@@ -8745,7 +8729,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "formato": "conversacion:ofertas",
@@ -8765,7 +8749,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": null,
@@ -8788,7 +8772,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": null,
@@ -8828,7 +8812,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": null,
@@ -8851,7 +8835,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": null,
@@ -8888,7 +8872,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "formato": "conversacion:nostalgia",
@@ -8908,7 +8892,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": "fortnite",
@@ -8931,7 +8915,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": "fortnite",
@@ -8971,7 +8955,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": "mario",
@@ -8994,7 +8978,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": "gta",
@@ -9034,7 +9018,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "tema": "pokemon",
@@ -9057,7 +9041,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798681055
+      "medido_ts": 1798731456
     },
     {
       "ts": 1798321127,
@@ -9561,6 +9545,17 @@
       "facebook_id": "122114862801573128",
       "fecha": "2026-12-31 02:41 UTC",
       "instagram_id": "18137278018752966"
+    },
+    {
+      "ts": 1798731493,
+      "hora_utc": 15,
+      "id": "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/",
+      "url": "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/",
+      "fuente": "Dexerto (EN)",
+      "titulo_original": "Asmongold wants Twitch to ban 24/7 rerun streams calling them “harmful”",
+      "titular": "AdmiralBahroo gana $300,000 con reruns 24/7",
+      "facebook_id": "historia:1176572238588878",
+      "fecha": "2026-12-31 15:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10346,6 +10341,11 @@
       "ok": true,
       "ts": 1798688259,
       "detalle": "debate_nostalgia: sin fotos en Facebook"
+    },
+    "2026-12-31 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798731526
     }
   },
   "memes": [
