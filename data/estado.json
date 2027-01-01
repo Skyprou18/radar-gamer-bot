@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": null,
-      "formato": "reel con voz + tráiler oficial (juego del momento)",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796330356,
-      "hora_utc": 20,
-      "id": "steam:1174180:2026-12-03",
-      "url": "https://store.steampowered.com/app/1174180/",
-      "fuente": "Steam",
-      "titulo_original": "Red Dead Redemption 2",
-      "titular": "Red Dead Redemption 2 con 75 % de descuento",
-      "facebook_id": "122098033047573128",
-      "fecha": "2026-12-03 20:39 UTC",
-      "instagram_id": "18103966850438749"
-    },
-    {
       "tema": "overwatch",
       "formato": "imagen",
       "categoria": "gaming",
@@ -8599,7 +8583,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "formato": "conversacion:ofertas",
@@ -8619,7 +8603,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "tema": null,
@@ -8642,7 +8626,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "tema": null,
@@ -8682,7 +8666,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "tema": null,
@@ -8705,7 +8689,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "tema": null,
@@ -8742,7 +8726,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "formato": "conversacion:nostalgia",
@@ -8762,7 +8746,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "tema": "fortnite",
@@ -8785,7 +8769,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "tema": "fortnite",
@@ -8825,7 +8809,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "tema": "mario",
@@ -8848,7 +8832,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "tema": "gta",
@@ -8888,7 +8872,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "tema": "pokemon",
@@ -8911,7 +8895,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798771053
+      "medido_ts": 1798817857
     },
     {
       "ts": 1798321127,
@@ -9527,6 +9511,17 @@
       "facebook_id": "122115174663573128",
       "fecha": "2027-01-01 02:43 UTC",
       "instagram_id": "18137052524483452"
+    },
+    {
+      "ts": 1798817995,
+      "hora_utc": 15,
+      "id": "https://www.hobbyconsolas.com/videojuegos/11-localizaciones-gta-6-que-no-estan-indicadas-mapa-estan-petadas-dinero-facil-coches-coleccionables-armas-unicas_7078765_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/11-localizaciones-gta-6-que-no-estan-indicadas-mapa-estan-petadas-dinero-facil-coches-coleccionables-armas-unicas_7078765_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "11 localizaciones de GTA 6 que no están indicadas en el mapa y están petadas de dinero fácil, coches, coleccionables y armas únicas",
+      "titular": "GTA 6 oculta pistola Convict Kinga 50 y coche nitro en 11 sitios",
+      "facebook_id": "historia:1208787588218298",
+      "fecha": "2027-01-01 15:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10293,6 +10288,11 @@
       "ok": true,
       "ts": 1798774653,
       "detalle": "debate_nostalgia: sin fotos en Facebook"
+    },
+    "2027-01-01 15:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798818024
     }
   },
   "memes": [
