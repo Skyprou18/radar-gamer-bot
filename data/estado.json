@@ -1,28 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "gta",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796328523,
-      "hora_utc": 20,
-      "id": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
-      "fuente": "Eurogamer",
-      "titulo_original": "One of GTA 6's best missions has two dramatically different outcomes, and nobody seems to know what causes them",
-      "titular": "GTA 6: 55 segundos para salvar a Nicole o perderla",
-      "facebook_id": "1469416036253963_122097990057573128",
-      "fecha": "2026-12-03 20:08 UTC",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 1,
-      "medido_ts": 1796585849
-    },
-    {
       "tema": null,
       "formato": "reel con voz + tráiler oficial (juego del momento)",
       "categoria": "gaming",
@@ -8598,7 +8576,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": "god of war",
@@ -8621,7 +8599,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "formato": "conversacion:ofertas",
@@ -8641,7 +8619,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": null,
@@ -8664,7 +8642,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": null,
@@ -8704,7 +8682,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": null,
@@ -8727,7 +8705,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": null,
@@ -8764,7 +8742,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "formato": "conversacion:nostalgia",
@@ -8784,7 +8762,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": "fortnite",
@@ -8807,7 +8785,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": "fortnite",
@@ -8847,7 +8825,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": "mario",
@@ -8870,7 +8848,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": "gta",
@@ -8910,7 +8888,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "tema": "pokemon",
@@ -8933,7 +8911,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798756665
+      "medido_ts": 1798771053
     },
     {
       "ts": 1798321127,
@@ -9532,6 +9510,23 @@
       "titular": "Slitterhead y Dead Island 2 aparecen con rating para Switch 2",
       "facebook_id": "historia:1543417144366161",
       "fecha": "2027-01-01 01:41 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798771380,
+      "hora_utc": 2,
+      "id": "vandal/noticias/2026365016",
+      "url": "https://vandal.elespanol.com/noticia/2026365016/square-trabajo-en-un-final-fantasy-vii-remake-anos-antes-de-la-trilogia-estaba-dirigido-por-tetsuya-nomura/",
+      "fuente": "Vandal",
+      "titulo_original": "Square trabajó en un Final Fantasy VII Remake años antes de la trilogía: estaba dirigido por Tetsuya Nomura",
+      "titular": "Nomura dirigió solo un remake de Final Fantasy VII antes de la trilogía oficial",
+      "facebook_id": "122115174663573128",
+      "fecha": "2027-01-01 02:43 UTC",
+      "instagram_id": "18137052524483452"
     }
   ],
   "comentarios_vistos": [
@@ -10287,6 +10282,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798767711
+    },
+    "2027-01-01 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798771412
     }
   },
   "memes": [
@@ -11040,24 +11040,14 @@
   ],
   "huellas_imagenes": [
     {
-      "ts": 1798591323,
+      "ts": 1798771380,
       "h": [
-        "9259614965507026942"
-      ]
-    },
-    {
-      "ts": 1798598431,
-      "h": [
-        "4882396508970012671"
-      ]
-    },
-    {
-      "ts": 1798670539,
-      "h": [
-        "17364182763065769984",
-        "13862212140424727529",
-        "2391749809851533830",
-        "2366915352463210744"
+        "71213165762320384",
+        "16213179078149273599",
+        "15618695442663931646",
+        "1187992198477936",
+        "4622917949558996223",
+        "18392462867245883696"
       ]
     }
   ],
