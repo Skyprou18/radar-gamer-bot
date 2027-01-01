@@ -1,28 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "overwatch",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796334950,
-      "hora_utc": 21,
-      "id": "https://kotaku.com/?p=2001003322",
-      "url": "https://kotaku.com/overwatch-hudson-cinematic-trailer-blizzard-null-sector-ramattra-2001003322",
-      "fuente": "Kotaku",
-      "titulo_original": "Damn, It’s Nice To Be Getting Proper Overwatch Cinematics Again",
-      "titular": "Overwatch lanza a Hudson, su 55.º héroe, el 8 de diciembre",
-      "facebook_id": "1469416036253963_122098064121573128",
-      "fecha": "2026-12-03 21:55 UTC",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 1,
-      "medido_ts": 1796596652
-    },
-    {
       "tema": "spider-man",
       "formato": "reel con voz · estilo B",
       "categoria": "geek",
@@ -9522,6 +9500,17 @@
       "titular": "GTA 6 oculta pistola Convict Kinga 50 y coche nitro en 11 sitios",
       "facebook_id": "historia:1208787588218298",
       "fecha": "2027-01-01 15:39 UTC"
+    },
+    {
+      "ts": 1798825116,
+      "hora_utc": 17,
+      "id": "https://www.hobbyconsolas.com/videojuegos/jack-black-esta-enganchadisimo-gta-6-reconoce-que-hay-algo-juego-rockstar-que-esta-haciendo-muy-dificil-su-gira-promocional_7079522_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/jack-black-esta-enganchadisimo-gta-6-reconoce-que-hay-algo-juego-rockstar-que-esta-haciendo-muy-dificil-su-gira-promocional_7079522_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Jack Black está enganchadísimo a GTA 6 y reconoce que hay algo en el juego de Rockstar que está haciendo muy difícil su gira promocional",
+      "titular": "Jack Black confiesa que GTA 6 le impide seguir de gira",
+      "facebook_id": "historia:29670210519309615",
+      "fecha": "2027-01-01 17:38 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10293,6 +10282,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798818024
+    },
+    "2027-01-01 17:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798825150
     }
   },
   "memes": [
