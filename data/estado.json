@@ -1,28 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "gta",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 8,
-      "ts": 1796339366,
-      "hora_utc": 23,
-      "id": "https://www.hobbyconsolas.com/videojuegos/si-banda-sonora-gta-6-es-espectacular-se-debe-pastizal-que-rockstar-ha-gastado-ella-cercano-los-16-millones-dolares_7069515_0.html",
-      "url": "https://www.hobbyconsolas.com/videojuegos/si-banda-sonora-gta-6-es-espectacular-se-debe-pastizal-que-rockstar-ha-gastado-ella-cercano-los-16-millones-dolares_7069515_0.html",
-      "fuente": "Hobby Consolas",
-      "titulo_original": "Si la banda sonora de GTA 6 es espectacular, se debe al pastizal que Rockstar ha gastado en ella, cercano a los 16 millones de dólares",
-      "titular": "GTA 6 paga hasta 40.000 dólares por una sola canción",
-      "facebook_id": "1469416036253963_122098095393573128",
-      "fecha": "2026-12-03 23:09 UTC",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 1,
-      "medido_ts": 1796596652
-    },
-    {
       "tema": "ninja",
       "formato": "reel con voz · estilo B",
       "categoria": "gaming",
@@ -8628,7 +8606,7 @@
         "compartidos": 0
       },
       "puntos": 0,
-      "medido_ts": 1798817857
+      "medido_ts": 1798839448
     },
     {
       "tema": null,
@@ -8651,7 +8629,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798817857
+      "medido_ts": 1798839448
     },
     {
       "tema": null,
@@ -8688,7 +8666,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798817857
+      "medido_ts": 1798839448
     },
     {
       "formato": "conversacion:nostalgia",
@@ -8708,7 +8686,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798817857
+      "medido_ts": 1798839448
     },
     {
       "tema": "fortnite",
@@ -8731,7 +8709,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798817857
+      "medido_ts": 1798839448
     },
     {
       "tema": "fortnite",
@@ -8771,7 +8749,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798817857
+      "medido_ts": 1798839448
     },
     {
       "tema": "mario",
@@ -8794,7 +8772,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798817857
+      "medido_ts": 1798839448
     },
     {
       "tema": "gta",
@@ -8834,7 +8812,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798817857
+      "medido_ts": 1798839448
     },
     {
       "tema": "pokemon",
@@ -8857,7 +8835,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798817857
+      "medido_ts": 1798839448
     },
     {
       "ts": 1798321127,
@@ -9512,6 +9490,17 @@
       "facebook_id": "122115386805573128",
       "fecha": "2027-01-01 18:49 UTC",
       "instagram_id": "18169348543499560"
+    },
+    {
+      "ts": 1798839559,
+      "hora_utc": 21,
+      "id": "https://www.vidaextra.com/accion/mejor-amigo-jason-gta-6-tambien-protagonizo-uno-mejores-memes-historia",
+      "url": "https://www.vidaextra.com/accion/mejor-amigo-jason-gta-6-tambien-protagonizo-uno-mejores-memes-historia",
+      "fuente": "VidaExtra",
+      "titulo_original": "Es el mejor amigo de Jason en GTA 6, pero también protagonizó uno de los mejores memes de la historia",
+      "titular": "Cal Hampton, el mejor amigo de Jason en GTA 6, protagoniza un meme legendario",
+      "facebook_id": "historia:2441529086682824",
+      "fecha": "2027-01-01 21:39 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10299,6 +10288,11 @@
       "ok": true,
       "ts": 1798832275,
       "detalle": "ofertas: sin fotos en Facebook"
+    },
+    "2027-01-01 21:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798839590
     }
   },
   "memes": [
