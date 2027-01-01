@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "the witcher",
-      "formato": "reel con voz · estilo B",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796326926,
-      "hora_utc": 19,
-      "id": "https://www.hobbyconsolas.com/videojuegos/the-witcher-4-estara-the-game-awards-2026-geoff-keighley-cd-projekt-anticipan-novedades-rpg-con-un-misterioso-video-redes_7069375_0.html",
-      "url": "https://www.hobbyconsolas.com/videojuegos/the-witcher-4-estara-the-game-awards-2026-geoff-keighley-cd-projekt-anticipan-novedades-rpg-con-un-misterioso-video-redes_7069375_0.html",
-      "fuente": "Hobby Consolas",
-      "titulo_original": "The Witcher 4 estará en The Game Awards 2026: Geoff Keighley y CD Projekt anticipan novedades del RPG con un misterioso vídeo en redes",
-      "titular": "The Witcher 4 aparecerá en The Game Awards 2026",
-      "facebook_id": "122097972627573128",
-      "fecha": "2026-12-03 19:42 UTC",
-      "instagram_id": "18508973776101255"
-    },
-    {
       "tema": "gta",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9537,6 +9521,17 @@
       "facebook_id": "122115152601573128",
       "fecha": "2027-01-01 00:41 UTC",
       "instagram_id": "17950725741400721"
+    },
+    {
+      "ts": 1798767681,
+      "hora_utc": 1,
+      "id": "https://www.nintendolife.com/#article-211106",
+      "url": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
+      "fuente": "Nintendo Life",
+      "titulo_original": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
+      "titular": "Slitterhead y Dead Island 2 aparecen con rating para Switch 2",
+      "facebook_id": "historia:1543417144366161",
+      "fecha": "2027-01-01 01:41 UTC"
     }
   ],
   "comentarios_vistos": [
@@ -10287,6 +10282,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798764127
+    },
+    "2027-01-01 01:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798767711
     }
   },
   "memes": [
