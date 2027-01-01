@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "ninja",
-      "formato": "reel con voz · estilo B",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796341116,
-      "hora_utc": 23,
-      "id": "btQaJbSQcFEQUDLrgabSJ8",
-      "url": "https://www.pcgamer.com/games/action/thanks-to-this-new-gameplay-trailer-we-now-know-that-upcoming-warhammer-skaven-stealth-game-deathmaster-is-basically-like-if-mark-of-the-ninja-let-you-control-ravenous-swarms-of-rats/",
-      "fuente": "PC Gamer",
-      "titulo_original": "Thanks to this new gameplay trailer we now know that upcoming Warhammer Skaven stealth game Deathmaster is basically like if Mark of the Ninja let you control ravenous swarms of rats",
-      "titular": "Deathmaster: el juego de sigilo de Skaven llega a Steam 2027",
-      "facebook_id": "122098113159573128",
-      "fecha": "2026-12-03 23:38 UTC",
-      "instagram_id": "17958253785036144"
-    },
-    {
       "tema": "kirby",
       "formato": "reel con voz · estilo B",
       "categoria": "gaming",
@@ -9501,6 +9485,23 @@
       "titular": "Cal Hampton, el mejor amigo de Jason en GTA 6, protagoniza un meme legendario",
       "facebook_id": "historia:2441529086682824",
       "fecha": "2027-01-01 21:39 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798843305,
+      "hora_utc": 22,
+      "id": "steam:2767030:2027-01-01",
+      "url": "https://store.steampowered.com/app/2767030/",
+      "fuente": "Steam",
+      "titulo_original": "Marvel Rivals",
+      "titular": "Marvel Rivals lo más vendido",
+      "facebook_id": "122115427935573128",
+      "fecha": "2027-01-01 22:41 UTC",
+      "instagram_id": "18119490644614248"
     }
   ],
   "comentarios_vistos": [
@@ -10293,6 +10294,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798839590
+    },
+    "2027-01-01 22:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798843336
     }
   },
   "memes": [
@@ -11042,6 +11048,11 @@
       "tipo": "twitch",
       "id": "YawningProductiveWallabyCopyThis-jmhGID1E0B2JQvOu",
       "ts": 1798684925
+    },
+    {
+      "tipo": "steam",
+      "id": "2767030",
+      "ts": 1798843336
     }
   ],
   "huellas_imagenes": [
@@ -11062,6 +11073,12 @@
         "5642549072871561216",
         "11386542391587056",
         "13249651474431",
+        "17420312007996821327"
+      ]
+    },
+    {
+      "ts": 1798843305,
+      "h": [
         "17420312007996821327"
       ]
     }
