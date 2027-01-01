@@ -1,28 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": null,
-      "formato": "galería",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796321286,
-      "hora_utc": 18,
-      "id": "https://www.polygon.com/xbox-game-pass-adds-arc-raiders/",
-      "url": "https://www.polygon.com/xbox-game-pass-adds-arc-raiders/",
-      "fuente": "Polygon",
-      "titulo_original": "Arc Raiders Gets Surprise Dropped on Xbox Game Pass",
-      "titular": "Arc Raiders llega por sorpresa a Xbox Game Pass",
-      "facebook_id": "1469416036253963_122097916641573128",
-      "fecha": "2026-12-03 18:08 UTC",
-      "metricas": {
-        "reacciones": 0,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 0,
-      "medido_ts": 1796585849
-    },
-    {
       "tema": "the witcher",
       "formato": "reel con voz · estilo B",
       "categoria": "gaming",
@@ -9542,6 +9520,23 @@
       "facebook_id": "122115128127573128",
       "fecha": "2026-12-31 22:39 UTC",
       "instagram_id": "18480701056138887"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798764090,
+      "hora_utc": 0,
+      "id": "https://www.hobbyconsolas.com/videojuegos/dead-island-2-slitterhead-daran-salto-nintendo-switch-2-dos-juegazos-terror-que-llegaran-hibrida-largo-2027_7079497_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/dead-island-2-slitterhead-daran-salto-nintendo-switch-2-dos-juegazos-terror-que-llegaran-hibrida-largo-2027_7079497_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Dead Island 2 y Slitterhead darán el salto a Nintendo Switch 2, dos juegazos de terror que llegarán a la híbrida a lo largo de 2027",
+      "titular": "Dead Island 2 y Slitterhead llegan a Switch 2 en 2027",
+      "facebook_id": "122115152601573128",
+      "fecha": "2027-01-01 00:41 UTC",
+      "instagram_id": "17950725741400721"
     }
   ],
   "comentarios_vistos": [
@@ -9592,77 +9587,6 @@
     "17926226328494222"
   ],
   "franjas": {
-    "2026-12-17 00:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797468268
-    },
-    "2026-12-17 01:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797471573
-    },
-    "2026-12-17 02:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797475058,
-      "detalle": "sustituida por un reel de hace 12 min"
-    },
-    "2026-12-17 03:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797478659
-    },
-    "2026-12-17 04:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797482443
-    },
-    "2026-12-17 14:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797518411
-    },
-    "2026-12-17 15:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797522196
-    },
-    "2026-12-17 16:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797525665
-    },
-    "2026-12-17 17:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797529233
-    },
-    "2026-12-17 18:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797533250
-    },
-    "2026-12-17 19:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797536270
-    },
-    "2026-12-17 20:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797540090
-    },
-    "2026-12-17 21:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797543603
-    },
-    "2026-12-17 22:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797547227
-    },
     "2026-12-18 00:37|reel": {
       "intentos": 1,
       "ok": true,
@@ -10358,6 +10282,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798756819
+    },
+    "2027-01-01 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798764127
     }
   },
   "memes": [
