@@ -10293,6 +10293,12 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798829395
+    },
+    "2027-01-01 19:37|post": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798832275,
+      "detalle": "ofertas: sin fotos en Facebook"
     }
   },
   "memes": [
