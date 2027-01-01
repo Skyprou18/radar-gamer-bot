@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "spider-man",
-      "formato": "reel con voz · estilo B",
-      "categoria": "geek",
-      "nota_visual": null,
-      "ts": 1796339253,
-      "hora_utc": 23,
-      "id": "https://www.vidaextra.com/cine/escena-poscreditos-version-extendida-spider-man-brand-new-day-confirma-nuevo-villano-para-x-men",
-      "url": "https://www.vidaextra.com/cine/escena-poscreditos-version-extendida-spider-man-brand-new-day-confirma-nuevo-villano-para-x-men",
-      "fuente": "VidaExtra",
-      "titulo_original": "Una escena poscréditos de la versión extendida de Spider-Man: Brand New Day confirma un nuevo villano para X-Men",
-      "titular": "Spider-Man Brand New Day filtra escena con villano de X-Men",
-      "facebook_id": "122098094643573128",
-      "fecha": "2026-12-03 23:07 UTC",
-      "instagram_id": "18134082103853792"
-    },
-    {
       "tema": "gta",
       "formato": "imagen",
       "categoria": "gaming",
@@ -9511,6 +9495,23 @@
       "titular": "Jack Black confiesa que GTA 6 le impide seguir de gira",
       "facebook_id": "historia:29670210519309615",
       "fecha": "2027-01-01 17:38 UTC"
+    },
+    {
+      "tema": "resident evil",
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798829364,
+      "hora_utc": 18,
+      "id": "https://www.hobbyconsolas.com/videojuegos/un-fan-reconstruye-resident-evil-3-nemesis-original-psx-con-camara-hombro-como-remake-2020-ya-podeis-probar-su-demo-gratuita_7079418_0.html",
+      "url": "https://www.hobbyconsolas.com/videojuegos/un-fan-reconstruye-resident-evil-3-nemesis-original-psx-con-camara-hombro-como-remake-2020-ya-podeis-probar-su-demo-gratuita_7079418_0.html",
+      "fuente": "Hobby Consolas",
+      "titulo_original": "Un fan reconstruye el Resident Evil 3 Nemesis original de PSX con la cámara al hombro, como el remake de 2020, y ya podéis probar su demo gratuita",
+      "titular": "Resident Evil 3 Reborn con cámara al hombro y demo gratis",
+      "facebook_id": "122115386805573128",
+      "fecha": "2027-01-01 18:49 UTC",
+      "instagram_id": "18169348543499560"
     }
   ],
   "comentarios_vistos": [
@@ -10287,6 +10288,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798825150
+    },
+    "2027-01-01 18:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798829395
     }
   },
   "memes": [
@@ -11048,6 +11054,15 @@
         "1187992198477936",
         "4622917949558996223",
         "18392462867245883696"
+      ]
+    },
+    {
+      "ts": 1798829364,
+      "h": [
+        "5642549072871561216",
+        "11386542391587056",
+        "13249651474431",
+        "17420312007996821327"
       ]
     }
   ],
