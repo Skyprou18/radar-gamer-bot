@@ -1,22 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "kirby",
-      "formato": "reel con voz · estilo B",
-      "categoria": "gaming",
-      "nota_visual": null,
-      "ts": 1796342901,
-      "hora_utc": 0,
-      "id": "https://www.3djuegos.com/juegos/kirby-and-the-world-beyond/noticias/nintendo-reacciona-a-ultima-polemica-kirby-and-the-world-beyond-formato-game-key-card-nadie-esta-contento-su-respuesta",
-      "url": "https://www.3djuegos.com/juegos/kirby-and-the-world-beyond/noticias/nintendo-reacciona-a-ultima-polemica-kirby-and-the-world-beyond-formato-game-key-card-nadie-esta-contento-su-respuesta",
-      "fuente": "3DJuegos",
-      "titulo_original": "Nintendo reacciona a la última polémica por Kirby and the World Beyond y el formato 'Game-Key Card', pero nadie está contento con su respuesta",
-      "titular": "Kirby and the World Beyond llegará en formato Game-Key Card a Switch 2",
-      "facebook_id": "122098124967573128",
-      "fecha": "2026-12-04 00:08 UTC",
-      "instagram_id": "18224746312356136"
-    },
-    {
       "tema": "gta",
       "formato": "reel con voz · estilo B",
       "categoria": "gaming",
@@ -8613,7 +8597,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798839448
+      "medido_ts": 1798850250
     },
     {
       "tema": null,
@@ -8650,7 +8634,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798839448
+      "medido_ts": 1798850250
     },
     {
       "formato": "conversacion:nostalgia",
@@ -8670,7 +8654,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798839448
+      "medido_ts": 1798850250
     },
     {
       "tema": "fortnite",
@@ -8693,7 +8677,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798839448
+      "medido_ts": 1798850250
     },
     {
       "tema": "fortnite",
@@ -8733,7 +8717,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798839448
+      "medido_ts": 1798850250
     },
     {
       "tema": "mario",
@@ -8756,7 +8740,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798839448
+      "medido_ts": 1798850250
     },
     {
       "tema": "gta",
@@ -8796,7 +8780,7 @@
         "compartidos": 0
       },
       "puntos": 3,
-      "medido_ts": 1798839448
+      "medido_ts": 1798850250
     },
     {
       "tema": "pokemon",
@@ -8819,7 +8803,7 @@
         "compartidos": 0
       },
       "puntos": 1,
-      "medido_ts": 1798839448
+      "medido_ts": 1798850250
     },
     {
       "ts": 1798321127,
@@ -9502,6 +9486,23 @@
       "facebook_id": "122115427935573128",
       "fecha": "2027-01-01 22:41 UTC",
       "instagram_id": "18119490644614248"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial (juego del momento)",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": null,
+      "ts": 1798850726,
+      "hora_utc": 0,
+      "id": "steam:2288340:2027-01-02",
+      "url": "https://store.steampowered.com/app/2288340/",
+      "fuente": "Steam",
+      "titulo_original": "ACE COMBAT 8: WINGS OF THEVE",
+      "titular": "ACE COMBAT 8: WINGS OF THEVE -30% en Steam",
+      "facebook_id": "122115447129573128",
+      "fecha": "2027-01-02 00:45 UTC",
+      "instagram_id": "18006094320101316"
     }
   ],
   "comentarios_vistos": [
@@ -9552,67 +9553,6 @@
     "17926226328494222"
   ],
   "franjas": {
-    "2026-12-18 00:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797554531
-    },
-    "2026-12-18 01:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797557933
-    },
-    "2026-12-18 02:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797561673
-    },
-    "2026-12-18 03:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797565070
-    },
-    "2026-12-18 04:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797569475
-    },
-    "2026-12-18 14:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797605060
-    },
-    "2026-12-18 15:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797608482
-    },
-    "2026-12-18 16:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797612058
-    },
-    "2026-12-18 17:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797615677
-    },
-    "2026-12-18 18:37|reel": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797619065,
-      "detalle": "sustituida por un reel de hace 2 min"
-    },
-    "2026-12-18 19:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797622677
-    },
-    "2026-12-18 21:37|post": {
-      "intentos": 1,
-      "ok": true,
-      "ts": 1797630034
-    },
     "2026-12-19 00:37|reel": {
       "intentos": 1,
       "ok": true,
@@ -10299,6 +10239,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798843336
+    },
+    "2027-01-02 00:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798850754
     }
   },
   "memes": [
@@ -11053,6 +10998,11 @@
       "tipo": "steam",
       "id": "2767030",
       "ts": 1798843336
+    },
+    {
+      "tipo": "steam",
+      "id": "2288340",
+      "ts": 1798850754
     }
   ],
   "huellas_imagenes": [
@@ -11079,6 +11029,15 @@
     {
       "ts": 1798843305,
       "h": [
+        "17420312007996821327"
+      ]
+    },
+    {
+      "ts": 1798850726,
+      "h": [
+        "216454257425514487",
+        "9408723878581951692",
+        "13249651474431",
         "17420312007996821327"
       ]
     }
