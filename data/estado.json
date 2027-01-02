@@ -1,28 +1,6 @@
 {
   "publicadas": [
     {
-      "tema": "pokemon",
-      "formato": "imagen",
-      "categoria": "gaming",
-      "nota_visual": 9,
-      "ts": 1796350083,
-      "hora_utc": 2,
-      "id": "https://www.dexerto.com/pokemon/grown-men-brawl-over-pokemon-cards-at-costco-while-customer-sings-anime-theme-song-3433827/",
-      "url": "https://www.dexerto.com/pokemon/grown-men-brawl-over-pokemon-cards-at-costco-while-customer-sings-anime-theme-song-3433827/",
-      "fuente": "Dexerto (EN)",
-      "titulo_original": "Grown men brawl over Pokemon cards at Costco while customer sings anime theme song",
-      "titular": "Pelea por Ascended Heroes Mini Tins en Costco de Londres",
-      "facebook_id": "1469416036253963_122098173669573128",
-      "fecha": "2026-12-04 02:08 UTC",
-      "metricas": {
-        "reacciones": 1,
-        "comentarios": 0,
-        "compartidos": 0
-      },
-      "puntos": 1,
-      "medido_ts": 1796672253
-    },
-    {
       "tema": null,
       "formato": "reel con voz · estilo B",
       "categoria": "geek",
@@ -9498,6 +9476,23 @@
       "titular": "FILTRACIÓN: Blastoise llega a LEGO Smart Play con 663 piezas",
       "facebook_id": "historia:2210814266188504",
       "fecha": "2027-01-02 01:38 UTC"
+    },
+    {
+      "tema": null,
+      "formato": "reel con voz + tráiler oficial · estilo B",
+      "categoria": "gaming",
+      "nota_visual": null,
+      "gancho_tipo": "visual",
+      "ts": 1798857566,
+      "hora_utc": 2,
+      "id": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
+      "url": "https://www.polygon.com/wolfenstein-3-doom-new-xbox-games/",
+      "fuente": "Polygon",
+      "titulo_original": "New Doom Team Game and Wolfenstein 3 Are Officially Coming From Xbox",
+      "titular": "Xbox confirma nuevo juego de Doom y Wolfenstein 3",
+      "facebook_id": "122115465627573128",
+      "fecha": "2027-01-02 02:39 UTC",
+      "instagram_id": "18094930943276285"
     }
   ],
   "comentarios_vistos": [
@@ -10244,6 +10239,11 @@
       "intentos": 1,
       "ok": true,
       "ts": 1798853970
+    },
+    "2027-01-02 02:37|reel": {
+      "intentos": 1,
+      "ok": true,
+      "ts": 1798857607
     }
   },
   "memes": [
